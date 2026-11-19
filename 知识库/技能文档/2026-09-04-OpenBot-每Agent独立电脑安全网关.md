@@ -52,6 +52,8 @@ Supervisor 模块给每个 Bot 单独起容器：
 
 ## 战略分析
 
+> ⚠️ **同名异项目消歧**：知识库另有一篇 [[技能文档/2026-10-29-OpenBot多CLI桌面工作台-同时跑Codex-Claude-Grok]]（`nightly-labs/openbot`，2026-11-19 归档），与本篇的 CopilotKit OpenBot **不是同一个项目**，且是**相反的两条路线**：本篇把隔离与审计焊进架构（每 Agent 独立容器 + CEL + Fail-Closed + 前置审计），牺牲体验换可控；那个把权限全开（`danger-full-access` + `approvalPolicy: never`，官方明说不是安全边界）换顺畅，用 PolyForm Noncommercial 许可。检索 "OpenBot" 时按 owner 区分：`CopilotKit/OpenBot` vs `nightly-labs/openbot`。
+
 **1. 与最近归档的"生产级 Agent 安全"谱系闭环：**
 
 | 维度 | OpenBot | AgentDesk | Prime Agent | BrowserOS |

@@ -127,3 +127,11 @@
 - 封面：assets/2026-10-25-answer-me-with-html-AI回答变一页HTML/cover.jpg
 - 核实：GitHub API 4,435⭐/301fork/MIT，创建 2026-10-02，日更；本地 node v22.23.3 达标，~/.answer-me-with-html 未装
 - 索引：快速导航 +1（367 行）、README 366 篇
+
+## [2026-11-19] archive | 又一个开源工具火了：同时跑 Codex、Claude、Grok，还能互相派活（微信公众号·AI开源无界）
+- 正文：技能文档/2026-10-29-OpenBot多CLI桌面工作台-同时跑Codex-Claude-Grok.md（11.2KB，无内嵌图：Firecrawl 仅返回 CDN 描述性截图，产品界面不可复现）
+- 核实（gh api 实测，非文章口径）：9,008⭐/870 fork/3,204 open issues/PolyForm Noncommercial 1.0.0（非 OSI 开源）/TypeScript/08-12 建库·08-13 首版/131 release 99 天/最新 v0.73.0-11-18/49 贡献者
+- 关键风险：danger-full-access + approvalPolicy:never，README 明说不是安全边界；商用需买授权（0.1.11 及之前 Apache-2.0）
+- 消歧：与 09-04 归档的 CopilotKit OpenBot 同名异项目，两篇已双向互链
+- 接入价值：README 的 ACP 名单含 Hermes Agent——现有栈可直接作为一个 agent 被调度
+- 索引：快速导航 +1（Claude Code & Codex 节首行）、README 411 篇
