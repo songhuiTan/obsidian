@@ -135,3 +135,107 @@
 - 消歧：与 09-04 归档的 CopilotKit OpenBot 同名异项目，两篇已双向互链
 - 接入价值：README 的 ACP 名单含 Hermes Agent——现有栈可直接作为一个 agent 被调度
 - 索引：快速导航 +1（Claude Code & Codex 节首行）、README 411 篇
+
+## [2026-11-23] lint | 第22次健康检查 — 每周例行（**首次双 Wiki 层扫描**）
+- 扫描范围：**两套 Layer 2 同时体检**
+  - **A. Vault 根 wiki**：24 页（16 entities + 6 concepts + 0 comparisons + 2 queries）
+  - **B. `知识库/` 内 wiki**：32 页（14 entities + 13 concepts + 5 comparisons + 0 queries）— 第1次跑完整 lint（上次 2026-10-26 只是初始化检查）
+  - Layer 1：`知识库/` 466 篇 md（450 归档文章 + 16 其他）；raw/ 7 文件
+- ⚖️ **降频规则判定：A 层 24 页 md5 全等（`9ce5006`），最新 mtime 仍 2026-10-12 — 第 23 周零改动；B 层自 2026-07-21 起 18 周零改动。变化全部在 Layer 1（+7 篇）。按规则简报投递。**
+
+### 🔴 CRITICAL — 断链
+- **A 层：12 个唯一目标 / 16 处引用（本轮首次把 `[[wikilink]]` 示例误报剔除，实际有效目标 11 个）**
+  - `entities/anthropic.md` → [[openai]]（×1）
+  - `entities/book-to-skill.md` → [[skill-development]], [[knowledge-management]]
+  - `entities/claude-code.md` → [[stitch-2.0]]
+  - `entities/compound-engineering.md` → [[knowledge-management]]
+  - `entities/myharness.md` → [[gstack]]（×2 同页重复）
+  - `entities/openclaw.md` → [[instreet]]
+  - `entities/opencli.md` → [[agent-reach]], [[bb-browser]]
+  - `entities/openspace.md` → [[skill-development]]
+  - `entities/skilldag.md` → [[skill-development]]
+  - `concepts/neuro-symbolic-ai.md` → [[harness-architecture]]
+  - `concepts/知识蒸馏.md` → [[moonshot-ai]], [[openai]], [[xai]]
+  - `concepts/llm-wiki-pattern.md` → [[wikilink]] ← **示例性文本，非真实断链，建议改写为代码块**
+- **B 层（新发现，🔴 首报）：11 个唯一目标 / 约 50 处引用 —— 根因是「显示名当 slug 用」**
+  - `[[Claude Code]]` → 应为 `[[entities/claude-code|Claude Code]]`（7 页引用：corecoder, openclaw, opendev, openspace, pilotdeck, trellis, workbuddy）
+  - `[[Hermes Agent]]` → 应为 `hermes-agent`（6 页）｜`[[OpenClaw]]`（4）｜`[[OpenSpace]]`（4）｜`[[Trellis]]`（6）｜`[[WorkBuddy]]`（6）｜`[[PilotDeck]]`（2）｜`[[CoreCoder]]`（1）｜`[[OpenDev]]`（1）
+  - `[[DeerFlow]]`（openclaw.md）｜`[[Superpowers]]`（trellis.md）→ 无对应页，属实缺失目标
+  - **修复方式（绿灯，纯格式）：** 统一改为 `[[entities/<slug>|<显示名>]]` 全路径形式 —— 11 个目标里 9 个一键可修，2 个需新建页或去掉链接
+
+### 🔴 CRITICAL — 红绿灯违规
+- **红灯：A 层 24/24 页 `confidence: high`，无一获人类签字（连续 22 周）**
+- **红灯：A 层 2 个查询页（`openclaw-web-search-tools`, `wechat-access-methods`）AI 单方面归档未审批（连续 22 周）**
+- **黄灯：A 层 18 个标签未纳入 SCHEMA 体系**（agent, ai-coding, architecture, browser, china, cli, cloud, company, knowledge-mgmt, lab, model, multi-agent, open-source, platform, practice, research, skill, workflow）
+- **黄灯：B 层 1 个标签未纳入体系** —— `governance`（用于 `知识库/concepts/agent-governance.md`）
+
+### 🟡 HIGH — 过期内容 / 索引完整性
+- **A 层过期：21/24 页超 90 天**（持平第 20 次）。13 页 2026-05-05 → 202 天；6 页 2026-06-04 → 172 天；`feishu-api-access` 98 天, `hermes-agent` 98 天
+- **B 层过期（新发现，🟡）：32/32 页 100% 越过 90 天线**
+  - `知识库/entities`+`concepts`+`comparisons` 共 32 页，全部 `updated: 2026-07-21` → **125 天**
+  - 属结构性停更，不是个别页问题
+- **索引占位 — A 层：23 个条目指向不存在的页面**（第 14–21 次一致）
+  - `agent-design-principles, agent-memory-system, agent-reach, ai-coding-practice, bb-browser, clawdbot, control-center, free-code, gstack, gstack-vs-ce, harness-architecture, harness-comparison, instreet, knowledge-management, last30days-cn, news-aggregator, obsidian-direct, playwright-scraper, retrospective-methods, skill-development, skywork-ppt, workflow-automation, zread-cli`
+  - 反向完整 ✅（除 `deerflow-2.0` 外无「有页面未入索引」；`deerflow-2.0` 实际已在 index 第 15 行，正则未匹配 → 确认无问题）
+- **索引占位 — B 层：0** ✅ 32 页全部在 `知识库/index.md` 中，无重复条目（32/32 完整）
+- **A 层 index「知识库来源映射」表仍过期（第 4 周）**
+  - 表内 `技能文档 36 / 教程指南 3 / 复盘日记 3`，实际 **402 / 5 / 2**
+  - 另列已不存在的 `技能文档/开源工具/` 单列行（该目录实际存在但只有 1 篇；`技能文档/hermes-llm-wiki实战/` 未列）
+  - **B 层 index 同类问题：表内「技能/工具/框架分析（269 篇）」，实际 411 篇 — 落后 142 篇**
+- **raw/ 源漂移：0** ✅ 第 3 周问题**已消解** —— 2026-11-18 commit `298a169` 修正了 strip 口径，7/7 文件 `lstrip('\n')` 后 sha256 全部匹配。
+  - ⚠️ 但 `hermes-full-config-guide.md` 与 `hermes-llm-wiki-实战-2026-04-17.md` 正文内**仍残留第二层完整 YAML frontmatter**（源文章自带），只是摘要口径已对齐。建议下次一并清掉，避免后续阅读混淆。
+
+### 🟢 MEDIUM — 孤儿页 / 格式
+- **孤儿页 — A 层 7 个**（持平第 20 次）：`book-to-skill, coze, langgraph, neuro-symbolic-ai, openclaw-web-search-tools, skilldag, wechat-access-methods`
+- **孤儿页 — B 层 12 个（新发现）**：`agent-observability, agentscope-vs-langgraph, claude-code-vs-codex, context-engineering, corecoder, harness-framework-comparison, langgraph-vs-deepagents-vs-hermes, memory-systems, openclaw, opendev, pilotdeck, rag-architecture-comparison`
+  - 注意 `openclaw` 是 B 层最多被引用的实体之一，却自身无入站 —— 因 B 层 index 用路径式 `[[entities/openclaw|OpenClaw]]`，其他页用显示名，两边对不上
+- **出站链接：A 层 24/24 ✅（每页 ≥2）；B 层 32/32 ✅**
+- **Frontmatter：A 层 24/24 六项齐全 ✅；B 层 32/32 六项齐全 ✅**
+- **无 contested / contradictions ✅（两套 Wiki 层均 0）**
+- **confidence: low / medium：0 ✅**（全部 high —— 也正因此红灯项持续）
+- **>200 行页面：0 ✅**（最大 `concepts/feishu-api-access.md` 190 行，距阈值 10 行；B 层最大 65 行）
+- **`知识库/知识库/` 嵌套目录：已消失 ✅**（11-18 commit 清理完成，第 3 周问题闭环）
+- **Log：A 层 33 → 34 条，未达 500 无需轮转 ✅；B 层 12 条 ✅**
+
+### ℹ️ 观察 — 两套 Wiki 并存的架构风险（本轮最重要发现）
+- **A 层（vault 根 24 页）与 B 层（`知识库/` 内 32 页）是两套独立 Wiki，内容大面积重叠，从未互通**
+  - 同名实体两处都有：`openclaw, openspace, claude-code, langgraph, hermes-agent`
+  - 两套 index 互不引用，两套 log 各写各的（A 层 11-16 在记，B 层 11-19 在记）
+  - 两边都自称是「Layer 2 wiki」
+- **后果：** 断链/孤儿/过期三类问题在两边重复发生，修一遍要修两处；A 层 index 有 23 个占位条目，其中 `agent-reach, bb-browser, gstack, harness-architecture, instreet, knowledge-management, skill-development` 等 7 个在 B 层或 Layer 1 中**实际存在内容**，只是 A 层没有对应页
+- **建议（黄灯，等小谭定方向）：** 二选一 ——
+  - **① 合并：** 以 `知识库/` 为唯一 wiki 根（它更晚、更完整、路径自洽），A 层 24 页内容并入后归档 `_archive/vault-root-wiki/`，SCHEMA/index/log 三件套迁到 `知识库/`
+  - **② 分工：** A 层专注 OpenClaw/Claude Code 早期 8 篇原始素材（2026-05），B 层专注 2026-07 后的框架/概念体系；两套 index 互相加一行「另一套见 X」消歧
+  - 在方向定下来之前，**不建议我再单点修任何一边的断链** —— 修完可能被合并作废
+
+### ⚠️ 脱节继续扩大
+- Layer 1：459 → **466 篇**（+7）；两套 Wiki 层合计 56 页，仍 0 新增
+- A 层自 2026-06-04 起 **24 周零摄入**；B 层自 2026-07-21 起 **18 周零摄入**
+- 本周新增素材（高价值，未经摄入）：
+  - `2026-11-17-LoopForge-腾讯云端自进化研发平台`、`2026-11-16-Anthropic-Always-on-Agents-常驻智能体落地框架` → harness 主题（B 层 `harness-engineering` 现成更新源）
+  - `2026-11-17-Agent评测白皮书-业务实践篇-商家AI助手评测与优化闭环` → B 层 `agent-evaluation`（**正好是 B 层过期 125 天的 13 个概念页之一**）
+  - `2026-11-18-Super-agent设计探索-DeepSeek-Harness团队原文` → `harness-engineering` / `multi-agent-orchestration`
+  - `2026-11-16-用Super-agent理念拆解Octop团队模式`、`2026-10-15-自托管AI-Agent开源项目-腾讯Octop` → 候选新 entity（Octop）
+  - `2026-11-14-Impeccable-给Codex装上UI设计Skill` → `entities/codex`
+  - `2026-10-04-Hindsight-Vectorize开源Agent记忆引擎` → A 层 `entities/hindsight` 已有页，**现成更新源可消过期项**
+  - `2026-10-29-OpenBot多CLI桌面工作台`、`2026-09-04-OpenBot-每Agent独立电脑安全网关` → 候选新 entity
+
+### 📊 趋势对比（vs 第 20 次 2026-11-16）
+| 指标 | 第20次 | 本次 | 变化 |
+|------|--------|------|------|
+| A 层断链目标 | 11 | 11 | 持平（第 22 周） |
+| B 层断链目标 | 未扫描 | 11 | 🆕 首报 |
+| A 层孤儿 | 7 | 7 | 持平 |
+| B 层孤儿 | 未扫描 | 12 | 🆕 首报 |
+| A 层索引占位 | 24 | 23 | ↓1（`deerflow-2.0` 误报修正） |
+| 过期页 A/B | 21 / — | 21 / 32 | B 层 100% |
+| raw 源漂移 | 2 | **0** | ✅ 闭环 |
+| 红绿灯红灯项 | 26 | 26 | 持平（第 22 周） |
+| confidence:high 未签字 | 24 | 24 | 持平 |
+
+### 待决清单（累积，全部等小谭一句话）
+- **(A) 两套 Wiki 合并还是分工？** ← **新增，优先级最高，不定这个其他修复都是白做**
+- **(B)** 绿灯修复包清零 A 层 11 个断链目标 + B 层 9 个显示名断链（纯格式，一次可消 20 个 🔴）
+- **(C)** 一次性签字 A 层 24 页 confidence:high + 追认 2 查询页
+- **(D)** 19 个未纳入体系标签（A 层 18 + B 层 1）是否补进 taxonomy
+- 第 15 次提出，等待第 70 天
