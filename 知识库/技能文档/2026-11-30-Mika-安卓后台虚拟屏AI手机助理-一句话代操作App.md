@@ -1,9 +1,23 @@
 ---
-title: "分享一款惊艳的开源项目，一句话让 AI 替你翻微信、点外卖、筛岗位"
-source: "芋道源码"
-source_url: "https://mp.weixin.qq.com/s/16N3tnoUElCptTt7HzZx9Q"
-date: "2026-11-29"
-tags: [AI, Agent, Android, 移动Agent, 虚拟屏, 开源, Kotlin, 无障碍服务]
+type: note
+title: 分享一款惊艳的开源项目，一句话让 AI 替你翻微信、点外卖、筛岗位
+date: '2026-11-29'
+source: 芋道源码
+source_url: 'https://mp.weixin.qq.com/s/16N3tnoUElCptTt7HzZx9Q'
+captured_at: '2026-11-30T02:33:48.568Z'
+captured_via: capture-cli
+ingested_via: put_page
+ingested_at: '2026-11-30T02:33:49.266Z'
+source_kind: put_page
+tags:
+  - 开源
+  - 无障碍服务
+  - 虚拟屏
+  - Agent
+  - 移动Agent
+  - AI
+  - Android
+  - Kotlin
 ---
 
 > 把手机上的重复操作交给后台虚拟屏。
