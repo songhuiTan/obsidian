@@ -1,23 +1,27 @@
 ---
 type: concept
-title: "用 LoopForge 迭代 LoopForge：24 小时 AI 研发工作台实操"
+title: 用 LoopForge 迭代 LoopForge：24 小时 AI 研发工作台实操
 date: '2026-11-26'
-source: "腾讯云开发者"
-author: "胡丰"
-source_url: "https://mp.weixin.qq.com/s/R14nVl-BAUJHdPhMOav7Fg"
-source_2: "腾讯技术工程"
-source_url_2: "https://mp.weixin.qq.com/s/sHfW4LA9-z-oCV92-it2yg"
-merged_note: "同一作者（胡丰/cocofhu）同文二次发布；11-30 版补全 5 个定时任务完整 Prompt 原文，已合并入本篇"
-github: "https://github.com/Tencent/LoopForge"
-source_kind: manual_archive
+author: 胡丰
+github: 'https://github.com/Tencent/LoopForge'
+source: 腾讯云开发者
+source_2: 腾讯技术工程
+source_url: 'https://mp.weixin.qq.com/s/R14nVl-BAUJHdPhMOav7Fg'
+captured_at: '2026-11-30T14:24:24.945Z'
+merged_note: 同一作者（胡丰/cocofhu）同文二次发布；11-30 版补全 5 个定时任务完整 Prompt 原文，已合并入本篇
+source_kind: put_page
+captured_via: capture-cli
+source_url_2: 'https://mp.weixin.qq.com/s/sHfW4LA9-z-oCV92-it2yg'
+ingested_via: put_page
+ingested_at: '2026-11-30T14:24:26.861Z'
 tags:
-  - AI-Agent
-  - LoopForge
-  - SOP流水线
   - 定时任务
-  - Coding-Agent
   - 自举
+  - AI-Agent
+  - Coding-Agent
+  - LoopForge
   - RSI
+  - SOP流水线
 ---
 
 # 用 LoopForge 迭代 LoopForge：24 小时 AI 研发工作台
