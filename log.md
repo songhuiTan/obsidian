@@ -807,3 +807,33 @@
 - **(C)** 一次性签字 A 层 24 页 confidence:high + 追认 2 查询页
 - **(D)** 19 个未纳入体系标签（A 层 18 + B 层 1）是否补进 taxonomy
 - 第 15 次提出，等待第 70 天
+
+## [2026-11-30] lint | 第23次健康检查 — 每周例行（双 Wiki 层）
+- 扫描：A 层 vault 根 24 页（16 entities + 6 concepts + 0 comparisons + 2 queries）+ B 层 `知识库/` 内 32 页（14+13+5+0）+ Layer 1 `知识库/` 473 篇 md + raw/ 7 文件
+- ⚖️ **降频判定：A 层 24 页 md5 聚合 `9ce5006a…` 与上次逐字节相同（最新 mtime 仍 2026-10-12）— 第 24 周零改动；B 层聚合 `143d5c1f…` 不变，最新 mtime 仍 2026-07-21 — 第 19 周零改动。变化全部在 Layer 1（+7 篇）。本报告按简报口径，冻结项一行带过。**
+- 🔴 **断链：A 层 11 目标 / 14 处（与第 22 次逐一相同）；B 层 11 目标 / 约 50 处（显示名当 slug，同第 22 次）**
+  - A：openai, skill-development(×3), knowledge-management(×2), gstack(×2), harness-architecture, instreet, agent-reach, bb-browser, stitch-2.0, moonshot-ai, xai
+  - B：Claude Code(14)、Trellis(10)、WorkBuddy(11)、OpenClaw(8)、OpenSpace(6)、Hermes Agent(6)、PilotDeck(3)、CoreCoder(2)、OpenDev(2) + 真缺失 DeerFlow、Superpowers
+  - `[[wikilink]]` 示例：本次已剔除，不重复计入
+- 🔴 **红绿灯违规（红灯）：A 层 24/24 页 `confidence: high` 无一获签字（第 23 周）；2 查询页 AI 单方面归档未审批（第 23 周）**
+- 🔴 **红绿灯违规（红灯）：B 层 32/32 页 `confidence: low`** — AI 自行打了低置信度标记，属黄灯（过时内容作废）范畴被 AI 单方面处理，需小谭复核是否应改 medium 或签字
+- 🟡 **过期：A 层 21/24（13 页 209 天 / 6 页 179 天 / 2 页 feishu-api-access+hermes-agent 105 天）持平；B 层 32/32 全部 132 天（2026-07-21）** — 结构性停更
+- 🟡 **索引占位：A 层 24 条指向不存在页面（清单同第 22 次）；B 层 0 ✅，但 B 层 index 映射表「269 篇」实际 419，落后 150 篇**
+- 🟡 **A 层 index「知识库来源映射」表第 5 周过期**：技能文档 36→实际 419、教程指南 3→5、复盘日记 3→2；另 `技能文档/开源工具/` 单列行（实际 1 篇）
+- 🟡 **孤儿页：A 层 7 个（book-to-skill, coze, langgraph, skilldag, neuro-symbolic-ai, openclaw-web-search-tools, wechat-access-methods）持平；B 层 12 个**（corecoder, openclaw, opendev, pilotdeck, agent-observability, context-engineering, memory-systems + 5 个 comparisons）持平
+- 🟡 **未纳入 taxonomy 标签：A 层 16 个（model, lab, ai-coding, cli, multi-agent, china, cloud, platform, browser, orchestration, research, api, optimization, configuration, customization, technique）— 第 22 周持平**；B 层 14 个（methodology×14, orchestration×12, skill-system×10, production×8, enterprise×6, evaluation×4, knowledge-base×3, codex×2, hermes, aiops, aigc, governance, mcp, archive）
+- 🟡 `concepts/feishu-api-access.md` 190 行（第 19 次预警，距阈值 10 行）
+- 🟢 出站链接 A 24/24、B 32/32 达标 ✅；六项必填 frontmatter A 24/24、B 32/32 齐全 ✅；无 contested / contradictions ✅（两层均 0）；无 >200 行页面 ✅
+- 🟢 **raw/ 源漂移 0 ✅ 第 2 周维持**：7/7 文件 strip 口径 sha256 全匹配。⚠️ 遗留：`hermes-feishu-resource-library.md`、`hermes-full-config-guide.md`、`hermes-llm-wiki-实战-2026-04-17.md` 正文内仍嵌源文章自带第二层 YAML frontmatter（本次新确认 feishu 那篇也有），建议下次清掉
+- 🟢 Log：A 层 34→35 条、B 层 12 条，均未达 500 ✅；`知识库/知识库/` 嵌套目录仍无 ✅
+- 🟢 **知识库计数自洽（更新）：README「419 篇」/ 快速导航 header「418 篇」（⬅ 两处不一致，第 1 周）/ 实际 `技能文档/` 419 篇。** 以 README 419 为基线 +N，勿用 find 重算。**建议把快速导航 header 改为 419**
+- ⚠️ **脱节继续扩大：Layer 1 466 → 473 篇（+7）**，A 层 24 周零摄入、B 层 19 周零摄入。本周新增可用素材（未经摄入）：
+  - `2026-11-26-腾讯Octop-Memory-Agent长期记忆五环节可编排` → B 层 `concepts/memory-systems`（⚠️ 该页当前是孤儿 + confidence:low，正好一并解决）
+  - `2026-11-17-LoopForge-腾讯云端自进化研发平台`、`2026-11-26-用LoopForge迭代LoopForge-24小时AI研发工作台实操` → B 层 `concepts/harness-engineering` / `loop-engineering`
+  - `2026-10-31-Super-agent设计探索-DeepSeek-Harness团队原文`、`2026-11-25-深度解析DeepSeek-Super-agent-多端协同自主Agent设计` → B 层 `multi-agent-orchestration`
+  - `2026-11-14-Impeccable-给Codex装上UI设计Skill` → B 层 `entities/codex`（当前 confidence:low）
+  - `2026-11-26-MacRemote-让远程AI-Agent调用Mac上的工具`、`2026-11-26-OpenCoDesign-AI直接出可点原型` → 候选新 entity
+  - `2026-06-28-Function-Call-MCP-工具治理` → B 层 `concepts/mcp`；`2026-07-09-免费开源-烧了1亿Token原型Skill` → B 层 `skill-system`
+- 🔍 **新发现（结构层，非新增问题）：A 层 index 48 条中 24 条为占位、B 层 index 32/32 全有页。两套 Wiki 并存问题自第 22 次提出后仍无方向，故本轮继续不对任何一侧单点修复。**
+- 趋势（vs 第 22 次）：A 断链 11 持平｜B 断链 11 持平｜A 孤儿 7 持平｜B 孤儿 12 持平｜A 索引占位 24 vs 23（+1，口径复核后确认为 24）｜过期 A 21 / B 32 持平｜raw 漂移 0 持平｜红灯项 26+32 持平
+- 待决清单（第 16 次提出，等待第 77 天）：**(A)** 两套 Wiki 合并还是分工 ← 不定这个其他修复都是白做；**(B)** 绿灯修复包清零 A 层 11 + B 层 9 个显示名断链；**(C)** 签字 A 层 24 页 high + B 层 32 页 low 定性 + 追认 2 查询页；**(D)** 30 个未纳入标签是否补进 taxonomy；**(E)** 快速导航 header 418→419

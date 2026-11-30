@@ -318,4 +318,10 @@ class ToolGatewayClient:
 
 ---
 
+## 关联阅读
+
+- [[技能文档/2026-11-26-MacRemote-让远程AI-Agent调用Mac上的工具|MacRemote：让远程 AI Agent 调用 Mac 上的工具]] — 本文讲企业级 MCP 工具治理的"该怎么做"，MacRemote 是同思路在**个人 Mac 上的最小落地实现**：无 Shell（钉死可执行文件+参数，禁管道/通配符/`~` 展开）、只读/写入/破坏性三级风险标注、Always Allow 绑定「应用+工具+实际命令」三元组、审批前先校验参数（不合格不弹窗）。可直接对照本文第二节的权限分层与第十九节审批设计看
+
+---
+
 *下一篇：从 Prompt Engineering 到 Context Engineering：Agent 如何设计模型每一步看到的世界*

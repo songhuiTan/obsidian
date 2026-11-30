@@ -319,6 +319,10 @@ SkillClaw 让经验从会话中产生，Nacos 让经验进入团队 Registry。�
 
 我们也欢迎开源社区一起参与：试用 MVP，提供真实使用场景，反馈你们希望如何管理和分发 Agent Skills——让 Agent 的经验不再散落在一次次个人对话里，而是成为可以被团队共享、持续演化的开源 AI 资产。
 
+## 延伸阅读
+
+- [[2026-11-30-腾讯teamai-cli-用Git统一分发全组AI技能与规则]] — **≠ 本篇（必读对照）**：本篇 `AMAP-ML/SkillClaw` 走 Nacos 注册中心做技能的「发现/生成/治理/灰度」，需运维一套注册中心；那篇 `Tencent/teamai-cli` 走纯 Git + 会话钩子做「分发/同步/留档」，零基础设施但治理能力仅止于 Git 所能给的。要做技能灰度发布看本篇，要零成本让全组配置自动拉齐看那篇。
+
 ## 相关链接
 
 [1] 《SkillClaw: Let Skills Evolve Collectively with Agentic Evolver》

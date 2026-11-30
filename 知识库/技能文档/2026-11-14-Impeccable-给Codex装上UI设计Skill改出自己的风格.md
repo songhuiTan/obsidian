@@ -224,6 +224,7 @@ $impeccable generate 3 layout variants of the account overview KPI section
 - [[2026-11-12-Modern-Web-Guidance-给AI装现代Web知识大脑]] — 同一条路线：给 Agent 补"现代 Web/设计的领域知识"，那是知识层，这篇是执行层
 - [[2026-06-26-Penpot-开源设计平台-AI直接读设计稿]] — 设计稿到代码的另一条路（结构化读取 vs 语义化指挥）
 - [[2026-06-16-9张AI生成的图吃透任何一个前端项目]] — 前端项目理解，与本文的"改了再说"形成前后端分工
+- [[2026-11-26-OpenCoDesign-AI直接出可点原型-本地优先开源设计工具]] — 同赛道的**不同分层**：Impeccable 是「给已有编码 Agent 注入设计品味」（Skill 路线），Open CoDesign 是「独立的本地设计 Agent」（应用路线）。它的 `DESIGN.md` 把品牌 token 存成可编辑文件而非模型记忆，与本文"硬规则写死 token 表"的思路同源
 
 ## 归档日志
 

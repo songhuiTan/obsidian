@@ -34,6 +34,10 @@ GitHub: [pmlaowangba-lab/laowangba-pmprototype-skill](https://github.com/pmlaowa
 - 颜色/间距/字号/圆角写死 token 表 → 防止抽卡
 - v0.1 版 Figma 执行侧复杂页面偶尔丢 region 结构，需手动 patch
 
+## 关联阅读
+
+- [[2026-11-26-OpenCoDesign-AI直接出可点原型-本地优先开源设计工具]] — 同目标的两条实现路径：本文是**纯 Skill**方案（硬规则 + 7 道强制检查 + 写死 token 表防抽卡），Open CoDesign 是**独立桌面 Agent**方案（工作区 + 批注定点改 + 参数滑块 + `DESIGN.md` 存 token）。两者都撞在同一个坑上——"用自然语言约束 AI 审美行不通"，只是解法不同：一个靠检查清单，一个靠把变量暴露成滑块
+
 ## 归档日志
 
 - 2026-07-16 归档

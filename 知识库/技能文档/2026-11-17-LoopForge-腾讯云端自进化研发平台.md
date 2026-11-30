@@ -232,6 +232,7 @@ tags:
 
 ## 相关阅读
 
+- [[技能文档/2026-11-26-用LoopForge迭代LoopForge-24小时AI研发工作台实操|用 LoopForge 迭代 LoopForge：24 小时研发工作台实操]]（**本文的施工篇，必读配套**：10 步部署、5 个定时任务完整 Prompt、错峰咬合排班；⚠️ 同时记录了 #717 —— 常规 SOP run 代码丢失、质量门禁全绿但产物蒸发的实证）
 - [[技能文档/2026-11-16-用Super-agent理念拆解Octop团队模式|用 Super-agent 的理念，拆解 Octop 团队模式]]（同源续作：DeepSeek《Super-agent 设计探索》的五组件拆解，本文与之互为对照）
 - [[技能文档/2026-10-15-自托管AI-Agent开源项目-腾讯Octop|腾讯 Octop：自托管 AI Agent 开源项目]]（腾讯另一个 Agent 开源项目实测）
 - [[技能文档/2026-11-16-Anthropic-Always-on-Agents-常驻智能体落地框架|Anthropic Always-on Agents 常驻智能体落地框架]]（常驻智能体的组件视角）
