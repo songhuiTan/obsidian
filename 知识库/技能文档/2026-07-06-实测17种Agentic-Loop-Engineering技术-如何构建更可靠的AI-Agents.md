@@ -50,3 +50,5 @@ Loop Engineering 是让 Agentic Systems 真正变得可靠的最新方法。核�
 - **Memory**：BGE embeddings + cosine similarity dot product
 - **Tools**：Python subprocess executor + ReAct loop
 - **Coordination**：shared registry（target → owner mapping）
+
+> 延伸阅读：[[2026-12-07-Agent设计与落地经验-从不要复杂化到可评估可迭代可长期对话]] — 单 Agent 落地实操：12 件套 checklist + 评估十条
