@@ -837,3 +837,45 @@
 - 🔍 **新发现（结构层，非新增问题）：A 层 index 48 条中 24 条为占位、B 层 index 32/32 全有页。两套 Wiki 并存问题自第 22 次提出后仍无方向，故本轮继续不对任何一侧单点修复。**
 - 趋势（vs 第 22 次）：A 断链 11 持平｜B 断链 11 持平｜A 孤儿 7 持平｜B 孤儿 12 持平｜A 索引占位 24 vs 23（+1，口径复核后确认为 24）｜过期 A 21 / B 32 持平｜raw 漂移 0 持平｜红灯项 26+32 持平
 - 待决清单（第 16 次提出，等待第 77 天）：**(A)** 两套 Wiki 合并还是分工 ← 不定这个其他修复都是白做；**(B)** 绿灯修复包清零 A 层 11 + B 层 9 个显示名断链；**(C)** 签字 A 层 24 页 high + B 层 32 页 low 定性 + 追认 2 查询页；**(D)** 30 个未纳入标签是否补进 taxonomy；**(E)** 快速导航 header 418→419
+
+## [2026-12-07] lint | 第24次健康检查 — 每周例行（双 Wiki 层）
+- 扫描：A 层 vault 根 24 页（16 entities + 6 concepts + 0 comparisons + 2 queries）+ B 层 `知识库/` 内 32 页（14+13+5+0）+ Layer 1 `知识库/` 443 篇 md + raw/ 7 文件
+- ⚖️ **两套 Wiki 层均零改动第 9 周**：A 层最新 mtime 仍 2026-10-12，B 层仍 2026-07-21。变化只在 Layer 1（412 → 443 篇，+31）。故本轮沿用简报口径，冻结项一行带过。
+- 🔴 **断链：A 层 12 个目标 / 17 处（较第 23 次 +1 目标 +3 处）**：openai, skill-development(×3), knowledge-management(×2), gstack(×2), harness-architecture, instreet, agent-reach, bb-browser, stitch-2.0, moonshot-ai, xai + **`wikilink`（`concepts/llm-wiki-pattern.md` 内 `[[wikilink]]` 字面示例，非真断链 — 建议改行内代码块）**
+- 🔴 **断链：B 层 11 个目标 / 64 处**：9 个是「显示名当 slug」纯格式问题（Claude Code×14、WorkBuddy×11、Trellis×10、OpenClaw×8、Hermes Agent×6、OpenSpace×6、PilotDeck×3、OpenDev×2、CoreCoder×2 = 62 处，对应小写 slug 页均存在，**一次批量替换即可清零**）；2 个真缺失：**DeerFlow、Superpowers**（无对应页，建议建页或降级为纯文本）
+- 🔴 **红绿灯违规（红灯）：A 层 24/24 页 `confidence: high` 无一获签字（第 24 周）**；2 个 queries 页（openclaw-web-search-tools、wechat-access-methods）AI 单方面归档未审批（第 24 周）
+- 🟢 **B 层 confidence 已由上一轮 `low` 全部改为 `medium`（32/32）** — 说明此前「AI 自打 low」问题已被处理过一次；但 medium 仍属 AI 单方面定性，请小谭确认是否达标或需签字
+- 🟡 **过期：A 层 21/24（13 页 216 天 / 6 页 186 天 / 2 页 112 天）持平；B 层 32/32 全部 139 天** — 结构性停更，属黄灯「过时内容作废」待人类裁决
+- 🟡 **孤儿页：A 层 7 个持平**（book-to-skill, coze, langgraph, skilldag, neuro-symbolic-ai, openclaw-web-search-tools, wechat-access-methods）；**B 层 12 个持平**（corecoder, openclaw, opendev, pilotdeck, agent-observability, context-engineering, memory-systems + 5 个 comparisons 全部无入站）
+- 🟢 **索引完整性：两层均 0 未入索引 ✅**（A 24/24、B 32/32 全在 index.md 中；B 层用路径式链接 `entities/x|显示名`，Obsidian 正常解析）
+- 🟡 **索引占位：A 层 index 48 条中 24 条指向不存在页面（持平第 23 次）** — 清单：agent-design-principles, agent-memory-system, agent-reach, ai-coding-practice, bb-browser, clawdbot, control-center, free-code, gstack, gstack-vs-ce, harness-architecture, harness-comparison, instreet, knowledge-management, last30days-cn, news-aggregator, obsidian-direct, playwright-scraper, retrospective-methods, skill-development, skywork-ppt, stitch-2.0, workflow-automation, zread-cli。**这是断链的主要来源，建议二选一：建页 or 从 index 移除**
+- 🟢 **Frontmatter：两层六项必填全齐 ✅**（A 24/24、B 32/32）
+- 🟢 **constested / contradictions：两层均 0 ✅**；无 confidence: low 页面 ✅
+- 🟢 **大页面：无 >200 行页面 ✅**；但 `concepts/feishu-api-access.md` 190 行（第 20 次预警，距阈值 10 行）
+- 🟡 **未纳入 taxonomy 标签：A 层 16 个**（model, lab, ai-coding, cli, multi-agent, china, cloud, platform, browser, orchestration, research, api, optimization, configuration, customization, technique）；**B 层 14 个**（methodology, orchestration, skill-system, production, enterprise, evaluation, knowledge-base, codex, hermes, aiops, aigc, governance, mcp, archive）— 黄灯「新标签添加」待确认
+- 🟢 **raw/ 源漂移 0 ✅ 第 3 周维持**：7/7 文件按 `body_lstrip` 口径 sha256 全匹配（首轮误报为 DRIFT 系口径未去首行空行所致，已复核）
+- 🟢 Log：A 层 36 条、B 层 13 条，均未达 500 ✅
+- 🟢 **知识库计数已自洽（本项目首见）**：技能文档 427 篇（含 2 子目录）在 README / 快速导航 / 磁盘三方一致 ✅。Layer 1 全量 443 篇。**⚠️ 上轮记录「473 篇」应为口径错误（含 wiki 层或重复计入），本轮已更正为 443**
+- ⚠️ **根目录残留空文件 5 个**（非 wiki 层）：`2026-06-02.md`、`2026-10-21.md`、`zai.md`、`教程指南.md`（均 0 字节）、`未命名.base`（40 字节）— 建议清扫
+- ⚠️ **脱节持续**：Layer 1 443 篇 vs A 层 9 周零摄入、B 层 9 周零摄入。高价值未摄入素材（累积）：`2026-11-26-腾讯Octop-Memory-Agent长期记忆五环节` → B 层 memory-systems（该页孤儿+待更新）；`2026-11-17-LoopForge` / `2026-11-26-用LoopForge迭代LoopForge` → harness-engineering；`Super-agent 设计探索`系列 → multi-agent-orchestration；`2026-11-14-Impeccable-给Codex装UI设计Skill` → B 层 entities/codex
+
+### 📊 趋势对比（vs 第 23 次 2026-11-30）
+| 指标 | 第23次 | 本次 | 变化 |
+|------|--------|------|------|
+| A 层断链 | 11 目标/14 处 | 12 目标/17 处 | ↑1/↑3 |
+| B 层断链 | 11 目标/50 处 | 11 目标/64 处 | 持平（处数↑14） |
+| A 层孤儿 | 7 | 7 | 持平 |
+| B 层孤儿 | 12 | 12 | 持平 |
+| A 层索引占位 | 24 | 24 | 持平 |
+| 未入索引 | A0/B0 | A0/B0 | ✅ 持平 |
+| 过期页 A/B | 21/32 | 21/32 | 持平 |
+| confidence low | B 层 32 | **B 层 0** | ✅ low→medium |
+| raw 源漂移 | 0 | 0 | ✅ 持平 |
+| Layer 1 | 473（存疑） | 443（已核实） | 口径更正 |
+
+### 待决清单（累积，全部等小谭一句话）
+- **(A)** 两套 Wiki 合并还是分工？← 不定这个，A 层 24 条占位断链的「建页 or 删索引」无法决定（第 17 次提出，第 84 天）
+- **(B)** 绿灯修复包：B 层 62 处显示名断链批量替换 + A 层 `[[wikilink]]` 示例改代码块（纯格式，可一次清零 63 处 🔴）
+- **(C)** 签字：A 层 24 页 `confidence: high` + B 层 32 页 `medium` 定性 + 追认 2 个 queries 页
+- **(D)** 30 个未纳入标签是否补进 taxonomy
+- **(E)** 根目录 5 个空文件是否删除
