@@ -349,6 +349,7 @@ Router 调真实模型、Worker 用 Mock 模型，Trigger 到达速率从约 1 �
 - [[2026-11-08-Astron-Agent-科大讯飞企业级Agentic-Workflow平台开源拆解]] —— 企业级 Workflow 平台的另一种解法
 - [[2026-07-15-LangGraph-OpenAI-SDK-Skills-MCP都不是企业Agent最终答案]] —— 同样在讨论 Router/编排层定位
 - [[DeerFlow 2.0 - 字节Super Agent Harness-2026-03-27]] —— 字节同名概念，**注意区分**：那篇的 Super Agent 指单 Agent 能力上限，本文的 Super-agent 指架构形态
+- [[2026-12-07-Super-Agent到底超级在哪-腾讯技术工程五特性与四产品对比]] — 腾讯技术工程产品视角解读：五特性、架构五层、**四款成品产品（Grok Bot / Codex Dot / Claude Projects / Cursor Projects）形态横切** + 六条开放问题。从成品反推架构，与本文互补
 
 ## 归档日志
 

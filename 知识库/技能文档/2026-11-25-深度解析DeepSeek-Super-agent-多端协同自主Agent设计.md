@@ -162,6 +162,7 @@ Super-agent 用**异步执行**：触发耗时任务后立刻返回「任务已�
 - [[2026-11-16-Anthropic-Always-on-Agents-常驻智能体落地框架]] —— 同样做「Always Active」，另一家的解法
 - [[2026-11-02-卡兹克Agent自动化系统全景-事件中台与CI中台]] —— 事件中台视角
 - [[2026-11-24-GrokBot自动化任何事物-土豆姐10个动作]] —— 本篇提到的「Codex / Grok Bot 多 Session 需通信」，那篇是 Grok Bot 侧的方法论
+- [[2026-12-07-Super-Agent到底超级在哪-腾讯技术工程五特性与四产品对比]] — 腾讯技术工程产品视角解读：五特性、架构五层、**四款成品产品（Grok Bot / Codex Dot / Claude Projects / Cursor Projects）形态横切** + 六条开放问题。从成品反推架构，与本文互补
 
 ## 归档日志
 
