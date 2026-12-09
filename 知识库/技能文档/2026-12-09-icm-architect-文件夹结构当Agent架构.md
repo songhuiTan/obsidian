@@ -1,9 +1,22 @@
 ---
-title: "好家伙，GitHub 9.2k Star！icm-architect 想用文件夹代替复杂的 AI Agent 编排框架"
-source: "Github开源项目"
-source_url: "https://mp.weixin.qq.com/s/7CRO2_p89Pm-xBrXx6j_Bg"
-date: "2026-12-09"
-tags: [AI, Agent, 上下文工程, ICM, Agent-Skills, 开源, Python]
+type: note
+title: 好家伙，GitHub 9.2k Star！icm-architect 想用文件夹代替复杂的 AI Agent 编排框架
+date: '2026-12-09'
+source: Github开源项目
+source_url: 'https://mp.weixin.qq.com/s/7CRO2_p89Pm-xBrXx6j_Bg'
+captured_at: '2026-12-09T01:41:13.133Z'
+captured_via: capture-cli
+ingested_via: put_page
+ingested_at: '2026-12-09T01:41:14.518Z'
+source_kind: put_page
+tags:
+  - 上下文工程
+  - 开源
+  - Agent
+  - Agent-Skills
+  - AI
+  - ICM
+  - Python
 ---
 
 # icm-architect — 用文件夹结构当 Agent 架构，替代编排框架
