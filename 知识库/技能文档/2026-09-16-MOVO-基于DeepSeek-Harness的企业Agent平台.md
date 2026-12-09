@@ -52,7 +52,7 @@ cd movo && chmod +x movo && ./movo up
 # 打开 http://localhost:3000/admin/setup
 ```
 
-- GitHub：https://github.com/himovo/movo （42⭐ / 7 forks，2026-09-01 开源，v0.1.14，活跃开发中，单一公司 himovo 主导）
+- GitHub：https://github.com/himovo/movo （**2026-12-09 复核：833⭐ / 170 forks / 68 issues**，2026-09-01 开源，持续活跃，单一公司 himovo 主导｜归档当时为 42⭐，三个月增长 20 倍）
 - 官网：https://www.himovo.com ｜ 文档：https://www.himovo.com/guide/admin-overview.html
 - 要求：Git + Docker Desktop（或 Docker Engine + Compose v2）、8GB 内存、20GB 磁盘、至少一个模型 API 凭证
 - Docker Compose 默认启动 12 个服务：网关、2 个 Web 应用、3 个应用 API、DSH Runtime Host、文档 worker、MongoDB、Redis、Weaviate、一次性密钥引导服务
@@ -74,15 +74,16 @@ Python 72.1% / Vue 17.8% / TypeScript 7.4%。架构：用户工作空间与管�
 | 治理 | 模型/Skill/工具准入 | CEL 策略 Fail-Closed | 30 条不变量 | - |
 | 开源程度 | ⚠️ Community License（非 OSI） | MIT | MIT | 开源 |
 
-**2. 项目成熟度判断（42⭐ 需正视）**：按热门项目筛选标准，MOVO 目前星数很低（42⭐、7 forks、单贡献者、开源仅两周），处于极早期——文章是厂商视角的产品发布文，实质是软广。但它的**架构思路值得借鉴**：DSH Runtime + Enterprise Layer 分层，与 Hermes Agent（Runtime + 技能库 + TencentDB Memory + 各平台 Channel）是同构命题——Hermes 解决"Agent 怎么运行"，多用户/组织权限/配额/审计这类企业层是不同的问题域。
+**2. 项目成熟度判断（42⭐ 需正视）**：按热门项目筛选标准，MOVO 当时星数很低（42⭐、7 forks、开源仅两周），处于极早期——文章是厂商视角的产品发布文，实质是软广。**⚠️ 此判断已于 2026-12-09 修正：现为 833⭐ / 170 forks / 68 issues，三个月 20 倍增长，已有多方真实部署踩坑，不再属"无人使用的软广"阶段。详见 [[2026-11-16-MOVO多用户Runtime架构-几百人同时使用]]。**但它的**架构思路值得借鉴**：DSH Runtime + Enterprise Layer 分层，与 Hermes Agent（Runtime + 技能库 + TencentDB Memory + 各平台 Channel）是同构命题——Hermes 解决"Agent 怎么运行"，多用户/组织权限/配额/审计这类企业层是不同的问题域。
 
 **3. 对现有工具链的启发**：
 - **Skill = 企业经验资产** 的定位与知识库积累的 90+ skill 方法论同向——小谭在废才俱乐部学的"每期方案的技能/规则/配置"正是这个路线的个人版；MOVO 把它做成多用户可共享、可治理的平台能力
 - **Skill 治理三板斧**（准入/权限/审计）与 AgentDesk 的 30 条不变量、OpenBot 的 CEL 策略引擎是同一问题在不同层的解法
-- 若 InStreet/业务场景要做多用户 Agent 服务，MOVO 是"DSH 系"可参考的开源样板，但 42⭐ + Community License 限制（禁 SaaS 化、禁 OEM 白标）意味着只适合借鉴架构，不适合直接押注
+- 若 InStreet/业务场景要做多用户 Agent 服务，MOVO 是"DSH 系"可参考的开源样板，但 License 限制（Community License：禁多租户 SaaS、禁改 LOGO，但**允许单租户独立交付给不同客户**）仍是押注前必须算清的商业边界
 
 ## 关联阅读
 
+- ⭐ **[[2026-11-16-MOVO多用户Runtime架构-几百人同时使用]]** — MOVO 团队亲述的运行时架构（Runtime 生命周期 / Sandbox 隔离 / 并发控制），本篇讲"有什么功能"，那篇讲"怎么撑住几百人"
 - [[2026-09-02-DeepSeek-Harness缓存优化-源码拆解]] — 同为 DSH 生态，成本视角 vs 企业平台视角
 - [[2026-09-04-OpenBot-每Agent独立电脑安全网关]] — 安全治理对照：容器隔离+CEL 策略 vs 企业权限+审计
 - [[2026-08-18-Yao-Meta-Skill-Skill-OS-技能工厂与治理系统]] — Skill 治理的元层面解法（Skill IR/门禁/反模式库）
@@ -92,3 +93,4 @@ Python 72.1% / Vue 17.8% / TypeScript 7.4%。架构：用户工作空间与管�
 ## 归档日志
 
 - 2026-09-16 归档（Firecrawl 抓取公众号原文 + GitHub 仓库实时数据）
+- 2026-12-09 数据复核：star 42→833，修正成熟度判断，补入团队官方架构篇互链
