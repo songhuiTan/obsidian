@@ -1,18 +1,36 @@
 ---
-title: "拆开桌面 Agent 的黑盒：Harness、专家团、连接器与「大肥鱼」架构拆解"
-source: "公众号 · 小雨的AI专职笔记（作者：得闲发财）"
-source_url: "https://mp.weixin.qq.com/s/kJm4Vw6DHamNp8of4aC6kQ"
-author: "得闲发财"
-publish_date: 2026-11-24
-archived: 2026-12-10
-category: 技能文档
-tags: [桌面Agent, Harness, Astarx-Desktop, 大肥鱼, 专家团, 连接器, 分层记忆, 上下文压缩, 全托管, 脑身分离, Agent架构, Vibe-Coding]
+type: note
+title: 拆开桌面 Agent 的黑盒：Harness、专家团、连接器与「大肥鱼」架构拆解
+author: 得闲发财
+source: 公众号 · 小雨的AI专职笔记（作者：得闲发财）
 related:
-  - "[[2026-12-09-DSH-projects-给DeepSeek-Harness塞进项目经理]]"
-  - "[[2026-10-31-Super-agent设计探索-DeepSeek-Harness团队原文]]"
-  - "[[2026-11-25-深度解析DeepSeek-Super-agent-多端协同自主Agent设计]]"
-  - "[[2026-12-07-Super-Agent到底超级在哪-腾讯技术工程五特性与四产品对比]]"
-  - "[[2026-10-05-DSH桌面Agent苦苦菜-子Agent编排与worktree隔离]]"
+  - '[[2026-12-09-DSH-projects-给DeepSeek-Harness塞进项目经理]]'
+  - '[[2026-10-31-Super-agent设计探索-DeepSeek-Harness团队原文]]'
+  - '[[2026-11-25-深度解析DeepSeek-Super-agent-多端协同自主Agent设计]]'
+  - '[[2026-12-07-Super-Agent到底超级在哪-腾讯技术工程五特性与四产品对比]]'
+  - '[[2026-10-05-DSH桌面Agent苦苦菜-子Agent编排与worktree隔离]]'
+archived: '2026-12-10T00:00:00.000Z'
+category: 技能文档
+source_url: 'https://mp.weixin.qq.com/s/kJm4Vw6DHamNp8of4aC6kQ'
+captured_at: '2026-12-10T02:28:33.786Z'
+captured_via: capture-cli
+publish_date: '2026-11-24T00:00:00.000Z'
+ingested_via: put_page
+ingested_at: '2026-12-10T02:28:35.496Z'
+source_kind: put_page
+tags:
+  - 上下文压缩
+  - 专家团
+  - 全托管
+  - 分层记忆
+  - 大肥鱼
+  - 脑身分离
+  - 连接器
+  - Agent架构
+  - 桌面Agent
+  - Astarx-Desktop
+  - Harness
+  - Vibe-Coding
 ---
 
 # 拆开桌面 Agent 的黑盒：Harness、专家团、连接器与「大肥鱼」架构拆解
