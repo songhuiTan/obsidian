@@ -1,11 +1,29 @@
 ---
-title: "让 Agent「看懂」业务数据：本体（Ontology）在搜索运营中的探索与实践"
-source: "公众号 · 美团技术团队"
-source_url: "https://mp.weixin.qq.com/s/SvlB7S5g4CHPgn5EADGwfg"
-author: "美团技术团队"
-publish_date: 2026-12-09
-archived: 2026-12-10
-tags: [本体论, Ontology, 语义层, Palantir, 数据分析Agent, Text-to-SQL, 指标口径, 长程Agent评测, 消融实验, 防幻觉, Verifier, 美团]
+type: note
+title: 让 Agent「看懂」业务数据：本体（Ontology）在搜索运营中的探索与实践
+author: 美团技术团队
+source: 公众号 · 美团技术团队
+archived: '2026-12-10T00:00:00.000Z'
+source_url: 'https://mp.weixin.qq.com/s/SvlB7S5g4CHPgn5EADGwfg'
+captured_at: '2026-12-10T03:39:40.615Z'
+captured_via: capture-cli
+publish_date: '2026-12-09T00:00:00.000Z'
+ingested_via: put_page
+ingested_at: '2026-12-10T03:39:42.235Z'
+source_kind: put_page
+tags:
+  - 指标口径
+  - 本体论
+  - 消融实验
+  - 美团
+  - 语义层
+  - 防幻觉
+  - 数据分析Agent
+  - 长程Agent评测
+  - Ontology
+  - Palantir
+  - Text-to-SQL
+  - Verifier
 ---
 
 # 让 Agent「看懂」业务数据：本体（Ontology）在搜索运营中的探索与实践
