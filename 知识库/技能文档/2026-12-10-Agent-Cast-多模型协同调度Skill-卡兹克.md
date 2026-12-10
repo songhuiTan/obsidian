@@ -1,22 +1,40 @@
 ---
-title: "Agent Cast — 一个调度 Skill 让 Claude、GPT、Gemini 互相派活（卡兹克开源）"
-source: "公众号 · 数字生命卡兹克"
-source_url: "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g"
-author: "卡兹克"
-publish_date: 2026-12-09
-archived: 2026-12-10
-category: 技能文档
-github: "https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast"
+type: note
+title: Agent Cast — 一个调度 Skill 让 Claude、GPT、Gemini 互相派活（卡兹克开源）
 stars: 22961
-license: "MIT"
-tags: [Agent Cast, 多模型协同, Agent调度, Skill, ACP, Claude-Code, Codex, Gemini, Antigravity, 代码审查, 卡兹克, Harness]
+author: 卡兹克
+github: 'https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast'
+source: 公众号 · 数字生命卡兹克
+license: MIT
 related:
-  - "[[2026-12-08-100倍Prompt-一句话让AI跳出局部最优]]"
-  - "[[2026-11-02-卡兹克Agent自动化系统全景-事件中台与CI中台]]"
-  - "[[2026-11-04-Agent-Autoloop-卡兹克开源Agent自动化系统]]"
-  - "[[2026-11-10-T3Code黑马-TheoBrowne访谈-整个产品可以是一个提示词]]"
-  - "[[2026-10-22-Raven一个入口管所有Agent-HarnessOfHarnesses]]"
-  - "[[2026-10-29-OpenBot多CLI桌面工作台-同时跑Codex-Claude-Grok]]"
+  - '[[2026-12-08-100倍Prompt-一句话让AI跳出局部最优]]'
+  - '[[2026-11-02-卡兹克Agent自动化系统全景-事件中台与CI中台]]'
+  - '[[2026-11-04-Agent-Autoloop-卡兹克开源Agent自动化系统]]'
+  - '[[2026-11-10-T3Code黑马-TheoBrowne访谈-整个产品可以是一个提示词]]'
+  - '[[2026-10-22-Raven一个入口管所有Agent-HarnessOfHarnesses]]'
+  - '[[2026-10-29-OpenBot多CLI桌面工作台-同时跑Codex-Claude-Grok]]'
+archived: '2026-12-10T00:00:00.000Z'
+category: 技能文档
+source_url: 'https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g'
+captured_at: '2026-12-10T02:45:56.542Z'
+captured_via: capture-cli
+publish_date: '2026-12-09T00:00:00.000Z'
+ingested_via: put_page
+ingested_at: '2026-12-10T02:45:58.027Z'
+source_kind: put_page
+tags:
+  - 代码审查
+  - 卡兹克
+  - 多模型协同
+  - ACP
+  - Agent调度
+  - Agent Cast
+  - Antigravity
+  - Claude-Code
+  - Codex
+  - Gemini
+  - Harness
+  - Skill
 ---
 
 # Agent Cast — 让 Claude、GPT、Gemini 互相派活的调度 Skill
