@@ -239,3 +239,9 @@
 - **(C)** 一次性签字 A 层 24 页 confidence:high + 追认 2 查询页
 - **(D)** 19 个未纳入体系标签（A 层 18 + B 层 1）是否补进 taxonomy
 - 第 15 次提出，等待第 70 天
+
+## [2026-12-10] ingest | OpenCode 开源编码 Agent
+- 新增 `技能文档/2026-12-10-OpenCode-232kstar开源编码Agent-共享后台Server与build-plan双Agent.md`
+- 查重：无 OpenCode 专篇；`OpenCodeReview`、`OpenCoDesign` 为不同项目，已在正文消歧
+- 双向链接：momo Code（基于 OpenCode 衍生）、主流 Agent Harness 对比篇
+- README / 快速导航计数 440→441（磁盘重算 440 篇 md，新增后 441）

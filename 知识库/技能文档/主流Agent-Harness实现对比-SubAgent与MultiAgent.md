@@ -111,3 +111,7 @@ tags:
 - 目前主流更多使用 **Agent As Tool**（SubAgent 作为智能 Tool），而非古典对等 Multi Agent
 - Claude Code 大量推行 SubAgent 大概从 Opus 4.6 开始
 - Coordinator 模式（Agent 作为用户与 Agent team 之间的翻译层）可能是未来主流设计
+
+---
+
+> 相关：被对比对象 OpenCode 的专篇（共享后台 server + build/plan 双 Agent）→ [[2026-12-10-OpenCode-232kstar开源编码Agent-共享后台Server与build-plan双Agent]]

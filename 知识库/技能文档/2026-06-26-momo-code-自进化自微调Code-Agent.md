@@ -77,3 +77,7 @@ PASS iff candidate.passAt1 >= baseline.passAt1 - 0.02 AND regressions == 0
 | **MOMO CODE** | **双速并行：秒级经验注入 + 周期性能力跃迁** | **默认完全免费** |
 
 安装：`curl -fsSL https://momozi.cc/install | bash`
+
+---
+
+> 相关：momo Code 的上游框架本体 → [[2026-12-10-OpenCode-232kstar开源编码Agent-共享后台Server与build-plan双Agent]]
