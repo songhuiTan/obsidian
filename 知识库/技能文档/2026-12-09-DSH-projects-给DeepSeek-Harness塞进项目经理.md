@@ -1,10 +1,24 @@
 ---
-title: "DSH-projects — 给 DeepSeek Harness 塞进一个项目经理：拆任务、盯进度，人只负责验收"
-source: "芋道源码（转 AI探针）"
-source_url: "https://mp.weixin.qq.com/s/_bQ-lRNWoseCPVLKp19cRA"
-github: "https://github.com/hovocope135-tech/DSH-projects"
-date: "2026-12-09"
-tags: [AI, Agent, DeepSeek-Harness, DSH-插件, 上下文管理, 多Agent, 项目管理, 开源]
+type: note
+title: DSH-projects — 给 DeepSeek Harness 塞进一个项目经理：拆任务、盯进度，人只负责验收
+date: '2026-12-09'
+github: 'https://github.com/hovocope135-tech/DSH-projects'
+source: 芋道源码（转 AI探针）
+source_url: 'https://mp.weixin.qq.com/s/_bQ-lRNWoseCPVLKp19cRA'
+captured_at: '2026-12-10T01:53:26.832Z'
+captured_via: capture-cli
+ingested_via: put_page
+ingested_at: '2026-12-10T01:53:28.231Z'
+source_kind: put_page
+tags:
+  - 上下文管理
+  - 开源
+  - 项目管理
+  - Agent
+  - 多Agent
+  - AI
+  - DeepSeek-Harness
+  - DSH-插件
 ---
 
 # DSH-projects — 管理多 Agent 是伪命题，真正要管的只有 Context
