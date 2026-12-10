@@ -1,9 +1,23 @@
 ---
-title: "基于 DeepSeek Harness 的企业级 Agent，如何让几百人同时使用？"
-source: "MOVO开源智能体（官方团队）"
-source_url: "https://mp.weixin.qq.com/s/wkPwOtYJJy_FYgr1hmqI-Q"
-date: "2026-11-16"
-tags: [MOVO, DeepSeek-Harness, 企业Agent平台, 多用户架构, Runtime生命周期, Sandbox隔离, 并发控制, 资源回收]
+type: note
+title: 基于 DeepSeek Harness 的企业级 Agent，如何让几百人同时使用？
+date: '2026-11-16'
+source: MOVO开源智能体（官方团队）
+source_url: 'https://mp.weixin.qq.com/s/wkPwOtYJJy_FYgr1hmqI-Q'
+captured_at: '2026-12-09T13:02:53.627Z'
+captured_via: capture-cli
+ingested_via: put_page
+ingested_at: '2026-12-09T13:02:54.926Z'
+source_kind: put_page
+tags:
+  - 多用户架构
+  - 并发控制
+  - 资源回收
+  - 企业Agent平台
+  - DeepSeek-Harness
+  - MOVO
+  - Runtime生命周期
+  - Sandbox隔离
 ---
 
 # 基于 DeepSeek Harness 的企业级 Agent，如何让几百人同时使用？
