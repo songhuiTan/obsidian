@@ -106,7 +106,7 @@ flowchart LR
 - [[2026-08-18-AgentDesk-任务卡驱动多Agent开发工作流]] — 同为"skill 工程化"，AgentDesk 管多 Agent 治理，Yao 管 skill 本身生命周期
 - [[2026-07-24-SkillCorpus-智能体开源Skill筛选框架]] — 82万 skill 的筛选评估，与 Yao 的 eval 体系互补
 - [[2026-08-18-轻量化业务应用-四步渐进式验证框架]] — 四步验证与 Yao 的渐进门禁同构
-- [[2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态-叶小钗]] — 生产级 Agent 治理脉络
+- [[2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态]] — 生产级 Agent 治理脉络
 
 ## 归档日志
 

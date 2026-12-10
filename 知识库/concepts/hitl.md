@@ -6,7 +6,7 @@ type: concept
 tags: [agent-framework, production, enterprise, methodology]
 sources:
   - "技能文档/2026-07-16-Agent治理-用Hook堵住LLM的偷懒越权与失忆.md"
-  - "技能文档/2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态-叶小钗.md"
+  - "技能文档/2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态.md"
   - "技能文档/2026-07-06-从Vibe-Coding到Harness-腾讯大仓AI工程化实战.md"
   - "技能文档/2026-07-13-Loop工程不值钱-inspector才值钱.md"
   - "技能文档/2026-07-07-深入理解Deep-Agents-Subagents子代理编排机制.md"

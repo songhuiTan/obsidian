@@ -245,3 +245,62 @@
 - 查重：无 OpenCode 专篇；`OpenCodeReview`、`OpenCoDesign` 为不同项目，已在正文消歧
 - 双向链接：momo Code（基于 OpenCode 衍生）、主流 Agent Harness 对比篇
 - README / 快速导航计数 440→441（磁盘重算 440 篇 md，新增后 441）
+
+## [2026-12-10] backfill | MCP只是便桥：实施顾问如何把 ERP+AI 做成业务功能（老丁）
+- 对象：`技能文档/2026-12-10-MCP只是便桥-实施顾问如何把ERP+AI做成业务功能-老丁.md`（另一路径写入，未走归档流程；本次只补账，不改正文）
+- frontmatter：原已有 `type: note`，补 `archived: '2026-12-10'` 与 `related`（7 条，覆盖 WorkBuddy 平台/复刻、生产五层、FDE、Ontology、企业五层）
+- 查重：搜 `老丁|便桥|实施顾问|ERP`，无同对象专篇；WorkBuddy 相关 3 篇 + 1 实体卡均为叶小钗平台/复刻视角，本篇为实施交付视角，判定互补非重复
+- 双向链接：明队「Agent 上生产五层」、叶小钗「FDE」、美团「Ontology」、叶小钗「拆完 WorkBuddy」、叶小钗「AgentScope 复刻」、Jiong「五层解耦」、`entities/workbuddy` 均已回链本篇
+- 计数：未新增文章，README / 快速导航保持 **442**（磁盘重算 `find 技能文档 -name "*.md"` = 442）
+
+## [2026-12-10] dedupe | 重复归档请求：MCP 只是便桥（老丁）
+- 请求 URL `https://mp.weixin.qq.com/s/yrBzdXiexzNL0BejGuYL7A`，CDP 实读标题「MCP只是便桥：实施顾问如何把ERP+AI做成业务功能」（老丁AI，页面发布 2026-12-10 11:38）
+- 命中已有 `技能文档/2026-12-10-MCP只是便桥-实施顾问如何把ERP+AI做成业务功能-老丁.md`：正文覆盖原文导言 + 01–06 全部小节，5 张配图已落盘 `assets/2026-12-10-老丁-MCP只是便桥ERP+AI/`（120–136K），快速导航第 13 行已有条目
+- 判定：同一 URL、同一对象且归档完整 → 不新建、不合并、不改正文；计数保持 README/快速导航 **442/442**（磁盘 442）
+- 待确认：frontmatter `date: '2026-12-09'` 疑为时区换算产物（原文发布为北京时间 2026-12-10 11:38），文件名与导航均为 12-10，建议人工确认后统一为 12-10
+
+## [2026-12-10] archive | Agent 的记忆系统怎么设计？（AI码神）
+- 对象：`技能文档/2026-12-09-Agent记忆系统怎么设计-短期长期情节记忆分层.md`（原文 2026-12-09 19:23，公众号「AI码神」，1630 字 + 1 图）
+- 查重：文件名搜 `记忆|memory|短期|长期|情节|episodic`、正文搜 `情节记忆|Episodic Memory|记忆系统|记忆分层`，命中 Octop-Memory / Hindsight / NexSandglass / GBrain 等具体记忆产品；本篇为通用三层记忆方法论（面试题），对象不同、角度互补 → 新建 + 正文加「相关归档」交叉链接
+- 图片：1 张封面落盘 `assets/2026-12-09-AI码神-Agent记忆系统三层/fig01_封面.png`（1080×460，635K）
+- 导航：`快速导航.md` →「🧠 AI Agent 框架与工程化」分类，插入 12-09 组首行（DSH-projects 之前，第 19 行）
+- 计数：磁盘重算 `find 技能文档 -name "*.md"` = **443**；README 与快速导航同步 **443/443**
+
+## [2026-12-10] dedupe | 重复归档请求：Qwen4 本地实测（AI大模型观察站）
+- 请求 URL `https://mp.weixin.qq.com/s/MdkONMhtvS0z3STm7UkUEw`，CDP 实读标题「Qwen4 本地实测：16 GB Mac mini 驱动四大 Coding Agent，24 次高难任务全部通过」（AI大模型观察站，页面发布 2026-12-10 14:46）
+- 命中已有 `技能文档/2026-12-10-Qwen4本地实测-16GB-Mac-mini驱动四大Coding-Agent.md`：逐段比对原文 108 个段落全部在档（0 缺失），14 张配图已落盘 `assets/2026-12-10-AI大模型观察站-Qwen4本地实测/`（qwen4-1~14，均 1080px 宽），快速导航「🧠 AI Agent 框架与工程化」第 12 行已有条目
+- 判定：同一 URL、同一对象且归档完整 → 不新建、不合并正文；本次仅修复 8 处代码块首行 `]` 提取残留（llama-server / ollama / 四家 Agent 配置）
+- 计数：磁盘重算 `find 技能文档 -name "*.md"` = **444**；README 与快速导航 **444/444**，无增减
+
+## [2026-12-10] merge | 归档请求：170+ 网站变 CLI（AI.识微）
+- 请求 URL `https://mp.weixin.qq.com/s/LEWIcTLGby-VxfkUcopVCQ`，CDP 实读标题「170+网站变CLI！AI Agent接管你的登录态浏览器」（公众号「AI.识微」，页面发布 2026-12-09 20:09 湖南）
+- 查重三路：文件名通配 `opencli|cli.*浏览器|登录态|browser|jackwener|网站.*cli`、正文 `OpenCLI|jackwener|opencli.info|browser-use|Playwright MCP`、项目名 `jackwener/opencli` → 命中两篇同对象旧文：`OpenCLI - 浏览器桥接多平台命令行工具-2026-03-27.md`（44 平台/244 命令/7.3k⭐）与 `2026-03-16-这两个开源利器，OpenCLI和BB-Browser…`（OpenCLI+BB-Browser 组合评测/180+⭐ 时代）
+- 判定：同一对象（jackwener/OpenCLI）、机制与命令重叠 → 按规范**合并**，不新建文件。并入专用页 `OpenCLI - 浏览器桥接多平台命令行工具-2026-03-27.md`：frontmatter 补 `source_2 / author_2 / archived_2 / updated`，文末追加「2026-12-09 更新」全量结构化正文（原文全部内容保留，含数据卡、六能力、上手命令、对比表、适用人群、链接与来源）；旧文 03-16 末尾追加一条回链
+- 图片：原文 0 张正文配图（仅 UI 头像/二维码），未新增 assets；已注明
+- 导航：`快速导航.md` →「🛠️ 工具与实用技能」第 392 行（未新增行），更新 OpenCLI 条目摘要（32,979⭐ / 170+ 适配器 / 确定性 JSON / 四大 Skills / 三方对比）
+- 计数：未新增文章；磁盘重算 `find 技能文档 -name "*.md"` = **444**；README 与快速导航 **444/444**，无增减
+- 结构：合并后该页 188 行，未超 SCHEMA「>200 行可拆分」阈值，暂无需拆分
+
+## [2026-12-10] backfill | 抖音补元数据+重新转录：我在大厂做Agent落地踩过的那些坑（海云日记）
+
+- 目标：`技能文档/2026-06-10-大厂Agent落地踩坑-海云日记.md`（已有页面，不新建）
+- CDP 实测详情：标题/作者/简介原文；发布 **2026-06-10 23:45**（原 frontmatter 的 06-15 为归档日）；赞 **4485** / 评 **175** / 藏 **3531** / 转 **674**（2026-12-10 口径，旧记录 2285/69/1826/344）
+- 媒体：`performance.getEntriesByType('resource')` 取 media-video + media-audio 两轨签名 URL，curl 加 Referer 200 下载（50MB+8MB），ffmpeg `-c copy` 合并，时长 **339.87s**
+- 转录：python3.14 + faster-whisper tiny / cpu / int8 / zh，**221 段 / 1819 字**；与旧转录归一化相似度 0.81，10 等分逐段 0.70–0.87，全部对应无内容增删，差异为同音识别误差（部分新结果更准，如「不是技术是组织」）
+- 封面：重新下载与原 `assets/2026-06-10-大厂Agent落地踩坑-海云日记/cover.jpg` MD5 一致（360×640，35KB），未重复落盘
+- frontmatter 补 `publish_time/captured_at/duration/transcript_model`，更新 `date=2026-06-10`、`statistics`；正文新增元数据表，转录整段替换并在文末标注「2026-12-10 重新转录校对」；正文无 douyinvod 签名链接
+- 计数：未新增文章，磁盘/README/快速导航均无需变动（444/444）；**2026-12-10 协调者已决策改名**：文件与导航行日期统一为发布日 `2026-06-10`（原 06-15 为归档日），3 处引用同步、旧引用 0 残留
+
+## [2026-12-10] archive | 抖音视频：第10集 | DeepSeek Harness 十大必装插件汇总（九天Hector）
+
+- 来源：抖音 `https://www.douyin.com/video/7696851707141098815`（分享短链 `v.douyin.com/8b3o2ke14UM`）
+- 元数据：发布 **2026-10-15 19:15**，时长 **12:16**；互动（2026-12-10 口径）赞 **4.1万** / 评 **1125** / 藏 **3.2万** / 转 **5865**；作者粉丝 5.4万、获赞 27.2万
+- 媒体：CDP 直连 Chrome 打开详情页，`performance.getEntriesByType('resource')` 取 media-video + media-audio 两轨签名 URL，curl 加 `Referer: https://www.douyin.com/` 下载（48MB + 17.8MB），ffmpeg `-c copy` 合并
+- 转录：python3.14 + faster-whisper **small** / cpu / int8 / zh，全片 736 秒，产出 14,328 字符
+- 产出：`技能文档/2026-10-15-DeepSeek-Harness十大必装插件汇总-九天Hector.md`（13,287 字节 / 176 行）；封面 `assets/2026-10-15-九天Hector-DeepSeek-Harness十大必装插件/cover.jpeg`（22,338 字节）
+- 正文结构：元数据 → 概述 → 十大插件逐条整理（体验增强 5 + 性能进化 5，含插件名/作用/安装方式/适用场景）→ 要点速览 → 相关归档 → 完整转录
+- 查重：标题 / 作者「九天Hector」/ 机制词（DeepSeek Harness·DSH·插件·Claude Code 插件）/ 文件名通配，四路均无同对象旧篇，新建成立
+- 风险标注：正文明确写出签名直链已过期及重取方法，未埋假链接；Open Design 的 star 数视频口径（8万+）与第三方实测（57.4K）不一致已在条目内标注
+- 导航：`快速导航.md` 第 499 行，条目含十大插件清单摘要与风险提示
+- 计数：444 → **445**（README / 快速导航 header / 磁盘 `find` 重算，三处一致）
+- 备注：job `20261210-150800` 写完全部产物后卡在等待模型响应（15 分钟无进展、stdout 未生成），由协调者终止；本条流水为终止后补记，归档内容本身已完整落盘并核实

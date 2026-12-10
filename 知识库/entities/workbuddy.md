@@ -67,6 +67,7 @@ SaaS 记录业务状态 -> Workflow 执行固定流程 -> Agent 理解上下文�
 - [[PilotDeck]] —— Always-on 设计和智能路由实现了生产级要求
 - [[Claude Code]] —— 生产力工具型场景的代表
 - [[Hermes Agent]] —— 可作为生产级 Harness 的参考实现
+- [[2026-12-10-MCP只是便桥-实施顾问如何把ERP+AI做成业务功能-老丁]] —— 实施顾问交付视角：WorkBuddy 走通后的固化时机、Token 链路与租户复用
 
 ## 与其他实体的关系
 

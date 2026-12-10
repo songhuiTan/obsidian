@@ -139,7 +139,7 @@ flowchart TB
 ## 关联阅读
 
 - [[2026-08-18-J-Space-DeepSeek-推理时认知控制套件]] — 单模型推理时控制 vs 多 Agent 项目治理，互补两层
-- [[2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态-叶小钗]] — 生产级 Agent 六阶段演进，AgentDesk 是"能被治理"阶段的工程化实现
+- [[2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态]] — 生产级 Agent 六阶段演进，AgentDesk 是"能被治理"阶段的工程化实现
 
 ## 归档日志
 
