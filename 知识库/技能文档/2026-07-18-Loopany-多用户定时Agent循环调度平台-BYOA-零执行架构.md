@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Loopany — 多用户定时Agent循环调度平台（BYOA + 零执行架构）"
 source: "superdesigndev / Loopany"
 source_url: "https://github.com/superdesigndev/loopany-platform"

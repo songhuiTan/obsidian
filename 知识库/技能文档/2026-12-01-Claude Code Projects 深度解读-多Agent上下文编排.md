@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "AI Coding 新的里程碑！Claude Code Projects 深度解读"
 source: 字节笔记本
 source_url: https://mp.weixin.qq.com/s/O0sCZvF1F_tqUD5axGuMhA

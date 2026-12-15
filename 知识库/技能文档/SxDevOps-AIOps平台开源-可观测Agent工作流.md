@@ -1,3 +1,17 @@
+---
+type: note
+title: "SxDevOps：AIOps 平台开源——可观测 + Agent 工作流"
+date: "2026-06-29"
+tags:
+  - 可观测
+  - 工作流
+  - AIOps
+  - 审计
+  - 复盘
+  - Docker
+source: "凌云智算"
+source_url: "https://mp.weixin.qq.com/s/xXg-trSgYQgyxae96J6dqg"
+---
 # SxDevOps：AIOps 平台开源——可观测 + Agent 工作流
 
 > 来源：凌云智算 · 2026-06-29

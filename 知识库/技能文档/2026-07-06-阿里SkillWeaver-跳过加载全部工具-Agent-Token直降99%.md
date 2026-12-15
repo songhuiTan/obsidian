@@ -1,9 +1,12 @@
 ---
+type: comparison
 title: "阿里 SkillWeaver：跳过加载全部工具，Agent Token 消耗直降 99%"
 source: "何码先生"
 source_url: "https://mp.weixin.qq.com/s/ZMHTVLsarxvQGA8xorLoOA"
 date: "2026-07-06"
 tags: [AI, Agent, MCP, SkillWeaver, 阿里, 工具路由, SAD, 论文, FAISS]
+related:
+  - "[[2026-12-12-阿里云AI-Agent-Handbook-30章踩坑记录-何码先生]]"
 ---
 
 ## 概述
@@ -136,3 +139,7 @@ SkillWeaver 直接触及 Hermes 的核心运作模式——工具/技能路由�
 ## 归档日志
 
 - 2026-07-18 归档
+
+## 相关归档
+
+- [[2026-12-12-阿里云AI-Agent-Handbook-30章踩坑记录-何码先生]]｜同作者何码先生。本篇回答"海量工具下怎么按需路由、省 Token"这一单点技术问题；那篇是《AI Agent Handbook》读书笔记，回答"企业落地会踩哪些坑、怎么自检"，两者是零件与全景的关系。

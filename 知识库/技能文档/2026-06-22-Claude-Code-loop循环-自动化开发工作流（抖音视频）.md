@@ -1,3 +1,17 @@
+---
+type: note
+title: "分享一个实用的 loop 循环 — Claude Code 自动化开发工作流"
+date: "2026-06-21"
+tags:
+  - Loop
+  - Claude
+  - 工作流
+  - 自动化
+  - Claude Code
+  - 自动化开发
+source: "🎵 抖音 @新也诚🦞"
+source_url: "https://v.douyin.com/0opZlcX6Q88/"
+---
 # 分享一个实用的 loop 循环 — Claude Code 自动化开发工作流
 
 > **来源：** 🎵 抖音 @新也诚🦞

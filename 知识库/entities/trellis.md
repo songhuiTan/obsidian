@@ -62,7 +62,7 @@ Agent Harness（执行骨架）——管理 workflow 状态、hook、skill、子
 
 ## 与其他实体的关系
 
-Trellis 不追求取代 [[Claude Code]] 或 [[OpenClaw]]，而是作为团队级基础设施，解决这些底层 Agent 工具在团队协作场景中的空白。它与 [[Superpowers]] 不是竞品，而是解决不同维度的问题——Superpowers 管单个开发流程，Trellis 管团队协作基础设施。trellis-meta 的定制工作流可视为 [[WorkBuddy]] 六阶段方法论在 Trellis 生态中的具体实现。
+Trellis 不追求取代 [[Claude Code]] 或 [[OpenClaw]]，而是作为团队级基础设施，解决这些底层 Agent 工具在团队协作场景中的空白。它与 [[技能文档/Trellis-团队级Agent-Harness框架-拆解vs-Superpowers]] 不是竞品，而是解决不同维度的问题——Superpowers 管单个开发流程，Trellis 管团队协作基础设施。trellis-meta 的定制工作流可视为 [[WorkBuddy]] 六阶段方法论在 Trellis 生态中的具体实现。
 
 ## 来源引用
 

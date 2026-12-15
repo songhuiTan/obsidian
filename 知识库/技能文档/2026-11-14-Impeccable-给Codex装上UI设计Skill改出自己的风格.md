@@ -1,9 +1,12 @@
 ---
+type: note
 title: "狂揽 11 万 Star！给 Codex 装上这个神级 Skill，我终于把网页改出了自己的风格！"
 source: "顾北 AI"
 source_url: "https://mp.weixin.qq.com/s/ODgUcOctQlh1iNRD8Oqqqg"
 date: "2026-11-14"
 tags: [Impeccable, Codex, UI设计, Agent Skill, 前端, 设计审查]
+related:
+  - 2026-12-14-awesome-design-md-给AI-Coding装设计规范库-VoltAgent
 ---
 
 # 狂揽 11 万 Star！给 Codex 装上这个神级 Skill，我终于把网页改出了自己的风格！
@@ -231,3 +234,7 @@ $impeccable generate 3 layout variants of the account overview KPI section
 - 2026-11-18 归档｜来源：微信文章（浏览器 `#js_content` 提取，16 张配图全量下载；Firecrawl 首调只返回标题，改用 browser 路径）
 - 仓库事实已通过 GitHub API 独立核实（stars/forks/license/created_at/pushed_at），非文章口径
 - 文章发布日期 2026-11-14 11:58 取自页面 `#publish_time`
+
+## 相关归档
+
+- [[技能文档/2026-12-14-awesome-design-md-给AI-Coding装设计规范库-VoltAgent|awesome-design-md]] —— **语料层**：现成的、提取自真实网站的设计规范集合。Impeccable 是「怎么改」的方法，awesome-design-md 是「照着谁改」的视觉语料，可组合使用（方法 → 语料 → 产物）。

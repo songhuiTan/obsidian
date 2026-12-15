@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "一个可以让 Codex 浏览视频的神级 Skill，我装完就没卸过"
 source: "丛林｜极客之家"
 source_url: "https://mp.weixin.qq.com/s/tLawqc_waEMhHEM2jtujqQ"

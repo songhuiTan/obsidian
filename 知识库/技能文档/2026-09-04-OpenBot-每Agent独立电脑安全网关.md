@@ -1,9 +1,12 @@
 ---
+type: note
 title: "给每个AI发一台独立电脑？聊聊4000星开源项目OpenBot"
 source: "知识姬 Mina（知识发电机）"
 source_url: "https://mp.weixin.qq.com/s/gyxgfQ_SprHOQpvbHCrbuw"
 date: "2026-09-03"
 tags: [OpenBot, Agent安全, 沙箱, CEL策略, 审计, 人机接管, AG-UI, 开源]
+related:
+  - "[[2026-12-12-OpenBot-接任意Agent与模型的自托管AI机器人]]"
 ---
 
 # OpenBot：给每个 Agent 一台带安全网关的独立"虚拟电脑"
@@ -74,6 +77,7 @@ Supervisor 模块给每个 Bot 单独起容器：
 
 ## 关联阅读
 
+- [[2026-12-12-OpenBot-接任意Agent与模型的自托管AI机器人]] — 同仓库另一视角：本篇讲隔离/安全层（容器 + CEL + 审计），那篇讲接入/交付层（接任意 agent/模型/工具 + React 前端组件 + 三步上手），互补阅读
 - [[2026-09-02-BrowserOS-带登录态本地AI浏览器]] — 同作者；登录态浏览器 vs OpenBot 容器内 Chromium
 - [[2026-08-18-AgentDesk-任务卡驱动多Agent开发工作流]] — 写入门禁/outbox 先提交后发送同构
 - [[2026-08-27-Prime-Agent-自进化Harness框架]] — 无沙箱 vs OpenBot 沙箱对照

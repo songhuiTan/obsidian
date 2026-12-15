@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="60" y="70" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#0f172a">README 的 11 个分类（节选代表品牌）</text>
+  <text x="60" y="106" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#64748b">每行一个分类，右侧为仓库中出现的代表站点；README 正文未给收录总数</text>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#0f172a">
+    <rect x="60" y="140" width="520" height="86" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/>
+    <text x="82" y="172" font-weight="700" fill="#075985">1 · AI &amp; LLM Platforms</text>
+    <text x="82" y="202" fill="#334155">Claude · OpenAI · Gemini · Mistral · xAI …</text>
+
+    <rect x="620" y="140" width="520" height="86" rx="10" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text x="642" y="172" font-weight="700" fill="#5b21b6">2 · Developer Tools &amp; IDEs</text>
+    <text x="642" y="202" fill="#334155">GitHub · GitLab · Cursor · Vercel · Raycast …</text>
+
+    <rect x="60" y="242" width="520" height="86" rx="10" fill="#dcfce7" stroke="#86efac"/>
+    <text x="82" y="274" font-weight="700" fill="#166534">3 · Backend, Database &amp; DevOps</text>
+    <text x="82" y="304" fill="#334155">Docker · MongoDB · Supabase · Netlify …</text>
+
+    <rect x="620" y="242" width="520" height="86" rx="10" fill="#fef3c7" stroke="#fcd34d"/>
+    <text x="642" y="274" font-weight="700" fill="#92400e">4 · Productivity &amp; SaaS</text>
+    <text x="642" y="304" fill="#334155">Linear · Notion · Zapier · Intercom …</text>
+
+    <rect x="60" y="344" width="520" height="86" rx="10" fill="#fce7f3" stroke="#f9a8d4"/>
+    <text x="82" y="376" font-weight="700" fill="#9d174d">5 · Design &amp; Creative Tools</text>
+    <text x="82" y="406" fill="#334155">Figma · Framer · Webflow · Dribbble …</text>
+
+    <rect x="620" y="344" width="520" height="86" rx="10" fill="#e0e7ff" stroke="#a5b4fc"/>
+    <text x="642" y="376" font-weight="700" fill="#3730a3">6 · Fintech &amp; Crypto</text>
+    <text x="642" y="406" fill="#334155">Stripe · PayPal · Coinbase · Wise …</text>
+
+    <rect x="60" y="446" width="520" height="86" rx="10" fill="#ffedd5" stroke="#fdba74"/>
+    <text x="82" y="478" font-weight="700" fill="#9a3412">7 · E-commerce &amp; Retail</text>
+    <text x="82" y="508" fill="#334155">Shopify · Airbnb · Nike · Starbucks …</text>
+
+    <rect x="620" y="446" width="520" height="86" rx="10" fill="#cffafe" stroke="#67e8f9"/>
+    <text x="642" y="478" font-weight="700" fill="#155e75">8 · Media &amp; Consumer Tech</text>
+    <text x="642" y="508" fill="#334155">Apple · Spotify · Pinterest · SpaceX …</text>
+
+    <rect x="60" y="548" width="520" height="86" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="82" y="580" font-weight="700" fill="#334155">9 · Enterprise &amp; Consulting</text>
+    <text x="82" y="610" fill="#334155">Deloitte · McKinsey · Palantir …</text>
+
+    <rect x="620" y="548" width="520" height="86" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+    <text x="642" y="580" font-weight="700" fill="#1e293b">10 · Automotive</text>
+    <text x="642" y="610" fill="#334155">BMW · Ferrari · Tesla · Lamborghini …</text>
+  </g>
+
+  <rect x="60" y="650" width="1080" height="80" rx="10" fill="#111827"/>
+  <text x="82" y="682" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#fbbf24">11 · Retro Web · DESIGN.md Nostalgia（彩蛋分类）</text>
+  <text x="82" y="712" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#e5e7eb">Dell (1996) · Nintendo.com (2001) —— 让 AI 按指定年代做“复古网页”</text>
+
+  <text x="60" y="754" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">归档整理示意（依据 README 分类与品牌列表绘制，非原文截图；未按 README 徽章数字标注收录总数）</text>
+</svg>

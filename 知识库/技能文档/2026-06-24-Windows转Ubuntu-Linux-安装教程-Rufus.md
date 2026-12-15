@@ -1,9 +1,12 @@
 ---
+type: note
+title: "把一台 Windows 电脑，彻底变成 Ubuntu Linux 是什么体验？"
 source: 微信公众号
 author: 阿飞AI实操日记（阿飞）
 url: https://mp.weixin.qq.com/s/MTpEcA0NCo8F-ZHMazPK9g
 date: 2026-06-24
 tags: [Ubuntu, Linux, Windows, 系统安装, Rufus, Ventoy, Hermes Agent]
+source_url: "https://releases.ubuntu.com/22.04/"
 ---
 
 # 把一台 Windows 电脑，彻底变成 Ubuntu Linux 是什么体验？

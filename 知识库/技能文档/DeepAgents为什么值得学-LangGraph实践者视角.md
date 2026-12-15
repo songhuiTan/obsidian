@@ -1,10 +1,18 @@
 ---
+type: comparison
+title: "用 LangGraph 写 Agent 写到第三个，我决定看看 DeepAgents 到底替我做了什么"
 source: 微信公众号
 author: AI砖家成长日记
 account: AI砖家成长日记
 date: 2026-06-12 08:35
 url: https://mp.weixin.qq.com/s/2gM4g4_6OGe30KLDPuf4LQ
-tags: DeepAgents, LangGraph, Agent框架, create_deep_agent, 实践对比
+tags:
+  - DeepAgents
+  - LangGraph
+  - Agent框架
+  - create_deep_agent
+  - 实践对比
+source_url: "https://mp.weixin.qq.com/s/2gM4g4_6OGe30KLDPuf4LQ"
 ---
 
 # 用 LangGraph 写 Agent 写到第三个，我决定看看 DeepAgents 到底替我做了什么

@@ -1,3 +1,17 @@
+---
+type: concept
+title: "讲透 LangGraph：从状态图到 Agent 工程化 08｜Checkpoint：状态如何持久化与恢复"
+date: "2026-07-14"
+tags:
+  - checkpoint
+  - LangGraph
+  - Agent 工程化
+  - 工程化
+  - 设计
+  - 工作流
+source: "小张学AI Agent（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/DX3ksQxWmRxmlvbLrlFtlw"
+---
 # 讲透 LangGraph：从状态图到 Agent 工程化 08｜Checkpoint：状态如何持久化与恢复
 
 > 来源：小张学AI Agent（微信公众号）

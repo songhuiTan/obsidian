@@ -1,4 +1,5 @@
 ---
+type: note
 title: "你的 Agent 终于能碰数据库了：Google 开源的 mcp-toolbox 打通了 20+ 种数据引擎"
 author: "openvoid / OpenMCP"
 date: "2026-07-01"

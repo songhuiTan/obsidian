@@ -1,3 +1,17 @@
+---
+type: concept
+title: "AgentSwarms：18 种节点 + 27 个连接器，把多智能体编排和 BI 仪表盘做成同一套系统"
+date: "2026-08-09"
+tags:
+  - AI
+  - Agent
+  - 多智能体
+  - LangGraph
+  - MCP
+  - 智能体
+source: "如此才是"
+source_url: "https://mp.weixin.qq.com/s/9xmJ37EoqFZrnbCro-gqkQ"
+---
 # AgentSwarms：18 种节点 + 27 个连接器，把多智能体编排和 BI 仪表盘做成同一套系统
 
 > 来源：如此才是 2026-08-09

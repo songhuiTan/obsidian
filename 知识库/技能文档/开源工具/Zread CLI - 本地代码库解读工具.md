@@ -1,3 +1,17 @@
+---
+type: concept
+title: "Zread CLI - 本地代码库解读工具"
+date: "2026-04-03"
+tags:
+  - CLI
+  - 代码库
+  - Claude
+  - 微信
+  - AI Coding
+  - Claude Code
+source: "公众号 · 逛逛GitHub"
+source_url: "https://mp.weixin.qq.com/s/4UWurhgVGWvNrji-nT5vpw"
+---
 # Zread CLI - 本地代码库解读工具
 
 > 来源：微信公众号「逛逛GitHub」| 发布时间：2026-04-03

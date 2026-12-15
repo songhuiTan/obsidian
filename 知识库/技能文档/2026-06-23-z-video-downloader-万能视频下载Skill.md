@@ -1,3 +1,17 @@
+---
+type: note
+title: "z-video-downloader：把视频下载做成万能 Skill"
+date: "2026-06-23"
+tags:
+  - AI
+  - Skill
+  - yt-dlp
+  - 开源
+  - 工具
+  - video-downloader
+source: "老章很忙｜Ai学习的老章"
+source_url: "https://mp.weixin.qq.com/s/qFY0Ba8tZmpvsZrQO55A5A"
+---
 # z-video-downloader：把视频下载做成万能 Skill
 
 > 来源：老章很忙｜Ai学习的老章 2026-06-23

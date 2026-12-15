@@ -1,3 +1,15 @@
+---
+type: note
+title: "飞书API访问方法"
+tags:
+  - API
+  - 飞书
+  - 技能
+  - OpenClaw
+  - Skills
+  - 教程
+
+---
 # 飞书API访问方法
 
 ## 概述
@@ -152,8 +164,8 @@ A: 重新调用tenant_access_token接口获取新的token。
 ## 相关文档
 
 - [飞书开放平台文档](https://open.feishu.cn/document/server-docs/docs/server-docs/overview/introduction)
-- [[OpenClaw新手必装10 Skills]]
-- [[2026-03-09会话记录]]
+- [[教程指南/OpenClaw 新手必装 10 Skills 完整教程]]
+- [[复盘日记/2026-03-09 OpenClaw 技能学习与网页抓取复盘]]
 
 ---
 

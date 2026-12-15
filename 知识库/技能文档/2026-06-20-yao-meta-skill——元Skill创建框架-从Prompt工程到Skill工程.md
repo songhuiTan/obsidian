@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "yao-meta-skill — 元 Skill 创建框架：从 Prompt 工程到 Skill 工程"
+date: "2026-06-20"
+tags:
+  - Skill
+  - Prompt
+  - 技能
+  - 评估
+  - 治理
+  - Skills
+source: "公众号 · 开源星探"
+source_url: "https://mp.weixin.qq.com/s/5kM-fJcTwHiZCPsgC6v_6A"
+---
 # yao-meta-skill — 元 Skill 创建框架：从 Prompt 工程到 Skill 工程
 
 > **来源：** 公众号「开源星探」

@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "Bifrost：开源 AI 网关，比 LiteLLM 快 50 倍"
+date: "2026-06-10"
+tags:
+  - 治理
+  - API
+  - OpenAI
+  - 可观测
+  - 缓存
+  - MCP
+source: "深度记事 (codexlz)"
+source_url: "https://mp.weixin.qq.com/s/W-3sCUqQ-pLA5DUtidS7mg"
+---
 # Bifrost：开源 AI 网关，比 LiteLLM 快 50 倍
 
 > 来源：深度记事 (codexlz) · 2026-06-10

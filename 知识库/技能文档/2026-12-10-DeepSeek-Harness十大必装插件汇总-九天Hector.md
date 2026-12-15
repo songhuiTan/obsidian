@@ -1,11 +1,13 @@
 ---
+type: note
 title: "第10集 | DeepSeek Harness 十大必装插件汇总！"
 author: 九天Hector
 platform: 抖音
 source: "抖音 · 九天Hector（DeepSeek Harness 合集第10集）"
 source_url: "https://www.douyin.com/video/7696851707141098815"
 publish_time: "2026-10-15 19:15"
-date: "2026-10-15"
+date: "2026-12-10"
+archived: "2026-12-10"
 duration: "12:16"
 stats:
   likes: "4.1万"
@@ -15,7 +17,7 @@ stats:
   captured_at: "2026-12-10"
 transcript_model: "faster-whisper small (cpu/int8, zh)"
 tags: [AI, Agent, DeepSeek-Harness, DSH, 插件, 多Agent, 视频归档]
-cover: "assets/2026-10-15-九天Hector-DeepSeek-Harness十大必装插件/cover.jpeg"
+cover: "assets/2026-12-10-九天Hector-DeepSeek-Harness十大必装插件/cover.jpeg"
 ---
 
 # 第10集 | DeepSeek Harness 十大必装插件汇总！
@@ -25,7 +27,7 @@ cover: "assets/2026-10-15-九天Hector-DeepSeek-Harness十大必装插件/cover.
 > 系列：DeepSeek Harness 合集 · 第 10 集
 > 互动（抓取于 2026-12-10）：点赞 4.1 万 · 评论 1125 · 收藏 3.2 万 · 转发 5865
 
-![视频封面：DeepSeek Harness 十大必装插件汇总](../assets/2026-10-15-九天Hector-DeepSeek-Harness十大必装插件/cover.jpeg)
+![视频封面：DeepSeek Harness 十大必装插件汇总](../assets/2026-12-10-九天Hector-DeepSeek-Harness十大必装插件/cover.jpeg)
 
 ## 元数据
 

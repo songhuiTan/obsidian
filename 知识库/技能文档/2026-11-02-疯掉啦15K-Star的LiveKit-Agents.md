@@ -1,4 +1,5 @@
 ---
+type: note
 title: "疯掉啦，15K Star 的 LiveKit Agents！！！！！"
 source: "小华同学ai"
 source_url: "https://mp.weixin.qq.com/s/JbRLPvLogAaSqnu5rSV8sg"

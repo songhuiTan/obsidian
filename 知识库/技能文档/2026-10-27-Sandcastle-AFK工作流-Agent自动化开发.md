@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "30w Star项目作者开源的自动化工作流，让 Agent 替你领任务、写代码、审查、合并"
 source: "unintended.ai"
 source_url: "https://mp.weixin.qq.com/s/-HgxtOvRY4Jm69TQb7yJZg"

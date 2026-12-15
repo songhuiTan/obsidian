@@ -1,4 +1,5 @@
 ---
+type: note
 title: "PraisonAI 开源项目，让你快速拥有一支 AI 程序员军团，5 行代码部署你的 AI Agent 团队"
 source: "小华同学ai"
 source_url: "https://mp.weixin.qq.com/s/AfaFD8-HUYJWVRlD0roRMw"

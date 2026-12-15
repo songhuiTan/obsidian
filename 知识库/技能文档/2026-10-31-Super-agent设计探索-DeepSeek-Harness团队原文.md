@@ -7,6 +7,8 @@ date: "2026-10-31"
 archive_date: "2026-11-18"
 type: concept
 tags: [Super-agent, DeepSeek Harness, Agent架构, 双层架构, 事件驱动, 存算分离, Watchdog, 全双工]
+related:
+  - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
 ---
 
 # Super-agent 设计探索：迈向更自主的 Agent 系统
@@ -358,3 +360,7 @@ Router 调真实模型、Worker 用 Mock 模型，Trigger 到达速率从约 1 �
 - 原型仓库经 GitHub API 核实：`deepseek-ai/dsh-superagent-prototype` **24,496⭐ / 3,067 forks / MIT / TypeScript / 建仓 2026-10-31 / 最后推送 2026-11-03 / size 37KB / 0 open issue**（2026-11-25 复核更新，归档日 11-18 为 23,723⭐ / 2,927 forks）。
 - **未合并**：`2026-11-16-用Super-agent理念拆解Octop团队模式` 是本文框架的应用解读，本篇是原文，二者是「理论 → 应用」关系，必须并存，已双向建立关联。
 - 全文实验数据（消融 4 方案表、Router 批处理 3 指标）均按原文数字抄录，未做任何推算或改写。
+
+## 相关归档
+
+- [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 更新分析：长任务动机部分引用了本文 Super-agent 的问题判断，可结合 0.3 的时间线/会话续跑能力一起看。

@@ -1,3 +1,17 @@
+---
+type: concept
+title: "Agent 评测体系：从 demo 到生产的完整拆解"
+date: "2026-07-02"
+tags:
+  - 评测
+  - 评测体系
+  - LLM
+  - Prompt
+  - 检索
+  - pass^k
+source: "公众号 · 梦朝思夕技术与管理博客"
+source_url: "https://mp.weixin.qq.com/s/xRFKrQeyuW4-_CTeG-6S_Q"
+---
 # Agent 评测体系：从 demo 到生产的完整拆解
 
 > 作者：梦朝思夕

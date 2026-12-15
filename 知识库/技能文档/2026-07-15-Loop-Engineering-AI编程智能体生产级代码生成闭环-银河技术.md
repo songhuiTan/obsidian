@@ -1,3 +1,19 @@
+---
+type: comparison
+title: "AI 编程智能体的「自动驾驶」之路：用 Loop Engineering 构建生产级代码生成闭环"
+date: "2026-07-15"
+tags:
+  - Loop Engineering
+  - Loop
+  - AI 编程
+  - 测试
+  - 智能体
+  - 生产级
+source: "银河技术 / Ray（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/QLNYxQAHWNTjzhXEpnlivw"
+related:
+  - '技能文档/2026-12-14-Agent创建PR超时重试会不会创建第二个-可恢复动态DAG-银河技术.md'
+---
 # AI 编程智能体的「自动驾驶」之路：用 Loop Engineering 构建生产级代码生成闭环
 
 > 来源：银河技术 / Ray（微信公众号）
@@ -102,3 +118,7 @@
 > Loop Engineering 关心的是：当第一次只有 60 分时，系统是否有能力在第二轮、第三轮把它拉回到可上线、可审计、可回滚的范围内。
 
 > 不是让模型单次发挥得更惊艳，而是让整个系统在持续试错中依然不失控、可解释、能落地。
+
+## 相关归档
+
+- [[技能文档/2026-12-14-Agent创建PR超时重试会不会创建第二个-可恢复动态DAG-银河技术]] — 同作者（Ray的银河技术）新作：从「PR 建了第二个」切入讲故障恢复、外部写入幂等与提交权隔离，与本篇的 Loop Engineering 生成闭环互补。

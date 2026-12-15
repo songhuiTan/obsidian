@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "CoreCoder：想看懂 Claude Code 底层，别上来就啃 50 万行"
+date: "2026-07-01"
+tags:
+  - Claude
+  - Claude Code
+  - OpenAI
+  - LLM
+  - GitHub开源
+  - API
+source: "公众号 · Github开源项目"
+source_url: "https://mp.weixin.qq.com/s/NC2h55_-6SOKdRMQnXA43g"
+---
 # CoreCoder：想看懂 Claude Code 底层，别上来就啃 50 万行
 
 > 来源：公众号「Github开源项目」（作者：东哥）

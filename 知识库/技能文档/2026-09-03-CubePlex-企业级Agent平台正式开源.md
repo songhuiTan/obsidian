@@ -1,4 +1,5 @@
 ---
+type: note
 title: "CubePlex -- 企业级 Agent 平台正式开源"
 source: "Chris（CubePlex 团队）"
 source_url: "https://mp.weixin.qq.com/s/hj7jtM3su76GcX2yr8yuRA"

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "从 REPL 到生产系统：AI Agent Harness Engineering 深度拆解与工程落地"
 source: "银河技术 / Ray的银河技术"
 source_url: "https://mp.weixin.qq.com/s/fG-jjoZv3gHmAAY8JkQm_g"

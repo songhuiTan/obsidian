@@ -43,7 +43,7 @@ sources:
 ## Conventions
 
 ### 文件命名
-- 用户内容文件：使用现有命名约定（日期前缀 + 中文描述：`YYYY-MM-DD-标题.md`）
+- 用户内容文件：使用现有命名约定（日期前缀 + 中文描述：`YYYY-MM-DD-标题.md`），**日期用归档日，不是材料发布日期**（发布日写 frontmatter `publish_time`）
 - Wiki 页：全小写+连字符（`tool-name.md`）
 - 中文术语必要时保留：`rag-mcp-知识库.md`
 

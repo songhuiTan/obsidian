@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "从开源 WeKnora 到生产可用：一个垂直领域 RAG 系统的二开、调优与上线实录"
 source: "翻斗花园二蛋"
 source_url: "https://mp.weixin.qq.com/s/n1GH7iZxR-SyogO1K8tGWg"

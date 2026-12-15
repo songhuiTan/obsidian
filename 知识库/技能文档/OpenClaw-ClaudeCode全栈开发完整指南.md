@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: OpenClaw + Claude Code 全栈开发完整指南
 tags: [OpenClaw, Claude-Code, AI开发, 全栈开发, 自动化, Skill文件]
 created: 2026-03-11

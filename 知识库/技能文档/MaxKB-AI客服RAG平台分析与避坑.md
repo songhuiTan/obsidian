@@ -1,10 +1,20 @@
 ---
+type: note
+title: "为什么你的AI客服总答非所问？"
 source: 微信公众号
 author: 知识姬 Mina
 account: 知识发电机
 date: 2026-07-06 07:00
 url: https://mp.weixin.qq.com/s/E6UIaaLcfQpJuDXLgs94CQ
-tags: MaxKB, AI客服, RAG, 知识库, MCP, Agentic Workflow, 零代码集成
+tags:
+  - MaxKB
+  - AI客服
+  - RAG
+  - 知识库
+  - MCP
+  - Agentic Workflow
+  - 零代码集成
+source_url: "https://mp.weixin.qq.com/s/E6UIaaLcfQpJuDXLgs94CQ"
 ---
 
 # 为什么你的AI客服总答非所问？

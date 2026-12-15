@@ -1,3 +1,17 @@
+---
+type: concept
+title: "一个改变我使用AI 编程 workflow 的开源工具"
+date: "2026-06-29"
+tags:
+  - Claude
+  - AI 编程
+  - Workflow
+  - 编码
+  - 插件
+  - Claude Code
+source: "KEEN的创享 公众号"
+source_url: "https://mp.weixin.qq.com/s/pK8wuIFkmxUsrf4GCWUS1g"
+---
 # 一个改变我使用AI 编程 workflow 的开源工具
 
 > **来源**：KEEN的创享 公众号  

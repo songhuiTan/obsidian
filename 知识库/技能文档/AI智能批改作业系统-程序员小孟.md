@@ -1,4 +1,6 @@
 ---
+type: concept
+title: "AI智能批改作业系统 — 程序员小孟"
 source: https://mp.weixin.qq.com/s/mlX30AUgZc-5FjoKkuXXXA
 author: 程序员小孟 (springmeng)
 date: 2026-06-24 22:09

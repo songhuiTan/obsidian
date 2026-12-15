@@ -1,5 +1,10 @@
 ---
+type: tutorial
+title: "dsh-ontology 实测：给 Agent 记忆装上本体约束"
+date: "2026-09-11"
 tags: [AI, DSH, DeepSeek-Harness, Ontology, 本体论, Agent数据治理, 插件, 实测, 视频归档]
+source: "心晴九天·本体论以及企业AI实战 第2集"
+source_url: "https://www.douyin.com/video/7684117328598548709"
 ---
 
 # dsh-ontology 实测：给 Agent 记忆装上本体约束

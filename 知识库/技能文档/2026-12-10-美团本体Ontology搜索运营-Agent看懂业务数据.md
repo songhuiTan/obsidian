@@ -1,4 +1,5 @@
 ---
+date: "2026-12-09"
 type: note
 title: 让 Agent「看懂」业务数据：本体（Ontology）在搜索运营中的探索与实践
 author: 美团技术团队
@@ -24,6 +25,7 @@ tags:
   - Palantir
   - Text-to-SQL
   - Verifier
+related: ['技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab.md']
 ---
 
 # 让 Agent「看懂」业务数据：本体（Ontology）在搜索运营中的探索与实践
@@ -415,3 +417,7 @@ Skill → Agent → 工作流。建的时候一层层往上验，坏的时候一
 - **图 14** — Skill → Agent → 工作流三层评测示意（对应 4.3「分层评测」段）
 
 已在此处如实标注，未用其他图片替代。
+
+## 相关归档
+
+- [[技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab]] — 人大 ruc-datalab 的 EvoOntology，同赛道不同实现：本篇是美团自研本体用于搜索运营的业务实践，强调消融实验 + 五项硬门禁 + 独立 Verifier；EvoOntology 是开源通用框架，把"门控"做进版本发布，一个是业务侧实践、一个是开源框架机制，各自保留

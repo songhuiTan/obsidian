@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "wigolo：Agent 联网搜索开源神器（本地化 Firecrawl/Tavily 替代）"
+date: "2026-08-05"
+tags:
+  - AI
+  - 搜索
+  - MCP
+  - 开源
+  - Agent
+  - 缓存
+source: "小 G｜GitHubDaily"
+source_url: "https://mp.weixin.qq.com/s/pyMUuARN1xYsq0y3mdt5Ww"
+---
 # wigolo：Agent 联网搜索开源神器（本地化 Firecrawl/Tavily 替代）
 
 > 来源：小 G｜GitHubDaily 2026-08-05

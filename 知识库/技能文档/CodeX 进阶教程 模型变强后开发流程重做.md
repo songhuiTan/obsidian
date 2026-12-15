@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: CodeX 进阶教程 — 模型变强后开发流程怎么重做
 source: https://www.douyin.com/video/7650213306375933184
 author: 废才俱乐部Club

@@ -1,4 +1,5 @@
 ---
+type: concept
 source: 微信公众号
 title: AgentScope(Java)2.0 怎么做到一个 Agent 服务所有用户？聊聊无状态引擎和 AgentState
 author: AI开发学习实验室

@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "Agent Timeline：看懂 AI Agent 调试从\"看日志\"到\"看轨迹\"的变化"
+date: "2026-06-30"
+tags:
+  - 工具调用
+  - 复盘
+  - 数据库
+  - OpenTelemetry
+  - API
+  - 审计
+source: "公众号 · 一览清风"
+source_url: "https://mp.weixin.qq.com/s/wbSt7I1kk428JfMrJhMECQ"
+---
 # Agent Timeline：看懂 AI Agent 调试从"看日志"到"看轨迹"的变化
 
 > 来源：微信公众号「一览清风」

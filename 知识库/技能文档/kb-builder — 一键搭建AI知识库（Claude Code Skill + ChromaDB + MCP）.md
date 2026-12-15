@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）"
+date: "2026-06-20"
+tags:
+  - Claude
+  - 知识库
+  - Claude Code Skill
+  - Claude Code
+  - Skill
+  - 检索
+source: "码哥（MageByte）"
+source_url: "https://mp.weixin.qq.com/s/h063AWJq6AsTknqPpmLlDg"
+---
 # kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）
 
 > 来源：码哥（MageByte）｜公众号「码哥跳动」2026-06-20

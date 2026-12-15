@@ -1,3 +1,17 @@
+---
+type: concept
+title: "PixelRAG：像素级检索 RAG 框架（伯克利开源）"
+date: "2026-07-31"
+tags:
+  - AI
+  - RAG
+  - 多模态
+  - 开源
+  - 检索
+  - 截图
+source: "吾想"
+source_url: "https://mp.weixin.qq.com/s/qzqbnz3X9xwPgvYUoLxW7g"
+---
 # PixelRAG：像素级检索 RAG 框架（伯克利开源）
 
 > 来源：吾想｜公众号 2026-07-31

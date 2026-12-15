@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "2026 年五大 Agent 可观测性工具"
+date: "2026-07-09"
+tags:
+  - 可观测
+  - 可观测性
+  - 评估
+  - Prompt
+  - 自托管
+  - LangGraph
+source: "OpenClaw小助手 / AI Engineer编程（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/SIw_uw0raK2dhy0wIzzp4w"
+---
 # 2026 年五大 Agent 可观测性工具
 
 > 来源：OpenClaw小助手 / AI Engineer编程（微信公众号）

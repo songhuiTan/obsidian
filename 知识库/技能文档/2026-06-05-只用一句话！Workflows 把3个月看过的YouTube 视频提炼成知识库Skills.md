@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "只用一句话！Workflows 把3个月看过的YouTube 视频提炼成知识库Skills"
 source: "字节笔记本"
 source_url: "https://mp.weixin.qq.com/s/2whhxzd0Z8YhhUXopDVIFA"

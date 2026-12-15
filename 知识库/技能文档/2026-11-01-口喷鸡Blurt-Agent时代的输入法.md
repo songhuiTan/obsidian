@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "猛蹬 200 亿 Opus 5.5 token，我开源了一个 vibe coding 必备神器"
 source: "尹John / AGI Hunt"
 source_url: "https://mp.weixin.qq.com/s/M39Y4-bXzjYt1O212GhN6A"
@@ -240,7 +241,7 @@ curl -fsSL https://blurt.work/install.sh | sh
 
 - [[技能文档/2026-11-04-仓颉Skill研究-能否优化归档能力]] — 同样涉及"Agent 输入质量"与"质量门"的思考
 - [[技能文档/2026-11-04-Agent-Autoloop-卡兹克开源Agent自动化系统]] — 同期 Agent 工具，同样强调"人确认环节"
-- [[技能文档/索引目录/Agent工具与工作流]] — 相关工具合集
+- 技能文档/索引目录/Agent工具与工作流 — 相关工具合集
 
 ## 归档日志
 

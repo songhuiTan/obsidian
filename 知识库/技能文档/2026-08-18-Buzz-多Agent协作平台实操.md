@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "熬夜猛肝3万星的开源黑马Buzz，多Agent协作最全实操，手把手教会你"
 source: "路人甲TM"
 source_url: "https://mp.weixin.qq.com/s/9LHLhJ-sXuke-ZfmGmp4hQ"

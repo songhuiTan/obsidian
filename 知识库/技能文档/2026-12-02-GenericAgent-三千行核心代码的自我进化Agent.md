@@ -1,4 +1,5 @@
 ---
+type: note
 title: "GenericAgent：三千行核心代码、自我进化的开源 Agent（技能固化 + 五层记忆）"
 source: "冰河技术"
 author: "冰v河"

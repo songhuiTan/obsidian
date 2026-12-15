@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "魔改源码｜Claude Code 桌面端，功能直接拉满"
 source: "海鱼星的荷花塘"
 source_url: "https://mp.weixin.qq.com/s/PeJFf68XaqT0srNfWguPYw"

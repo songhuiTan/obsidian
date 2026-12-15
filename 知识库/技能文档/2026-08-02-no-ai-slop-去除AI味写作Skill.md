@@ -1,3 +1,17 @@
+---
+type: note
+title: "no-ai-slop：去除 AI 味写作 Skill（3.7K⭐ 五天破圈）"
+date: "2026-08-02"
+tags:
+  - AI
+  - Skill
+  - 开源
+  - Claude
+  - Hermes
+  - 原型
+source: "顾北｜顾北 AI"
+source_url: "https://mp.weixin.qq.com/s/GXgdDhPW2quyVBhB2bgLDw"
+---
 # no-ai-slop：去除 AI 味写作 Skill（3.7K⭐ 五天破圈）
 
 > 来源：顾北｜顾北 AI 2026-08-02

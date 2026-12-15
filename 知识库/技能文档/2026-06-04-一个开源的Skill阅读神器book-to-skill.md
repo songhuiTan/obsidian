@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: 一个开源的 Skill 阅读神器：book-to-skill
 author: GitHubDaily
 source_url: "https://mp.weixin.qq.com/s/_GhBl-mAuk7NyDXPeSVQAw"

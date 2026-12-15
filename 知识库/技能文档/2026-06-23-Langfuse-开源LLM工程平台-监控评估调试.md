@@ -1,9 +1,12 @@
 ---
+type: note
+title: "[开源] 一个开源 LLM 工程平台——Langfuse"
 source: 微信公众号
 author: 一飞开源（开源 Star）
 url: https://mp.weixin.qq.com/s/TPZAajVznKFyvjjv9ahrSw
 date: 2026-06-23
 tags: [Langfuse, LLMOps, 可观察性, 提示管理, 评估, 开源]
+source_url: "https://code.exmay.com/"
 ---
 
 # [开源] 一个开源 LLM 工程平台——Langfuse

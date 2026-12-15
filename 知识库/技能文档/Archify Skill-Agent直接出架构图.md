@@ -1,3 +1,17 @@
+---
+type: concept
+title: "Archify Skill：让 Agent 直接出架构图"
+date: "2026-07-11"
+tags:
+  - Archify
+  - 架构
+  - 架构图
+  - Skill
+  - Agent Skill
+  - Claude
+source: "公众号 · 阿飞AI实操日记"
+source_url: "https://mp.weixin.qq.com/s/Mx7GN07Sos67xeN2dPcyRA"
+---
 # Archify Skill：让 Agent 直接出架构图
 
 > **来源**：微信公众号「阿飞AI实操日记」(阿飞)

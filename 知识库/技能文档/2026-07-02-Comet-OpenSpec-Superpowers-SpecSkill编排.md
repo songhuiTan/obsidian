@@ -1,3 +1,16 @@
+---
+type: note
+title: "Comet：基于 OpenSpec + Superpowers 双星驱动的 SpecSkill"
+date: "2026-06-12"
+tags:
+  - OpenSpec
+  - 设计
+  - 状态管理
+  - 编排
+  - DESIGN.md
+  - SubAgent
+source: "公众号 · 职场向上生长力"
+---
 # Comet：基于 OpenSpec + Superpowers 双星驱动的 SpecSkill
 
 > 来源：公众号「职场向上生长力」（作者：文/职场向上）

@@ -1,4 +1,6 @@
 ---
+type: note
+title: "让 AI Agent 系统自己发现 bug、自己提修复 PR：自我进化的 Harness"
 tags:
   - Agent
   - Harness工程

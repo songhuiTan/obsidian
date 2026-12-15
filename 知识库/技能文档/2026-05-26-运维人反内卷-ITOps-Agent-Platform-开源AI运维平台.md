@@ -1,4 +1,5 @@
 ---
+type: note
 title: "运维人反内卷：我写了个 AI 运维平台，2 分钟部署，现在开源了"
 source: "谭策"
 source_url: "https://mp.weixin.qq.com/s/NDqYrfqR0RZEvSESyVD2hg"

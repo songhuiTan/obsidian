@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "把教学视频变成Agent的技能：RESOURCE2SKILL的多模态技能蒸馏之路"
+date: "2026-07-03"
+tags:
+  - 技能
+  - 多模态
+  - 检索
+  - BM25
+  - 向量检索
+  - 质量门
+source: "Agentic AI研习社（天籁）"
+source_url: "https://mp.weixin.qq.com/s/DD-5v7jWJVxwxmH0-vIRIg"
+---
 # 把教学视频变成Agent的技能：RESOURCE2SKILL的多模态技能蒸馏之路
 
 > **来源**：Agentic AI研习社（天籁）  

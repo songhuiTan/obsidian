@@ -1,3 +1,16 @@
+---
+type: tutorial
+title: "Obsidian Direct 技能安装"
+date: "2026-03-09"
+tags:
+  - Obsidian
+  - 技能
+  - Skills
+  - CLI
+  - 知识库
+  - 搜索
+source_url: "https://skills.sh/kepano/obsidian-skills/obsidian-cli"
+---
 # Obsidian Direct 技能安装
 
 ## 📌 基本信息

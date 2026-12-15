@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "10分钟学会用LangChain+MapReduce实现单篇超长大文本总结"
 source: "AgenticHub"
 author: "南七无名式"

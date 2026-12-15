@@ -1,4 +1,5 @@
 ---
+type: concept
 source: 微信公众号
 title: "企业 Agent 如何真正落地？一种面向工业生产的 Agent 架构设计"
 author: Jiong（AI Agent实战派）

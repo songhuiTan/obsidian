@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "腾讯开源SkillHone：Agent技能进化不再「失忆」，GAIA超商用Deep Research 15.8分"
 source: "Hyman的杂货铺"
 source_url: "https://mp.weixin.qq.com/s/2GJgjLP1lelYIJ_58GYiFw"
@@ -133,7 +134,7 @@ SkillHone 解决的正是 Hermes Agent 的 skill 维护问题。当前 Hermes �
 | 文章 | 与 SkillHone 的关系 |
 |------|-------------------|
 | [[2026-06-15-小米HarnessX-Agent-Harness进化-弱模型最高+44%]] | HarnessX = 把 Harness 作为进化对象的框架；SkillHone = 把 Skill 进化过程本身作为管理对象的框架。互补：HarnessX 关注"改什么"，SkillHone 关注"怎么记改的过程" |
-| [[2026-07-18-Lisp-Agent-OS-比Rust-Hermes更强大]] | Lisp Agent OS 用 Event Sourcing 记录运行时状态；SkillHone 用决策历史记录优化过程。一个记"运行痕迹"，一个记"改的理由" |
+| [[2026-07-18-Lisp-Agent-OS-比Rust-Hermes更强大-计划可见技能可编程经验可沉淀运行可回放]] | Lisp Agent OS 用 Event Sourcing 记录运行时状态；SkillHone 用决策历史记录优化过程。一个记"运行痕迹"，一个记"改的理由" |
 | [[2026-07-06-阿里SkillWeaver-跳过加载全部工具-Agent-Token直降99%]] | SkillWeaver 是静态路由；SkillHone 是跨会话 Skill 进化。不同维度 |
 
 **最值得借鉴的设计：**

@@ -11,7 +11,7 @@
 - [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程]] - 完整的 10 大技能教程
 
 ### 📚 技能文档
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单]] - 10 个必装技能快速参考
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程]] - 10 个必装技能快速参考
 - [[../技能文档/Obsidian Direct 技能安装]] - Obsidian 技能详细说明
 
 ### 📝 复盘日记
@@ -38,26 +38,26 @@
 ## 🔍 按技能分类
 
 ### 安全与审计
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#skill-vetting]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#skill-vetting]]
 
 ### 知识管理
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Obsidian Direct]]
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Self-Improving Agent]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Obsidian Direct]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Self-Improving Agent]]
 
 ### 网页抓取
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Playwright Scraper]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Playwright Scraper]]
 
 ### 自动化
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Git 组合包]]
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Take the Wheel]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Git 组合包]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Take the Wheel]]
 
 ### 集成与协同
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#AgentMail Integration]]
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Notion / 飞书插件]]
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Mac Native Suite]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#AgentMail Integration]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Notion / 飞书插件]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Mac Native Suite]]
 
 ### 备份与容灾
-- [[../技能文档/OpenClaw 新手必装 10 Skills 清单#Cron Backup]]
+- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Cron Backup]]
 
 ## 📊 学习进度统计
 
@@ -120,7 +120,7 @@
 ## 📌 快速链接
 
 ### 按日期
-- [[../复盘日记/2026-03-09]]
+- [[../复盘日记/2026-03-09 OpenClaw 技能学习与网页抓取复盘]]
 
 ### 按主题
 - #OpenClaw

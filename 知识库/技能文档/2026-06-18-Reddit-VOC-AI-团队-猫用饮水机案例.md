@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "Reddit VOC调研太慢？搭一个AI专家团队半小时洞察任何品类｜以猫用饮水机为例"
 source: "饼干哥哥AGI"
 source_url: "https://mp.weixin.qq.com/s/y2X42hyig2E2r8wkoVBs1Q"

@@ -1,3 +1,17 @@
+---
+type: concept
+title: "深度拆解 SkillCorpus：首个大规模智能体开源 Skill 筛选框架"
+date: "2026-07-24"
+tags:
+  - AI
+  - Skill
+  - Agent
+  - Harness
+  - OpenClaw
+  - 检索
+source: "小智｜模智空间"
+source_url: "https://mp.weixin.qq.com/s/xZrMucZ4O5nMbGcc66H18g"
+---
 # 深度拆解 SkillCorpus：首个大规模智能体开源 Skill 筛选框架
 
 > 来源：小智｜模智空间 2026-07-24

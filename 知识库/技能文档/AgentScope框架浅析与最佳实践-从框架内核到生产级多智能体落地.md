@@ -1,3 +1,17 @@
+---
+type: concept
+title: "AgentScope 框架浅析与最佳实践：从框架内核到生产级多智能体落地"
+date: "2026-06-24"
+tags:
+  - 智能体
+  - AgentScope
+  - 多智能体
+  - 生产级
+  - Java
+  - A2A
+source: "老贾探AI (Johntill)"
+source_url: "https://mp.weixin.qq.com/s/KOg1uyw54G_yClQ7uFn8xA"
+---
 # AgentScope 框架浅析与最佳实践：从框架内核到生产级多智能体落地
 
 > 来源：老贾探AI (Johntill) · 2026-06-24

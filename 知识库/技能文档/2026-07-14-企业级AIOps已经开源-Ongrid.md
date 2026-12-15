@@ -1,7 +1,11 @@
 ---
+type: concept
 title: "企业级 AIOps，已经开源！"
 source: "PolluxAI"
 source_url: "https://mp.weixin.qq.com/s/UYZlGMPquM7tKZUF_hcV8w"
+source_2: "冰河技术"
+source_url_2: "https://mp.weixin.qq.com/s/Ho5u5CQ96H6HuSUrooQwVg"
+publish_time_2: "2026-12-12 09:37"
 date: "2026-07-14"
 tags: [AIOps, 开源, Ongrid, 运维, Edge Agent, 可观测]
 ---
@@ -92,6 +96,65 @@ Agent 驱动的调查流程（以磁盘告警为例）：
 
 AIOps 会接触企业最敏感的基础设施数据和操作入口。开源让企业能检查数据流向、Agent 编排、工具实现、主机通道、权限判断和执行逻辑，并能根据自己的组织边界裁剪能力。
 
+## 实操视角：安装、接模型与上线边界（冰河技术，2026-12-12）
+
+> 来源：公众号「冰河技术」《又一个GitHub开源AI Agent项目火了：可以自己排查生产环境问题，太强了！！》（2026-12-12 09:37）
+> 原文链接：https://mp.weixin.qq.com/s/Ho5u5CQ96H6HuSUrooQwVg
+
+同一项目的第二篇拆解，视角从架构转到落地：告警响了以后怎么自动查、怎么装、接什么模型、哪些操作必须人批。文章称 Ongrid 近期上了 GitHub Trending 的 Go 语言榜。
+
+### 一条完整的定位链路
+
+排查要串起五类数据：服务拓扑、指标、日志、链路追踪、代码仓库；缺一样，结论就只能停在「哪个服务出问题」，落不到文件和行号。
+
+官方文档示例：订单服务下午开始丢请求 → Agent 展开拓扑看上下游 → 查 PromQL 发现支付服务 5xx 上涨 → 翻日志看到熔断器打开 → 查链路发现错误来自上游 cardholder-api → 读代码仓库定位到 `payments/circuit_breaker.go` 第 42 行，熔断阈值为 30 秒内 3 次。文章的判断：价值不在「它找到了」，而在「找到了哪一行、什么配置、怎么改」。
+
+### 部署形态与安全边界
+
+- 每台被监控主机装轻量 edge 端，管理端自托管，大模型在管理端推理。
+- edge 只向外拨一条隧道，主机无需开放任何入站端口（22/80/443 都不用开）；数据面与控制面分离。
+- 浏览器可经反向隧道 SSH 进任意主机，不用配密钥、不用跳板机，所有操作记审计日志。
+- 适配两类环境：主机在内网、安全团队不允许开入站端口；团队不愿为一个监控工具改防火墙规则。
+
+### 模型与 IM 接入
+
+- 不绑定厂商：DeepSeek、Kimi、智谱 GLM 填 key 即用；兼容任意 OpenAI 接口；自建 vLLM / Ollama 也能接。
+- 可按任务分模型：查日志用便宜的，根因分析用能力强的，成本和质量分开调。
+- IM 支持 Slack、Telegram、飞书、钉钉、企业微信，双向对话；每个频道可单独设置回复语言。
+- 在群里问「prod-web-01 十点四十 CPU 为什么飙了」，它查完直接在群里回。
+
+### 写操作与内置组件
+
+- 26 个以上只读巡检工具 + 一个 bash 沙箱；沙箱命令策略直接拒掉 `rm`、`sed -i`、`systemctl restart` 这类写操作。
+- 真正动生产（如重启服务）必须过审批门，人确认后才执行，每次工具调用留审计记录。
+- 内置 Prometheus、Loki、Tempo、Grafana，装完即用；Agent 自己写 PromQL / LogQL / TraceQL。
+- 监控面板嵌在页面内，日志可实时 tail，链路可按条件搜。
+- Workflow 把触发器、Agent、工具、通知串成自动化流程，界面拖拽编排。
+- 知识库可索引 runbook、事故记录、Markdown、PDF、DOCX，并同步 Git 仓库。
+
+### 安装（v0.10.1）
+
+环境：Ubuntu 22.04 / Debian 12 / RHEL 9，内存 4G 起步、建议 8G，预装 Docker。
+
+```bash
+wget https://github.com/ongridio/ongrid/releases/download/v0.10.1/ongrid-v0.10.1-linux-amd64.tar.xz
+tar -xf ongrid-v0.10.1-linux-amd64.tar.xz && cd ongrid-v0.10.1-linux-amd64
+sudo ./install.sh
+```
+
+国内拉 GitHub 慢可把下载地址换成官方 CDN：`ongrid.cloud/dl/ongrid-v0.10.1-linux-amd64.tar.xz`。`install.sh` 用 docker compose 拉起整套服务，装完打印管理员密码，**只显示一次**。之后浏览器打开 `https://服务器IP` → Settings → Models 填模型 key → Edges → New edge 生成安装命令，在目标机用 root 执行 → Chat 里问「哪台机器负载最高」验证工具调用。
+
+### 适合谁，哪些要冷静看
+
+- 适合：没有专职 SRE 的小团队；已在用 Prometheus、只缺自动串联工具的团队；内网不允许开入站端口的环境。
+- 文章自述项目仍年轻：5 月底开源、版本 0.10.x，直接管核心生产环境风险不小；建议找几台测试机喂真实告警跑两周，再决定是否扩大范围。
+- 根因上限取决于喂进去的数据：监控不全、日志乱打、链路缺失，它也查不出花样。它是监控之上的自动串联层，不是监控替代品。
+- 审批门解决的是「AI 不擅自动手」，不保证「AI 判断一定对」；最终确认仍要靠人。
+
+![[assets/2026-12-12-ongrid-实操篇/fig01_封面.jpg]]
+
+项目地址：https://github.com/ongridio/ongrid
+
 ---
 
 ## 战略分析
@@ -129,3 +192,4 @@ AIOps 会接触企业最敏感的基础设施数据和操作入口。开源让�
 ## 归档日志
 
 - 2026-07-16 归档（PolluxAI，Ongrid 开源公告，07-14 发布，07-16 修改）
+- 2026-12-12 合并「冰河技术」实操篇（原文 2026-12-12 09:37 发布）：补 source_2 / source_url_2 与安装、模型接入、权限边界章节，封面本地化；同对象内容重叠，未新建文件，全库计数不变

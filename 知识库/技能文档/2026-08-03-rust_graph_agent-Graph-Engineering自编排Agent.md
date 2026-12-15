@@ -1,3 +1,17 @@
+---
+type: concept
+title: "rust_graph_agent（rgraph）：自编排 Graph Agent Runtime，让 Agent 变成\"会自己改图纸的工程队\""
+date: "2026-08-03"
+tags:
+  - AI
+  - Agent
+  - Rust
+  - 编排
+  - Loop
+  - LLM
+source: "小张｜老码小张"
+source_url: "https://mp.weixin.qq.com/s/YECoz0HODWz3CqC6D4SCDw"
+---
 # rust_graph_agent（rgraph）：自编排 Graph Agent Runtime，让 Agent 变成"会自己改图纸的工程队"
 
 > 来源：小张｜老码小张 2026-08-03

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "（Java）码神AI Agent一站式开发平台：企业级AI Agent架构深度解析"
 source: "码神之路"
 source_url: "https://mp.weixin.qq.com/s/LlOOMdQDjoQBCqCMIiv2Gg"

@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "AI Engineering Production Stack（2026）：用 Claude Code 搭建生产级 AI 系统"
+date: "2026-08-05"
+tags:
+  - AI
+  - Claude Code
+  - 生产级
+  - Prompt
+  - Harness
+  - 多Agent
+source: "AI研究生｜AI大模型观察站"
+source_url: "https://mp.weixin.qq.com/s/qRL5bWAL3ATZcfFXw4Tsjw"
+---
 # AI Engineering Production Stack（2026）：用 Claude Code 搭建生产级 AI 系统
 
 > 来源：AI研究生｜AI大模型观察站 2026-08-05

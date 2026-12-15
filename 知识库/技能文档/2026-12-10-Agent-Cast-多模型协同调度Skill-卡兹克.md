@@ -1,4 +1,5 @@
 ---
+date: "2026-12-10"
 type: note
 title: Agent Cast — 一个调度 Skill 让 Claude、GPT、Gemini 互相派活（卡兹克开源）
 stars: 22961

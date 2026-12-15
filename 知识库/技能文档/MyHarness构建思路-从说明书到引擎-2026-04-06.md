@@ -1,3 +1,15 @@
+---
+type: comparison
+title: "MyHarness 构建思路总结：从\"说明书\"到\"引擎\""
+date: "2026-04-06"
+tags:
+  - OpenSpace
+  - 设计
+  - Claude
+  - 编排
+  - 工作流
+  - 技能
+---
 # MyHarness 构建思路总结：从"说明书"到"引擎"
 
 > 归档时间：2026-04-06

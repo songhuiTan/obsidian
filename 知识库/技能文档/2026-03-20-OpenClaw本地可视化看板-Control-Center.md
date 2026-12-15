@@ -1,4 +1,5 @@
 ---
+type: note
 title: 开源 OpenClaw 本地可视化看板，看系统是否稳定、谁在工作、哪些任务卡住了、今天花了多少
 author: TianyiDataScience 团队
 date: 2026-03-20

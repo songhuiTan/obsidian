@@ -1,4 +1,5 @@
 ---
+type: concept
 source: 微信公众号
 title: "讲透 LangGraph：从状态图到 Agent 工程化 02｜项目总览：monorepo、核心库和依赖关系"
 author: 小张学AI Agent

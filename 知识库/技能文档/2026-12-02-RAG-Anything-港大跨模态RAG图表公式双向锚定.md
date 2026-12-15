@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "RAG-Anything：港大开源的跨模态 RAG 系统（图表/公式/表格与文本的双向锚定）"
 source: "知识发电机"
 author: "知识姬 Mina"

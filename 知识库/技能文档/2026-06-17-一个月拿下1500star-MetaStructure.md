@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: 一个月拿下1500star，只因我们比MinerU多做了这件事
 author: Meta Structure
 date: "2026-06-17"

@@ -1,4 +1,5 @@
 ---
+type: note
 title: "又一个开源工具火了：同时跑 Codex、Claude、Grok，还能互相派活"
 source: "小知（AI开源无界）"
 source_url: "https://mp.weixin.qq.com/s/PDdH0JOj_O7v8QB1t4-Fbw"

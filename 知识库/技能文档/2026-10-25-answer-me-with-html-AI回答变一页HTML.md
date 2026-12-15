@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "又一个神级 Skill：把 AI 的几百行回答，变成一页 HTML · answer-me-with-html"
 source: "芋道源码（AI探针）"
 source_url: "https://mp.weixin.qq.com/s/ciASeS9ahRiievBaav-Nkw"

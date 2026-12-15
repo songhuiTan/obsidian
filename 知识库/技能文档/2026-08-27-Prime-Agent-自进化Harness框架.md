@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "Prime Agent：能自我改进、续跑长任务的自进化 Harness 框架（含争议全记录）"
 source: "道哥说AI（AI架构之道）"
 source_url: "https://mp.weixin.qq.com/s/ri36KwRf9xbLpOxxE-Y9nA"

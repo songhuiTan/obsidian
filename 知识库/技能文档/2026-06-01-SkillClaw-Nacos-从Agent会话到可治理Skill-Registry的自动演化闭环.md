@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "SkillClaw × Nacos：从一次 Agent 会话到可治理 Skill Registry 的自动演化闭环"
 source: "墨松"
 source_url: "https://mp.weixin.qq.com/s/8rvfRULBztdhzmMycTxMAA"

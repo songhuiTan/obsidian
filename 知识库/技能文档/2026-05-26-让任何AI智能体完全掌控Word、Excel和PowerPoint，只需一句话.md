@@ -1,4 +1,5 @@
 ---
+type: note
 title: "让任何 AI 智能体完全掌控 Word、Excel 和 PowerPoint，只需一句话"
 source: "老郑AI笔记"
 source_url: "https://mp.weixin.qq.com/s/umcToiuliyHXttqQQi2tBA"

@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "人类对Codex的开发不足1%：干货长文汇总Codex最新玩法、技巧和解答！"
 source: "网罗灯下黑"
 source_url: "https://mp.weixin.qq.com/s/dd8ZIgiTHk6EanCRLMjPcA"

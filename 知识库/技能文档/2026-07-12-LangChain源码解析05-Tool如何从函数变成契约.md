@@ -1,3 +1,17 @@
+---
+type: concept
+title: "LangChain 源码解析 05：Tool 如何从函数变成契约"
+date: "2026-07-12"
+tags:
+  - LangChain
+  - 源码解析
+  - Runtime
+  - Python
+  - Artifact
+  - OpenAI
+source: "公众号 · 小张学AI Agent"
+source_url: "https://mp.weixin.qq.com/s/RdojltI3OiONkSsG0rTTaA"
+---
 # LangChain 源码解析 05：Tool 如何从函数变成契约
 
 > 作者：zhanglongyanmany（小张学AI Agent）

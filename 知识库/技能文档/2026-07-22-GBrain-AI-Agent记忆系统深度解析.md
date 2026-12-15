@@ -1,5 +1,6 @@
 ---
-title: "AI Agent的知识图谱，"活了"！深度解析这个能"自主生长—进化"的大脑，如何长成你的"私家大百科""
+type: concept
+title: "AI Agent的知识图谱，\"活了\"！深度解析这个能\"自主生长—进化\"的大脑，如何长成你的\"私家大百科\""
 source: "AI沐 (公众号 AI海森)"
 source_url: "https://mp.weixin.qq.com/s/dyrkzVzhMH2ybTrq6pJBMg"
 date: "2026-07-22"
@@ -119,8 +120,8 @@ GBrain与当前知识管理+Agent记忆栈高度相关，有几个关键对照�
 
 ## 相关文档
 
-- [[2026-06-04-Karpathy-LLM-Wiki-Agent记忆新范式]]（若已归档）
-- [[2026-06-04-OpenViking给Agent建可检索会生长的上下文数据库]]
+- 2026-06-04-Karpathy-LLM-Wiki-Agent记忆新范式（若已归档）
+- [[2026-06-05-OpenViking给Agent建可检索会生长的上下文数据库]]
 - [[2026-07-13-PilotDeck-清华开源多Agent操作系统]]（也有Dream模式自动整理记忆）
 - [[2026-06-16-AgentMemory共享工程记忆层]]
 

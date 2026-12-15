@@ -1,4 +1,5 @@
 ---
+type: concept
 title: WeKnora — 腾讯开源的 Go RAG 框架
 source: https://mp.weixin.qq.com/s/vavL8R2070VoUaxxmxfb8w
 author: 站长 polarisxu

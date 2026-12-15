@@ -1,3 +1,17 @@
+---
+type: concept
+title: "浏览器内 GUI Agent 全景：Page Agent、browser-use、Stagehand、Skyvern 技术路线解析"
+date: "2026-07-03"
+tags:
+  - Playwright
+  - 截图
+  - 自动化
+  - OpenAI
+  - CLI
+  - 测试
+source: "最新AI知识宇宙（andrew003）"
+source_url: "https://mp.weixin.qq.com/s/T5vSdwGy1gTv0PdUaLj7OA"
+---
 # 浏览器内 GUI Agent 全景：Page Agent、browser-use、Stagehand、Skyvern 技术路线解析
 
 > **来源**：最新AI知识宇宙（andrew003）  

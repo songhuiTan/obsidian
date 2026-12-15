@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "LangGraph、OpenAI SDK、Skills、MCP，为什么它们都不是企业 Agent 的最终答案？"
 source: "AI Agent实战派"
 source_url: "https://mp.weixin.qq.com/s/m3W1H9Kd0by20CfMfz0Npw"

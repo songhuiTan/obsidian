@@ -1,3 +1,17 @@
+---
+type: concept
+title: "深入理解 LangChain / Deep Agents 的 Subagents（子代理）编排机制"
+date: "2026-07-07"
+tags:
+  - 编排
+  - LangChain
+  - Skills
+  - Python
+  - Workflow
+  - DeepAgents
+source: "AnthroTech AI（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/1192zHlUT68ayKgMnOzN7Q"
+---
 # 深入理解 LangChain / Deep Agents 的 Subagents（子代理）编排机制
 
 > **来源**：AnthroTech AI（微信公众号）

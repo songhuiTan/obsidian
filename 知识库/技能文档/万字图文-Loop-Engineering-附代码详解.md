@@ -1,3 +1,17 @@
+---
+type: concept
+title: "万字图文：Loop Engineering【附代码详解】"
+date: "2026-07-05"
+tags:
+  - Loop Engineering
+  - Loop
+  - 设计
+  - ReAct
+  - Prompt
+  - 记忆
+source: "阿杰Agent开发日志 (阿杰agent)"
+source_url: "https://mp.weixin.qq.com/s/ha0qgbjzFl6J_kE10HEVBg"
+---
 # 万字图文：Loop Engineering【附代码详解】
 
 > 来源：阿杰Agent开发日志 (阿杰agent) · 2026-07-05

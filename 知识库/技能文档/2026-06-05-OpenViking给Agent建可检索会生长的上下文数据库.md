@@ -1,8 +1,17 @@
 ---
+type: concept
 title: OpenViking：给 Agent 建一座可检索、可审计、会生长的上下文数据库
 author: 如果 AI 可以重来
 date: "2026-06-05"
 source: "https://mp.weixin.qq.com/s/xD3o22RQJC6HK0C9H38viQ"
+tags:
+  - 检索
+  - 摘要
+  - Memory
+  - 长期记忆
+  - CLI
+  - Python
+related: ['技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab.md']
 ---
 
 # OpenViking：给 Agent 建一座可检索、可审计、会生长的上下文数据库
@@ -270,3 +279,7 @@ GitHub 仓库：https://github.com/volcengine/OpenViking
 README\_CN：https://github.com/volcengine/OpenViking/blob/main/README\_CN.md
 
 架构概述：https://github.com/volcengine/OpenViking/blob/main/docs/zh/concepts/01-architecture.md
+
+## 相关归档
+
+- [[技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab]] — 同属"会生长的上下文/语义资产"路线：OpenViking 把上下文做成可读写、可检索、可演化的文件系统；EvoOntology 把领域语义做成可版本化、可门控进化的本体层，一个偏上下文数据库、一个偏领域本体

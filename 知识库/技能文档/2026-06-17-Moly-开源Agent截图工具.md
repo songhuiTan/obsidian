@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "人！快让Moly帮你截图🐱开源Appshots工具"
 author: "顿智于此"
 date: "2026-06-17"

@@ -1,8 +1,16 @@
 ---
+type: note
 title: Hermes 这个技能我一直没碰，跑完一遍后悔没早试
 author: 林月半子的AI笔记
 date: "2026-04-17 15:30:55"
 source: "https://mp.weixin.qq.com/s/q6Q-0-9_sOjt29NTTPQO0g"
+tags:
+  - Hermes
+  - LLM Wiki
+  - Karpathy
+  - Obsidian
+  - LLM
+  - 技能
 ---
 
 # Hermes 这个技能我一直没碰，跑完一遍后悔没早试

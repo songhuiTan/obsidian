@@ -1,4 +1,5 @@
 ---
+type: note
 title: "比取代 CC Switch 更恐怖的，是 Magpie 这套全自动 AI 工作流：挂 3 个循环半夜还在自动修 Bug 发版！"
 source: "AI智见录"
 source_url: "https://mp.weixin.qq.com/s/Hf5WVp6znN3CWZ56iCTEkw"

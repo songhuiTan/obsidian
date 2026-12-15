@@ -1,4 +1,5 @@
 ---
+type: note
 title: "我用肥波搓了一个 Lisp 写的 Agent OS，比我用 Rust 自己搓的还强大"
 source: "小张（老码小张）"
 source_url: "https://mp.weixin.qq.com/s/fOg6c-p6kIJQF_-GshcphA"

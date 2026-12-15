@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "谷歌开源神器：轻松完成企业级 Agent 从搭建到部署全流程！"
 source: "Java基基"
 author: "X"

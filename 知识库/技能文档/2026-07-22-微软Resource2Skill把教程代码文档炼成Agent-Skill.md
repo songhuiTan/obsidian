@@ -1,5 +1,6 @@
 ---
-title: "微软开源 Resource2Skill：把教程、代码和文档"炼"成 Agent Skill"
+type: tutorial
+title: "微软开源 Resource2Skill：把教程、代码和文档\"炼\"成 Agent Skill"
 source: "翻斗花园二蛋"
 source_url: "https://mp.weixin.qq.com/s/bzARJycmoxkXLvoMJqqBRg"
 date: "2026-07-22"

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: Claude Prime — 一键告别重复 Prompt 工程
 source: https://mp.weixin.qq.com/s/4Y44IWvQasdQHYEhz3imkw
 author: 知识姬 Mina

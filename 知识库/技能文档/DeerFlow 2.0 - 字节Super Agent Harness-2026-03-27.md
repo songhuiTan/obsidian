@@ -1,4 +1,6 @@
 ---
+type: concept
+date: "2026-03-27"
 title: DeerFlow 2.0 - 字节开源 Super Agent Harness
 source: https://mp.weixin.qq.com/s/xhs6yJtT6ZGEDdijg8D0fw
 author: 智猩猩AI / 程明月/黄超/付宇轩

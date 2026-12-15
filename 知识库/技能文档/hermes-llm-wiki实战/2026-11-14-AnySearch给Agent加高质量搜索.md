@@ -1,4 +1,6 @@
 ---
+type: tutorial
+date: "2026-11-14"
 title: "给 AI Agent 加上高质量搜索，实战能力提升 3-4 倍"
 source: "https://zcnv48kqce5a.feishu.cn/wiki/TIqIwBHM7i7aYokYZ7kcneuDnPm"
 source_platform: "飞书文档"

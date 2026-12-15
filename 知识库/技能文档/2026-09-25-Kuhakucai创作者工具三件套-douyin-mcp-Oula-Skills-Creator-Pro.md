@@ -1,4 +1,5 @@
 ---
+type: note
 title: "Kuhakucai 创作者工具三件套：douyin-mcp / Oula-Skills / Creator-Pro"
 source: "Kuhakucai（欧拉欧拉）· GitHub"
 source_url: "https://github.com/Kuhakucai"
@@ -138,7 +139,7 @@ v0.2.0（2026-09-15 发布），Windows 10/11 x64 安装包，仓库只有 READM
 - [[技能文档/2026-08-18-TokBrain-抖音内容本地多模态知识库]] — 内容侧对照（Windows-only）
 - [[技能文档/MediaCrawler-55K-Star多平台数据采集开源工具]] — 采集层对照
 - [[技能文档/2026-08-07-小戴AI工作台-personal-ai-workbench-本地优先Agent知识工作台]] — 同为本地优先创作者工作台
-- [[技能文档/2026-07-25-Matt-Pocock-loop-me-Skill-拷问27轮转自动化工作流]] — grill-me 类拷问式 Skill 对照
+- [[技能文档/2026-06-25-Matt-Pocock-loop-me-Skill-拷问27轮转自动化工作流]] — grill-me 类拷问式 Skill 对照
 
 ## 归档日志
 

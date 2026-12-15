@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "给 AI 用的浏览器 内存只有 Chrome 的十六分之一"
 source: "AI大事纪（抖音）"
 source_url: "https://www.douyin.com/video/7692087343582285091"

@@ -1,4 +1,6 @@
 ---
+type: tutorial
+date: "2026-11-14"
 title: "新手也能把Deepseek Harness打造成全模态+满配版的桌面版~ DSH Desktop全过程搭建"
 source: "https://zcnv48kqce5a.feishu.cn/wiki/Ujbcw9famiKVvokuvoccntDqnKg"
 source_platform: "飞书文档"

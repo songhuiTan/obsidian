@@ -1,4 +1,6 @@
 ---
+type: concept
+title: "一个 Rust 写的开源 Claude Code，把内脏全画了出来"
 source: https://mp.weixin.qq.com/s/hX91eAzWGeR9P7iN7RnTeQ
 author: 橙研所
 date: 2026-06-23 01:56

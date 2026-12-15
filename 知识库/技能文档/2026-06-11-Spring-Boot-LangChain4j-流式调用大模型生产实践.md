@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Spring Boot + LangChain4j 流式调用大模型生产实践：从首 Token 延迟到百万级会话架构设计"
 source: "Ray的银河技术"
 source_url: "https://mp.weixin.qq.com/s/4JMLkfIqIvlW4a6reJcUOQ"

@@ -1,4 +1,5 @@
 ---
+type: note
 title: "Open-LLM-VTuber：本地离线跑一个会说话的 Live2D AI 伴侣"
 source: "Github开源项目"
 source_url: "https://mp.weixin.qq.com/s/-EzELMFNrc7lRuS-AYZd6g"

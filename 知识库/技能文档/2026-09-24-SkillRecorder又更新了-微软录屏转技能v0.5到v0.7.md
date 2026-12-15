@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "20万+人看过的Skill Recorder又更新了（v0.5→v0.7）"
 source: "猴子AI笔记（抖音）"
 source_url: "https://v.douyin.com/mnngPbkJgA8/"

@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "Agent 自主研究范式：从 autoresearch 到 auto-alpha 实战"
+date: "2026-06-06"
+tags:
+  - 技能
+  - 优化
+  - autoresearch
+  - 评估
+  - 量化
+  - 设计
+source: "星汉问元（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/TuzZ1AmdvkhNZl4bNNhHqw"
+---
 # Agent 自主研究范式：从 autoresearch 到 auto-alpha 实战
 
 > 来源：星汉问元（微信公众号）

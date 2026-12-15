@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Loop Engineering：当你不应该再手动写 prompt，而是设计让 AI 运行 AI 的系统"
 author: AI开源速递
 source_url: "https://mp.weixin.qq.com/s/Ay1Tt35fOFVGHlSphk6-tw"
@@ -36,7 +37,7 @@ Loop Engineering 的工作流是：你 → 设计一个循环系统 → 这个�
 
 下面是 Loop Engineering 的完整工作流架构图，从调度触发到最终提交的完整流程：
 
-![Loop Engineering 完整工作流架构图](../assets/2026-06-13-Loop%20Engineering/img_001.png)
+![Loop Engineering 完整工作流架构图](../assets/2026-06-13-Loop Engineering/img_001.png)
 
 ● ● ●
 

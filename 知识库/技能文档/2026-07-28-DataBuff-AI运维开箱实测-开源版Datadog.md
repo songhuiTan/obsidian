@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "开源版 Datadog：DataBuff AI 运维开箱实测（5 个场景）"
+date: "2026-07-28"
+tags:
+  - AI
+  - AIOps
+  - 可观测性
+  - 运维
+  - 开源
+  - 实测
+source: "投稿小Z｜运维智能体"
+source_url: "https://mp.weixin.qq.com/s/YVnh4ayxmqtfhgbqLaTCBg"
+---
 # 开源版 Datadog：DataBuff AI 运维开箱实测（5 个场景）
 
 > 来源：投稿小Z｜运维智能体 2026-07-28

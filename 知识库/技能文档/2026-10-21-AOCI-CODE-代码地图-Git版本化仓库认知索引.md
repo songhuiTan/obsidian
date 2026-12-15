@@ -1,3 +1,16 @@
+---
+type: tutorial
+title: "AOCI-CODE：给代码库建一张 Git 版本化的「认知地图」，Agent 动手前先读一遍"
+date: "2026-10-21"
+tags:
+  - MCP
+  - 上下文工程
+  - 代码库
+  - 治理
+  - 实测
+  - 设计
+source_url: "https://www.aoci.ai"
+---
 # AOCI-CODE：给代码库建一张 Git 版本化的「认知地图」，Agent 动手前先读一遍
 
 > 来源：GitHub 开源项目 [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)｜官网 [aoci.ai](https://www.aoci.ai)

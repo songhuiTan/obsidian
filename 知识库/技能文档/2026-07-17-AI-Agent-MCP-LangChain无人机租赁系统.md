@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "开源，开源，推荐一个基于AI+Agent+MCP+LangChain无人机租赁系统，带文档、源码、详细教程"
 source: "程序员小孟"
 source_url: "https://mp.weixin.qq.com/s/hEjEt01vb8_v--Y9nvxtBA"

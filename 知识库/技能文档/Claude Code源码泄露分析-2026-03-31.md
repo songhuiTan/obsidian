@@ -1,3 +1,16 @@
+---
+type: concept
+title: "Claude Code源码遭泄露分析"
+date: "2026-03-31"
+tags:
+  - Claude
+  - Claude Code
+  - CLI
+  - 优化
+  - Anthropic
+  - OpenTelemetry
+source_url: "https://mp.weixin.qq.com/s/ssxPswUL-eVdhkcBuwPP_w"
+---
 # Claude Code源码遭泄露分析
 
 > 来源：https://mp.weixin.qq.com/s/ssxPswUL-eVdhkcBuwPP_w

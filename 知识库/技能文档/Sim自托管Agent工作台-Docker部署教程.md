@@ -1,10 +1,21 @@
 ---
+type: tutorial
+title: "手把手教你自托管一个 Agent 工作台：用 Sim 跑起你的知识库和工作流"
 source: 微信公众号
 author: 几何构造师
 account: 智研纪
 date: 2026-06-25 06:54
 url: https://mp.weixin.qq.com/s/tzXWy0vn0IR_P1GrxWEnFw
-tags: Sim, SimStudio, Agent工作台, Docker, 自托管, Ollama, 知识库, 工作流
+tags:
+  - Sim
+  - SimStudio
+  - Agent工作台
+  - Docker
+  - 自托管
+  - Ollama
+  - 知识库
+  - 工作流
+source_url: "https://mp.weixin.qq.com/s/tzXWy0vn0IR_P1GrxWEnFw"
 ---
 
 # 手把手教你自托管一个 Agent 工作台：用 Sim 跑起你的知识库和工作流

@@ -1,4 +1,6 @@
 ---
+type: comparison
+title: "结构树检索RAG：不用向量数据库、不做Chunk的RAG方案"
 tags:
   - RAG
   - 检索增强生成

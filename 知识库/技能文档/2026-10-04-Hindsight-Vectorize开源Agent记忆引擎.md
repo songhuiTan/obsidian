@@ -1,4 +1,5 @@
 ---
+type: note
 title: "拿下 45.2k Star，记忆准确率 94.6%！Vectorize 开源 Agent 记忆引擎"
 source: "开源小聪明（微信公众号）"
 source_url: "https://mp.weixin.qq.com/s/G7N5d2yRoxPKItRi7BgXzQ"
@@ -7,6 +8,8 @@ tags: [AI, Agent记忆, 开源工具]
 repo: "https://github.com/vectorize-io/hindsight"
 source_url_2: "https://mp.weixin.qq.com/s/r-Z-EQUt_gLctXlUk7Q7ag"
 source_2: "皮卡丘爆发小宇宙"
+related:
+  - "2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台"
 ---
 
 # Hindsight：Vectorize 开源 Agent 记忆引擎
@@ -204,3 +207,7 @@ npx @vectorize-io/hindsight-coding-agents install all
 - 2026-10-07 归档。Firecrawl 抓取正文；仓库数据 GitHub API 实测（46,409⭐/5,946 forks/288 contributors/MIT/v0.10.2/2025-10-30 建库）；LongMemEval 成绩为文章口径，README 证实"SOTA + VT/华盛顿邮报独立复现"但未在 README 正文列出 94.6% 具体数字（见 benchmarks.hindsight.vectorize.io）。
 - 图片：封面 + 3 张内文图入库 assets/2026-10-04-Hindsight/；第 4 图（三维星图截图）CDN 400 拒绝全部 URL 变体，引用已移除，不影响正文完整性。
 - **2026-11-18 合并第二篇来源**：皮卡丘爆发小宇宙《46K Star · Agent 记忆系统：不止记住，还会学习》（source_url_2）。两篇写同一项目，已合并为一篇而非并存。第二篇独有内容：记忆vs学习的切分框架、三原语工程语义表、钩子全自动机制、多模态事实级溯源（31%→10%）、三条落地边界、效果验证方法。第一篇独有：LongMemEval 94.6% 对比表、信念版本化演化、四路检索细节、三维星图。合并后仓库数据更新至 2026-11-18（61,670⭐）。
+
+## 相关归档
+
+- [[2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台]] —— `topoteretes/cognee`（Apache-2.0，Python）：把文档/代码/对话统一成可自托管知识图谱，自带 remember/recall/improve/forget 四操作与 Claude Code/Codex 插件；Hindsight 偏检索侧的信念版本化与多路检索、以记忆准确率为卖点，Cognee 偏图结构与四操作 API，两者仓库与机制均不同。

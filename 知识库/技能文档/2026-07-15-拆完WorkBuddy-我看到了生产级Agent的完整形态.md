@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "拆完 WorkBuddy，我看到了生产级 Agent 的完整形态"
 source: "叶小钗"
 source_url: "https://mp.weixin.qq.com/s/rqRdHJpcVIu7DP-pwjtkVw"

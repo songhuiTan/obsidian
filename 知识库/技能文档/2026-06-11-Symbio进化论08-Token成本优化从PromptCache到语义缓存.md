@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Token 成本优化：从 Prompt Cache 到语义缓存"
 source: "睡觉牛仔裤（Agent Infra 架构手记）"
 source_url: "https://mp.weixin.qq.com/s/CoyV381klytd1q6uabgUSw"

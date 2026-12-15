@@ -1,4 +1,5 @@
 ---
+type: note
 title: "我开源了一个面向律师的 AI 知识管理系统：Lawyer Knowledge Graph"
 source: "律见法度"
 source_url: "https://mp.weixin.qq.com/s/P7MfqJtt-rYlyGf2mwWEOg"

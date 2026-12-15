@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "PDF 转 Markdown 后怎么查错？我把 MinerU、OCR 后处理和原文溯源做成了开源 Web 工作台"
 source: "大鹏AI实验室"
 source_url: "https://mp.weixin.qq.com/s/Ln7HC15WnyoAt-9NC6gDIg"

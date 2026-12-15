@@ -1,3 +1,19 @@
+---
+type: concept
+title: "NorthCUA — 北坡（奇迹之风）开源的完整 Computer Use 方案：模型 + 数据 + 训练 + Harness"
+date: "2026-11-06"
+tags:
+  - Computer Use
+  - Harness
+  - 长任务
+  - 评测
+  - 飞书
+  - 多维表格
+source: "公众号 · 刘聪NLP"
+source_url: "https://mp.weixin.qq.com/s/q0Xb1fuQHsFdr1lSuBDZjw"
+related:
+  - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
+---
 # NorthCUA — 北坡（奇迹之风）开源的完整 Computer Use 方案：模型 + 数据 + 训练 + Harness
 
 > **来源**：微信公众号「刘聪NLP」
@@ -231,3 +247,7 @@ uv run --no-sync northcua --help
 - 仓库数据（66⭐ / 3 fork / Apache-2.0 / 2026-11-02 建库）于 2026-11-06 通过 GitHub API 实测，非文章口径。
 - 评测分数（超过 DeepSeek-V4.1-Flash、Kimi-K3）与三阶段训练数据量（10 万轨迹 / 400 万步 / 3000 长轨迹 / 31 万步 / 1500+500 RL 任务）为**文章口径**，未逐项核对 arXiv 原文表格。
 - README 补充了安装命令、`normalized_1000` 坐标策略、operator SKILL.md 与"权重未被集成测试接受"的声明——这部分文章未提。
+
+## 相关归档
+
+- [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 更新分析，其中 cua-mcp 把电脑操作拔掉模型拆成标准服务，可与本篇 NorthCUA 的 Computer Use + Harness 方案对照。

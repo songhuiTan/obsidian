@@ -1,3 +1,17 @@
+---
+type: concept
+title: "用阿里 AgentScope 复刻了一个 WorkBuddy"
+date: "2026-07-20"
+tags:
+  - AI
+  - Agent
+  - WorkBuddy
+  - AgentScope
+  - 生产级
+  - 设计
+source: "叶小钗"
+source_url: "https://mp.weixin.qq.com/s/MjH1zVaEAkmGCrSyvP1h7g"
+---
 # 用阿里 AgentScope 复刻了一个 WorkBuddy
 
 > 来源：叶小钗｜公众号 2026-07-20

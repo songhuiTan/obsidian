@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Claude Code / Cursor 的完美浏览器搭子：免风控、带登录态、全本地运行"
 source: "知识姬 Mina（知识发电机）"
 source_url: "https://mp.weixin.qq.com/s/E--OWI9CXDJ_ae3G_3WXEA"

@@ -1,3 +1,17 @@
+---
+type: note
+title: "AI 自动化真牛X，开源 BrowserAct Skills 让我彻底解放"
+date: "2026-06-22"
+tags:
+  - 自动化
+  - 搜索
+  - Skills
+  - Skill
+  - 电商
+  - CLI
+source: "公众号 · 小华同学ai"
+source_url: "https://mp.weixin.qq.com/s/MCVl9OO7mUglXYD_OvBz5w"
+---
 # AI 自动化真牛X，开源 BrowserAct Skills 让我彻底解放
 
 > **来源：** 公众号「小华同学ai」@小华

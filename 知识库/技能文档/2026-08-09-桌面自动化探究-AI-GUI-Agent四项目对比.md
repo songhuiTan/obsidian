@@ -1,3 +1,19 @@
+---
+type: comparison
+title: "桌面自动化探究：2026 桌面自动化最热方向 AI GUI Agent（Browser Use / UI-TARS Desktop / OmniParser / cua 对比）"
+date: "2026-08-09"
+tags:
+  - AI
+  - 开源
+  - 自动化
+  - LLM
+  - 截图
+  - macOS
+source: "抖音 @全栈观察员（视频归档）"
+source_url: "https://v.douyin.com/zN-9feQ2z3c/"
+related:
+  - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
+---
 # 桌面自动化探究：2026 桌面自动化最热方向 AI GUI Agent（Browser Use / UI-TARS Desktop / OmniParser / cua 对比）
 
 > 来源：抖音 @全栈观察员（视频归档）
@@ -73,3 +89,7 @@ AI 操作电脑不是单一模型，而是**分层架构**，视频拆解了大�
 ## 归档日志
 
 - 2026-08-09 归档（视频页需登录，通过浏览器提取元数据 + 官方资料补充合成）
+
+## 相关归档
+
+- [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 的 cua-mcp 把电脑操作拆成独立服务，可作为本篇桌面自动化原理与项目对比的后续落地案例。

@@ -1,11 +1,6 @@
 ---
-tags:
-  - RAG
-  - 零幻觉
-  - 大规模检索
-  - Agentic RAG
-  - CRAG
-  - 引用验证
+type: concept
+title: "千万文档级 RAG 如何逼近零幻觉"
 tags:
   - RAG
   - 零幻觉

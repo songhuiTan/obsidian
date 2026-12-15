@@ -1,5 +1,6 @@
 ---
-title: "这个 GitHub 项目火了：30.9k Star，把你的提示词从"随便写写"变成"可测试、可复用、可迭代""
+type: note
+title: "这个 GitHub 项目火了：30.9k Star，把你的提示词从\"随便写写\"变成\"可测试、可复用、可迭代\""
 source: "多米杨AI工具库"
 source_url: "https://mp.weixin.qq.com/s/wAXKbEZTZmeVeOI66RK7CA"
 date: "2026-06-17"

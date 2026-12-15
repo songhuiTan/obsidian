@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "AgentHub — Local-First 多 Agent 协作工作空间（深度源码分析）"
 source: "lizyoko9/bitdance-agenthub (GitHub)"
 source_url: "https://github.com/lizyoko9/bitdance-agenthub"

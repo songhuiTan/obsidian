@@ -1,4 +1,6 @@
 ---
+type: concept
+title: "fireworks-tech-graph 8.5K⭐：自然语言秒变专业技术架构图"
 tags:
   - 架构图
   - SVG

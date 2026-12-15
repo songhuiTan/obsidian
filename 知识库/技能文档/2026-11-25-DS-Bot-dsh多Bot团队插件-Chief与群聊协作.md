@@ -7,6 +7,7 @@ date: "2026-11-25"
 archive_date: "2026-11-25"
 type: tool
 tags: [DS-Bot, DeepSeek Harness, dsh插件, 多Bot团队, Chief, 群聊协作, Bot记忆, MCP能力共享, Apache-2.0, token用量]
+related: ["2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工", "2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞"]
 ---
 
 # DS-Bot：在 DeepSeek Harness 里拉起一支有记忆、能群聊的 Bot 团队
@@ -185,3 +186,8 @@ npx @deepseek-ai/dsh@0.2.2-rc.1 web
 - 剔除图片见下方清单（微信推广素材：芋道知识星球二维码、ruoyi-vue-pro / yudao-cloud 开源项目卡片等）。
 - 仓库数据用 `gh api` 核实（见战略分析①），**原文「六千多 Star」严重滞后于实测 8,876**，原文链接 `Fei2411/DS-Bot` 已重定向至 `Fei-Craft/DS-Bot`。
 - 与 OpenMausBot 篇为**同类形态、不同对象**，按 §4.1 拆分不合并，已双向建立关联。
+
+## 相关归档
+
+- [[2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工]] —— **层次不同**：本篇是寄生 dsh 的插件（Bot 团队/群聊协作），那篇是把多 Agent 协作收进平台能力的 DSH 上层平台。
+- [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 更新分析，其中飞书群聊机器人/连接器的双插件身份拆分可与本篇群聊协作对照。

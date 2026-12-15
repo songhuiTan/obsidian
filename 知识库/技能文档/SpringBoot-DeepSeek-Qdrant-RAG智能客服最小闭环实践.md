@@ -1,10 +1,19 @@
 ---
+type: concept
 source: 微信公众号
 title: 2 小时搞定 RAG 智能客服：Spring Boot + DeepSeek + Qdrant 最小闭环实践
 author: yeffky
 date: 2026-06-21
 category: RAG 与知识检索
-tags: RAG, Spring Boot, DeepSeek, Qdrant, Java, 智能客服, LangChain4j, Markdown
+tags:
+  - RAG
+  - Spring Boot
+  - DeepSeek
+  - Qdrant
+  - Java
+  - 智能客服
+  - LangChain4j
+  - Markdown
 link: https://mp.weixin.qq.com/s/rw9vxk4-Bl_J60wCy0cnsw
 status: 已归档
 ---

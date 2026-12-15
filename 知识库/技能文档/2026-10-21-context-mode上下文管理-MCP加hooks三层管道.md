@@ -1,4 +1,5 @@
 ---
+type: note
 title: "安利一个上下文管理工具，376KB 压到 16.5KB：31k Star 的 context-mode 是怎么挡住工具这么大的输出的"
 source: "老码小张（小张）"
 source_url: "https://mp.weixin.qq.com/s/1IUcpazcTnBK5scZczrrxA"

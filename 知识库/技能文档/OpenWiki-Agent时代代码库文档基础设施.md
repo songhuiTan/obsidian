@@ -1,3 +1,17 @@
+---
+type: concept
+title: "OpenWiki：Agent 时代，代码库文档正在变成基础设施"
+date: "2026-07-08"
+tags:
+  - 代码库
+  - 治理
+  - 部署
+  - OpenAI
+  - 审计
+  - 记忆
+source: "行客科技"
+source_url: "https://mp.weixin.qq.com/s/x7RLgmpfPONg39t2V_gNVQ"
+---
 # OpenWiki：Agent 时代，代码库文档正在变成基础设施
 
 > 来源：行客科技 · 2026-07-08

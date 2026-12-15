@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "[开源] 面向 TypeScript 后端的多智能体编排框架：open-multi-agent"
+date: "2026-07-15"
+tags:
+  - multi-agent
+  - 智能体
+  - 多智能体
+  - TypeScript
+  - 多智能体编排
+  - 后端
+source: "一飞开源（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/xr6eIBleeX__26WB1hD33w"
+---
 # [开源] 面向 TypeScript 后端的多智能体编排框架：open-multi-agent
 
 > 来源：一飞开源（微信公众号）

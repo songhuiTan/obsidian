@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "LiteParse v2.0：用Rust重写，0.777秒解析457页PDF，你的RAG小火箭"
 author: "DNOPC"
 source_url: "https://mp.weixin.qq.com/s/jGXiATxQF4PUpTS3kThCgw"

@@ -1,4 +1,5 @@
 ---
+type: note
 title: "Google 出手了！给 AI 装上现代 Web 技术大脑，前端开发的体验更好了"
 source: "老码小张"
 source_url: "https://mp.weixin.qq.com/s/xtoOR2tpEA4mGDRpIanvqg"

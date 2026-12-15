@@ -1,4 +1,6 @@
 ---
+type: tutorial
+date: "2026-11-14"
 title: "学会Vibe Coding，自己动手给自己的Hermes做工具"
 source: "https://zcnv48kqce5a.feishu.cn/wiki/Sf8jwAyTcicL40kTIu0c17Hon0g"
 source_platform: "飞书文档"

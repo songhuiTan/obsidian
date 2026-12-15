@@ -1,4 +1,6 @@
 ---
+type: tutorial
+date: "2026-11-14"
 title: "新手也能用上主动型hermes智能体团队了： 主动沟通+主动协作+真人共同协作！Hermes+ChatClaw搭配构建~"
 source: "https://zcnv48kqce5a.feishu.cn/wiki/JcARwu9dbibfKXkccWGcSFe5nDg"
 source_platform: "飞书文档"

@@ -1,9 +1,12 @@
 ---
+type: tutorial
+title: "Harness AIOps 实战：基于 LangChain 构建生产级分布式流水线诊断智能体"
 source: 微信公众号
 author: 银河技术
 url: https://mp.weixin.qq.com/s/ZnYFiswBeSl4wU9ihqlyeA
 date: 2026-06-22
 tags: [Harness, AIOps, LangChain, CI/CD, 分布式系统, 智能体, SRE]
+source_url: "https://mp.weixin.qq.com/s/ZnYFiswBeSl4wU9ihqlyeA"
 ---
 
 # Harness AIOps 实战：基于 LangChain 构建生产级分布式流水线诊断智能体

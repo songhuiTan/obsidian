@@ -1,3 +1,16 @@
+---
+type: concept
+title: "help-me-understand：让读者真正看懂的技能（STE 原则 + 三形态交付）"
+date: "2026-10-23"
+tags:
+  - 技能
+  - 设计
+  - 测试
+  - Skill
+  - ASD-STE100
+  - 评测
+source: "本地 Skill 包（/Users/mac/Downloads/help-me-understand）"
+---
 # help-me-understand：让读者真正看懂的技能（STE 原则 + 三形态交付）
 
 > 来源：本地 Skill 包（/Users/mac/Downloads/help-me-understand）

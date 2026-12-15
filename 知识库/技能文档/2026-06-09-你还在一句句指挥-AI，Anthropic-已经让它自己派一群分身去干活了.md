@@ -1,4 +1,5 @@
 ---
+type: note
 title: "你还在一句句指挥 AI，Anthropic 已经让它自己派一群分身去干活了"
 author: "阿丸AI笔记"
 source_url: "https://mp.weixin.qq.com/s/p-dREKxGEf4SH2_8MU9gKQ"

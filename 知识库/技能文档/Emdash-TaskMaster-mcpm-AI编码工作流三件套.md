@@ -1,10 +1,22 @@
 ---
+type: comparison
+title: "AI实用工具：Emdash/Task Master/mcpm — AI编码工作流三件套"
 source: 微信公众号
 author: AI工具日报
 account: 小奇的干货日记
 date: 2026-07-05 15:32
 url: https://mp.weixin.qq.com/s/JjtZLLICQ6-um6ASH_Pblg
-tags: Emdash, Task Master, mcpm, mception, MCP安全, Agent并行, 任务拆解, AI编码, Git worktree
+tags:
+  - Emdash
+  - Task Master
+  - mcpm
+  - mception
+  - MCP安全
+  - Agent并行
+  - 任务拆解
+  - AI编码
+  - Git worktree
+source_url: "https://mp.weixin.qq.com/s/JjtZLLICQ6-um6ASH_Pblg"
 ---
 
 # AI实用工具：Emdash/Task Master/mcpm — AI编码工作流三件套

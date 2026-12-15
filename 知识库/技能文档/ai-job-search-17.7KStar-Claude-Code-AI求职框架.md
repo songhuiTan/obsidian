@@ -1,3 +1,19 @@
+---
+type: concept
+title: "ai-job-search：17.7K Star Claude Code AI 求职框架"
+date: "2026-07-09"
+tags:
+  - Claude
+  - 求职
+  - Claude Code
+  - 简历
+  - CLI
+  - 技能
+source: "开源星探"
+source_url: "https://mp.weixin.qq.com/s/yv6RhF2ZNElTIjA5GjmPJA"
+related:
+  - "[[技能文档/2026-12-15-career-ops-AI求职Agent-岗位打分与简历定制-开源github甄选]]"
+---
 # ai-job-search：17.7K Star Claude Code AI 求职框架
 
 > 来源：开源星探 · 2026-07-09
@@ -96,3 +112,7 @@ claude
 **GitHub**：https://github.com/MadsLorentzen/ai-job-search
 
 **技术栈**：Claude Code + LaTeX + Bun（职位搜索 CLI）
+
+## 相关归档
+
+- [[技能文档/2026-12-15-career-ops-AI求职Agent-岗位打分与简历定制-开源github甄选]]：**另一个仓库** career-ops-hq/career-ops 的归档（88,571⭐，AI 求职 Agent）。同属 Claude Code / AI CLI 求职框架，但项目不同、实现不同，保留两篇并消歧。

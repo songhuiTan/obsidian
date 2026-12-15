@@ -1,4 +1,5 @@
 ---
+type: note
 title: "这个GitHub 78.6K+ Star的神级Skill，可以帮你评估JD、定制简历、跟进投递，强的离谱！"
 source: "冰河技术"
 author: "冰河"
@@ -6,6 +7,8 @@ source_url: "https://mp.weixin.qq.com/s/ZlM5ga2fH8HhWDNlfAw3aQ"
 repo: "https://github.com/career-ops-hq/career-ops"
 date: "2026-10-30"
 tags: [AI, Agent, 求职, Skill, career-ops, 开源, Claude Code, Codex]
+related:
+  - "[[技能文档/2026-12-15-career-ops-AI求职Agent-岗位打分与简历定制-开源github甄选]]"
 ---
 
 # career-ops：78.6K Star 的开源 AI 求职 Agent
@@ -174,3 +177,7 @@ Agent 层 = `AGENTS.md` + 各 CLI 包装文件 + `.agents/skills/career-ops/SKIL
 - 2026-10-30 归档（微信文章经浏览器提取正文 + og 元数据；README 与 GitHub API 实证补充仓库能力与硬边界；封面图 1 张已下载，文章本身无内嵌正文配图）
 - 仓库数据归档日实测：78,721 ⭐ / 14,532 fork / MIT / 建库 2026-04-04 / 最后推送 2026-10-30
 - 关联归档：[[技能文档/ai-job-search-17.7KStar-Claude-Code-AI求职框架]]、[[技能文档/2026-06-22-resume-template-LaTeX简历PDF]]、[[技能文档/2026-06-07-自研AI简历修改工具汇总]]
+
+## 相关归档
+
+- [[技能文档/2026-12-15-career-ops-AI求职Agent-岗位打分与简历定制-开源github甄选]]：同一仓库 career-ops-hq/career-ops 的 2026-12-15 新归档（公众号「开源github甄选」原文 + 88,571⭐ 最新实测 + Agent Skill/Claude Code 插件形态补正 + README 功能清单）。本篇是 2026-10-30 冰河技术体验视角，两篇互补，保留不合并。

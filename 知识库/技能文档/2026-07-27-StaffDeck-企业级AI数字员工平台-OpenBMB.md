@@ -1,3 +1,17 @@
+---
+type: note
+title: "OpenBMB 开源企业级 AI 数字员工平台 StaffDeck"
+date: "2026-07-27"
+tags:
+  - AI
+  - 企业级
+  - OpenBMB
+  - 知识检索
+  - MCP
+  - 微信
+source: "晓来来了"
+source_url: "https://mp.weixin.qq.com/s/BpGoz9-fM69wawEmpatW6w"
+---
 # OpenBMB 开源企业级 AI 数字员工平台 StaffDeck
 
 > 来源：晓来来了｜公众号

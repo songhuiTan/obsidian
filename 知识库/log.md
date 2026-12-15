@@ -304,3 +304,216 @@
 - 导航：`快速导航.md` 第 499 行，条目含十大插件清单摘要与风险提示
 - 计数：444 → **445**（README / 快速导航 header / 磁盘 `find` 重算，三处一致）
 - 备注：job `20261210-150800` 写完全部产物后卡在等待模型响应（15 分钟无进展、stdout 未生成），由协调者终止；本条流水为终止后补记，归档内容本身已完整落盘并核实
+
+## [2026-12-10] rename | 命名规则统一：文件名用归档日
+- 规则确认（小谭）：**文章文件名一律用归档日期，不用材料原始发布日期**；材料发布日保留在 frontmatter 的 `publish_time` 字段。
+- 本次改名：`技能文档/2026-10-15-DeepSeek-Harness十大必装插件汇总-九天Hector.md` → `技能文档/2026-12-10-DeepSeek-Harness十大必装插件汇总-九天Hector.md`
+- 同步项：`assets/2026-10-15-九天Hector-DeepSeek-Harness十大必装插件/` → `assets/2026-12-10-九天Hector-2026-12-10-DeepSeek-Harness十大必装插件/` 同改；正文 cover 字段与图片引用路径同步；`快速导航.md` 第 499 行链接与日期列 10-15 → 12-10；frontmatter `date` 改 12-10 并补 `archived: 2026-12-10`
+- 计数不变：445/445（改名不是新增）
+
+## [2026-12-10] archive | 从 0 到 1 构建企业级 AI Agent（智能体AI）
+- 新增 `技能文档/2026-12-10-从0到1构建企业级AI-Agent-AI-Coding-Ontology-Harness-FDE全链路实战.md`（归档日 2026-12-10，原文发布 2026-11-23 08:00，公众号「智能体AI」）
+- 配图 5 张落盘 `assets/2026-12-10-智能体AI-企业级Agent全链路/fig01–fig05.png`，正文逐张引用
+- 查重：机制词 FDE|Ontology|Harness|AI Coding + 文件名通配 + 精确短语，未发现同一文章；与既有 FDE/Ontology/Harness 文章建交叉链接
+- 快速导航：🏢 企业级 AI & AIOps 分类第 1 行新增；README 与导航计数 445 → 446（磁盘 find 重算 446）
+
+## [2026-12-10] archive | OpenUI：让 AI 直接生成可交互界面（2.1 万 Star）
+- 新增 `技能文档/2026-12-10-OpenUI-让AI直接生成可交互界面-2.1万Star.md`（归档日 2026-12-10，原文发布 2026-12-11 09:28，公众号「Github开源项目」·老鬼）
+- 配图 2 张落盘 `assets/2026-12-10-Github开源项目-OpenUI生成式UI/openui-1.png、openui-2.png`，正文两处引用（核心内容 + 原文全文）
+- 查重：文件名通配 openui|genui|thesys|界面|UI + 内容检索 OpenUI|Thesys|openuidev|GenUI|生成式UI|可交互界面 + 机制词 组件库/流式渲染，无同对象；与 DeepAgents（CopilotKit opengenerativeui）、Impeccable（UI 设计 Skill）建交叉链接
+- GitHub API 实测 22,458⭐ / 1,746 fork / MIT / 建仓 2024-12-02
+- 快速导航：🧠 AI Agent 框架与工程化分类第 1 行新增；README 与导航计数 446 → 447（磁盘 find 重算 447）
+
+## [2026-12-11] fix | OpenUI 归档日期纠正（12-10 → 12-11）
+- 20261211-095851 任务开始时协调者误把「今天」写成 2026-12-10，实际归档日为 **2026-12-11**（`date` 命令核实）。
+- 纠正：`技能文档/2026-12-10-OpenUI-让AI直接生成可交互界面-2.1万Star.md` → `2026-12-11-…`；`assets/2026-12-10-Github开源项目-OpenUI生成式UI/` → `2026-12-11-…` 同改；frontmatter `date`/`archived` → 2026-12-11；正文 4 处图片嵌入路径同步；`快速导航.md` 第 12 行链接与日期列 12-10 → 12-11。
+- 原文发布时间 2026-12-11 09:28 保留在 `publish_time`。
+- 计数不变：447/447（改名不是新增）。
+
+## 2026-12-11 归档《为什么 Durable Runtime 正在成为 Agent 运行基础设施？》
+
+- 新增 `技能文档/2026-12-11-为什么Durable-Runtime正在成为Agent运行基础设施-阿里云云原生.md`（公众号「阿里云云原生」，作者刘军、巳酉，发布 2026-12-11 18:30）。
+- 图片 12 张本地化到 `assets/2026-12-11-阿里云云原生-Durable-Runtime/`，正文 12 处 `![[assets/...]]` 全部落盘可解析。
+- 查重：搜 `durable|runtime|持久|AgentScope|AgentCore|阿里云` 与正文 `Durable Runtime|DurableRuntime`，无同对象命中；同产品族 6 篇 AgentScope 文章为不同机制，判新建并加交叉引用。
+- 计数：447 → 448（README 与快速导航一致）；快速导航插入「AI Agent 框架与工程化」第 12 行。
+
+## [2026-12-11] archive | Orca 保姆级实战手册（飞书文档 · 抖音 AI大头兵）
+- 来源：飞书云文档公开知识库 `https://ucnulpkturfa.feishu.cn/wiki/Cj8bwT8keiQD2hkB0XwcdgxgnZb`，归属「AI大头兵粉丝专属」，文档最近修改 2026-12-10
+- 产出：`技能文档/2026-12-11-Orca保姆级实战手册-多Agent编排与Bot团队-大头兵.md`（324 行 / 12,195 字符）
+- 抓取要点：飞书正文为虚拟滚动懒加载，**默认小视口只渲染 8 块**；需 `Emulation.setDeviceMetricsOverride` 把视口拉到 1600×12000 才能完整渲染 141 块。块类型须按 class 判定（`docx-bullet-block` / `docx-ordered-block` / `docx-code-block`），符号与正文在 `innerText` 里以换行分隔
+- 完整性：141 块全抓，含 4 章正文、11 个代码块（5 种编排指令 + Bot 提示词）、1 个对比表；非容器块文本 9,835 字与成文一致。原文无配图
+- 查重：命中同对象旧文 `2026-10-22-一个任务一个worktree-Orca多Agent并行10万星.md`（老码小张，评测/架构视角，含战略分析）。判定：**同对象但内容零重叠**（旧文讲为什么这么设计，新文讲怎么用：编排指令 + Bot 提示词），按规范保留两篇并双向加交叉链接，不做合并
+- 导航：`快速导航.md` 第 12 行「🧠 AI Agent 框架与工程化」
+- 计数：448 → **449**（README 第 14/23 行、导航第 3 行、磁盘 find 三处一致）
+- 风险标注：页内夹带 16688.com.cn 服务店与 1v1 付费 QQ，已按原文保留并注明不代表推荐
+
+## [2026-12-12] merge | Ongrid 实操篇（公众号「冰河技术」）并入既有归档
+- 来源：微信公众号「冰河技术」《又一个GitHub开源AI Agent项目火了：可以自己排查生产环境问题，太强了！！》，`https://mp.weixin.qq.com/s/Ho5u5CQ96H6HuSUrooQwVg`，发布 2026-12-12 09:37，原创
+- 查重：库内 `2026-07-14-企业级AIOps已经开源-Ongrid.md` 为同一对象（Ongrid）；全库 grep `ongrid` 仅命中该篇
+- 判定：**同一对象、内容部分重叠**（Edge 零入站端口、只读+审批门两处实质重复）→ 按合并处理，未新建文件；旧篇讲架构与设计，新篇补安装/模型/使用边界，以独立章节 `## 实操视角：安装、接模型与上线边界（冰河技术，2026-12-12）` 追加，frontmatter 补 `source_2` / `source_url_2` / `publish_time_2`
+- 图片：原文正文无配图（仅公众号 UI 头像/二维码），封面本地化为 `assets/2026-12-12-ongrid-实操篇/fig01_封面.jpg`
+- 导航：`快速导航.md` 第 440 行 Ongrid 行原地扩写，计数不变
+- 计数：**449 → 449**（合并，无新增文件；README 与导航 header 均为 449）
+- 缺口：新篇引用的 GitHub star 数、License 未给出，正文未替其补数
+- 2026-12-12 归档《不需要复杂的工作流平台…》（如此才是，icm-architect 实例篇）；6 图落盘 assets/2026-12-12-如此才是-ICM文件夹工作区/；旧篇补反向链接；README/快速导航计数 449→450。
+- 2026-12-12 归档《15K Star 的 OpenBot…》（开源github甄选，CopilotKit/OpenBot 接入/交付视角）；6 图落盘 assets/2026-12-12-开源github甄选-OpenBot自托管机器人/；与 2026-09-04 安全网关篇双向交叉链接（含 nightly-labs 同名消歧）；README/快速导航计数 450→451。
+
+## [2026-12-12] archive | AI 知识库三层架构（公众号「上衍社」· Yanverse）
+- 来源：微信公众号「上衍社」《【实战干货】万字长文教你怎么搭-AI知识库》，`https://mp.weixin.qq.com/s/6sL7IpQsPm5yLLIM5itHcA`，发布 2026-12-08 14:59
+- 查重：搜 InfoFlow / 知流 / Context Hub / 上衍社 / Yanverse 均无命中 → 新增，不合并
+- 产出：`技能文档/2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse.md`（frontmatter 含 title/author/source_url/publish_time/date/tags/related；00–06 章节，目录树、SQL/YAML/Python 代码块、阶段表按原文保留）
+- 图片：6 张 `mmbiz.qpic.cn` 正文配图本地化至 `assets/2026-12-12-AI知识库三层架构/01–06.png`
+- 交叉链接：与 SAG+LLM Wiki（企业检索能力）、AI Native 组织三层（组织管理视角）、生产级企业知识库 15 章（企业 RAG 全链路）三篇互加「相关归档」双链，旧文 frontmatter 补 `related`
+- 导航：`快速导航.md`「📋 知识管理与归档」新增一行
+- 计数：451 → **452**（磁盘 `find 技能文档 -name '*.md'` 重算 451 + 1；README 与导航 header 均为 452）
+
+## [2026-12-12] fix | 知识库体检三轮（孤儿导航 / 断链 / 图片路径）
+- 备份：`/tmp/kb-backup-20261212-143656/`（技能文档、assets、快速导航.md、README.md）
+- 第 1 轮：`技能文档/2026-11-29-半年人工喂出来的AI客服-生产级RAG系统从0到1.md` 补入 `快速导航.md`「🏢 企业级 AI & AIOps」；计数磁盘重算仍为 452（孤儿篇此前已在总数内，README/导航 header 原本均为 452，无需 +1）
+- 第 2 轮：`/tmp/kb-health.json` 的 24 条断链全部处理——18 条改到真实磁盘目标（索引页 1 条含 11 处锚点链接），5 条因文章确实缺失降级为纯文本（Jev 09-22 实测 ×2、AgentReAct、Karpathy LLM-Wiki、索引目录/Agent工具与工作流），`slug` 示例 1 条改为行内代码（另修导航同款 1 处）
+- 第 3 轮：34 处图片引用修正（URL 解码 4+21+1，`.../assets/` 前缀 7，Nubase `img_005.png`→`.jpg` 1），全部命中真实文件
+- 自检：原始清单内断链 0、坏图 0；清单外仍有历史遗留断链（log.md 标签式双链、index.md 表格转义链接、entities 别名链接等），未在本次范围
+
+## [2026-12-12] normalize | 全库 frontmatter 规范化（仅改头部，正文零改动）
+- 备份：`/tmp/kb-fm-backup-144308/技能文档/`（452 篇 md，8.5M）
+- 第 1 轮（问题清单 167 篇）：补 frontmatter 130 篇、补 title 37 篇；title 取正文首个 H1；date 优先正文「发布/日期/归档」，回退文件名日期；tags 从既有词表选 3–6 个；source/source_url 仅正文有出处才填
+- 30 篇无日期前缀：27 篇定出日期（正文线索或文件名尾部日期），3 篇无任何日期线索留空——`飞书API访问方法.md`、`Agent Reach - 微信公众号访问方法.md`、`Claude code to openclaw agent skill.md`
+- 第 2 轮（全库机械补齐）：补 type 249 篇、补 date 25 篇、补 tags 12 篇、把 18 篇字符串 tags 拆为 YAML 列表；另修 8 篇 title 引号导致的 YAML 解析失败、1 处重复 tags 键
+- 终检：452 篇全部有 frontmatter；title/type/tags 缺失 0；无效 YAML 0；重复键 0；正文与备份逐字节对比 0 改动；文件数/文件名不变（452）；累计改动 421 篇（均仅头部）
+- source_url 审计：剔除飞书API文的占位链接 `xxx.feishu.cn/{token}`；MediaCrawler、Sim 两篇把误抓的 localhost 示例改为其 frontmatter `url` 中的真实公众号链接
+- 剩余：7 篇无 date（上述 3 篇 + `Claude Code + Stitch 2.0 无限生成网站终极指南.md`、`Claude Code 开源编译版 free-code.md`、`OpenClaw-ClaudeCode全栈开发完整指南.md`、`我用Claude写周报-autoresearch方法提升skill通过率.md`）；189 篇既有 tags 超过 6 个（最大 15，按「已有不动」未裁剪）
+- 计数：未新增/删除文章，README 与快速导航仍为 452/452，未改
+
+## [2026-12-12] archive | 阿里云《AI Agent Handbook》读书笔记（何码先生，公众号）
+- 新增：`技能文档/2026-12-12-阿里云AI-Agent-Handbook-30章踩坑记录-何码先生.md`（frontmatter：publish_time 2026-12-11 20:30，date 2026-12-12）；正文按原文 01–09 章 + 写在最后 + 参考资料完整搬运，未新增原文外小节/论点/数据
+- 图片：7 张本地化到 `assets/2026-12-12-阿里云AI-Agent-Handbook/01–07.png`，均 PNG 有效
+- 查重：文件名通配 `handbook|何码|Agent.*30` 无同对象命中；同作者 SkillWeaver 一篇为不同对象（工具路由论文），只做互链不合并
+- 互链：新篇「相关归档」链 SkillWeaver、Durable Runtime、生产级 Agent 全景；三篇旧文补 `related` 字段与文末「相关归档」回链
+- 导航：`快速导航.md`「🏢 企业级 AI & AIOps」新增一行；README 与快速导航计数磁盘重算 452→**453/453**
+- 约束：未改任何旧文正文，仅在旧文 frontmatter 加 related、文末追加相关归档
+
+## [2026-12-12] archive | Agnes Harness 开源 Agent 框架解读（心兰，公众号）
+- 新增：`技能文档/2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰.md`（frontmatter：publish_time 2026-11-25 17:00，date 2026-12-12）；正文按原文小节顺序完整搬运，保留全部段落/数字/判断，新增二级/三级标题
+- 图片：11 张本地化到 `assets/2026-12-12-Agnes-Harness-FDE工程化/01–11`（png/jpg 按 magic byte）；原文另 4 段微信内嵌视频无法本地化，已在归档日志说明
+- 查重：`Agnes Harness`/`Sys1`/`心兰` 零命中；库内 3 篇「Agnes」为同公司免费生图生视频 API（另一产品），仅在开头做同名消歧，不合并
+- 互链：新篇链 PluginRSI、FDE 作战手册、Raven；三篇旧文补 frontmatter `related` 与文末「相关归档」回链
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」新增一行；README 与快速导航计数磁盘重算 453→**454/454**
+- 约束：未改旧文正文，仅在旧文 frontmatter 加 related、文末追加相关归档
+
+## [2026-12-12] archive | Weftrix 基于 DSH 的智能体平台（DevOps运维民工，公众号）
+- 新增：`技能文档/2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工.md`（frontmatter：author/source_url/publish_time 2026-11-30 10:32/date 2026-12-12/tags 9 个）；正文按原文 01–09 编号完整保留，13 项能力清单与环境信息表格原样搬运，未新增原文外论点/数字
+- 修正：原文 03、04 两节标题均误写为「为什么要做 Weftrix？」，按内容将 04 归位为「为什么选择 DSH 作底座」并加一行说明，03 保留
+- 图片：18 张正文插图本地化到 `assets/2026-12-12-Weftrix-DSH智能体平台/01–18.png`，全部 HTTP 200 且为有效 PNG
+- 查重：`Weftrix|suwtyunwei|DevOps运维民工` 零命中 → 新增；与 MOVO（himovo/movo）同赛道不同实现，双向消歧链接、不合并
+- 互链：新篇「相关归档」链 MOVO、DSH-projects、DS-Bot；三篇旧文 frontmatter 补 related 与文末「相关归档」回链，旧文正文未动
+- 导航：`快速导航.md`「🏢 企业级 AI & AIOps」新增一行；README 与导航计数磁盘重算 454→**455/455**
+- 约束：库根未新建文件；无半成品标记
+
+
+## [2026-12-13] archive | pstack 上手指南 + 搭配 Matt Pocock（宇辰AI编程，公众号）
+- 新增：`技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰.md`（frontmatter：author/source_url/publish_time 2026-12-05 22:18/date 2026-12-13/tags 9 个 + aliases）；正文严格按原文 01–09 编号保留，03 安装命令、05 对比表、07 场景速查表与 4 条指令模板、06 的 4 个坑、08 的 4 条经验均原样保留，未新增原文外论点/数字；仅 1 处 `> 归档按` 补上下文
+- 图片：6 张正文插图本地化到 `assets/2026-12-13-pstack上手指南/01–06.jpg`（1080×720 JPEG，全部 HTTP 有效）
+- 查重：`pstack|poteto|Lauren Tan|土豆姐|晋小辰|宇辰` 命中旧篇《土豆姐提示词体系-鱼皮拆解四层与pstack开源》，判定同一对象、视角零重叠 → 保留两篇 + 双向 linked，不合并
+- 互链：新篇「相关归档」链土豆姐旧篇 + 两篇 Matt Pocock 文章；三篇旧文 frontmatter 补 related、文末追加「相关归档」，旧文正文未动
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」紧随土豆姐行新增一行；README 与快速导航计数 455→**456/456**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-13] archive | Park Studio — 本地优先、Agent-First 的开源创作者操作系统（GitHub 项目）
+- 新增：`技能文档/2026-12-13-Park-Studio-本地优先Agent-First创作者操作系统-开源.md`（type: 开源项目；frontmatter 含 repo/repo_created/repo_pushed/stars/forks/license/language/homepage 等实测字段）
+- 素材：项目 README 全文 + 归档日 GitHub API 实测（72⭐ / 28 fork / 1 open issue / MIT / 建库 2026-11-23 / 最近推送 2026-12-11 / 约 47 MB）；未编写 star 趋势、用户量、性能等 README 未提供的数据
+- 查重：`park-studio|zinan92|content-studio-open|Creator OS` 零命中 → 新增，不合并
+- 互链：新篇「相关归档」链 Weftrix、echocut、Trove 三篇；三篇旧文 frontmatter 补 related、文末追加「相关归档」，旧文正文未动
+- 图片：README 截图（docs/screenshots/*.jpg）未落盘，未引用为本地图片，界面以文字描述
+- 导航：`快速导航.md`「🛠️ 工具与实用技能」新增一行；README 与导航计数 456→**457/457**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-13] archive | 基于 DeepSeek Harness + LoopForge 开发 Asterisk+OpenSIPS 智能语音系统开发方案讨论（公众号长文）
+- 新增：`技能文档/2026-12-13-Asterisk-OpenSIPS智能语音系统开发方案-DSH+LoopForge-SIP实验室.md`（frontmatter：author SIP实验室 / source_url / publish_time 2026-11-17 17:02 / date 2026-12-13 / tags 12 个）；严格保留原文 1–12 章与 1.1/1.2 等子节编号，20 个代码块原样搬入（text/yaml/ini/python/xml/bash 按类型标注）；1.2 指标表、3.2 五条设计原则、3.3 WBS、3.5 时延预算、4.2 AC-1~AC-5、6.3 G0–G6、7 测试分层、10.2 五天大纲、12.2 命令、12.3 全部链接均保留；文末免责说明一字未改
+- 图片：3 张正文插图本地化到 `assets/2026-12-13-Asterisk-OpenSIPS语音系统/01–03.png`（1080×602 PNG，按正文顺序插入并配图注）
+- 查重：`Asterisk|OpenSIPS|SIP实验室|智能语音|IVR` 0 命中；与 LoopForge / CodeFlow 三篇属同一 AI 原生研发生态、视角不同 → 保留本篇 + 双向互链，不合并
+- 互链：新篇「相关归档」链 LoopForge 11-17、LoopForge 11-26、CodeFlow 11-23；三篇旧文 frontmatter 补 related、文末追加「相关归档」，旧文正文未动
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」紧随 LoopForge 11-26 行新增一行；README 与导航计数 457→**458/458**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-13] archive | EvoOntology：让 Data Agent 越用越懂数据（开源项目 + 公众号短图文）
+- 新增：`技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab.md`（type: 开源项目；frontmatter 含 repo/repo_created/repo_pushed/stars/forks/license/language/paper/org 等实测字段）
+- 素材：公众号「王鹏LLM」短图文（约 545 字，2026-10-04 发布）+ 项目 README 全文（英文，master，约 13,962 字节）；**原文很短，主体来自 README 翻译整理**，正文已注明「README 为英文，中文表述为译述」
+- 事实：star 1,413 / fork 131 / issues 14 / MIT / Python / 建库 2026-09-15 / 推送 2026-11-29 均为归档日 GitHub API 实查；论文 arXiv:2609.15779；作者 Meiduo Chong、Shaolei Zhang、Ju Fan、Xiaoyong Du（中国人民大学）
+- 跑分（严格用 README 表格原值，四 backbone 子集）：DDR-Bench 69.5→81.8→89.5(+20.0) / BIRD EX 63.6→68.7→72.4(+8.8) / InsightBench 53.2→54.0→54.2(+1.0)
+- 查重：`EvoOntology|ruc-datalab|DDR-Bench|InsightBench` 0 命中 → 新增，不合并
+- 消歧（同机制不同实现，各自保留不合并）：与英伟达 Auto-Ontology（自动编译+人认证，不强调自进化）、OntoQuery（个人级 NL2SQL 双管线）、美团本体（搜索运营实践）双向回链；另互链 Text-to-SQL 选型、OpenViking
+- 互链：新篇「相关归档」链 5 篇；5 篇旧文 frontmatter 补 related、文末追加「相关归档」，旧文正文未动
+- 图片：README 图（assets/*.png）未落盘，未引用为本地图片，界面以文字描述
+- 导航：`快速导航.md`「🏢 企业级 AI & AIOps」置顶新增一行；README 与导航计数 458→**459/459**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-13] archive | Cognee：给 Agent 装上长期记忆的知识图谱（开源项目 + 公众号短图文）
+- 新增：`技能文档/2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台.md`（type: 开源项目；frontmatter 含 repo/repo_created/repo_pushed/stars/forks/license/language/homepage 等实测字段）
+- 素材：公众号「AI深思智汇」短图文（约 810 字，2026-12-10 发布）+ 项目 README 全文（英文，main，约 20KB）；**原文很短，主体内容译自 README**，正文与归档日志均已注明
+- 事实：star 33,977 / fork 3,608 / open issues 613 / Apache-2.0 / Python / 约 312 MB / 建库 2023-08-16 / 推送 2026-12-12 / 最新 v1.6.12（2026-12-04）均为归档日 GitHub API 实查；官网 cognee.ai、文档 docs.cognee.ai
+- 数字差异：原文写 33,457⭐（2026-12-10 发布口径），归档日实测 33,977⭐；正文按实测值写，并在「实测数据」下方加注说明
+- 跑分：严格用 README BEAM 表原值 100K=0.79 / 10M=0.67，保留"不同对话·不同摄入模型·不同检索流程、比较前读 REPORT.md、分布式 10M 仍有复现差距"的限定
+- 查重：`cognee|topoteretes` 0 命中 → 新增，不合并
+- 消歧（对象不同，各自保留）：互链 Hindsight（vectorize-io/hindsight）、NexSandglass（lovevin1314-tech）、AgentMemory（企业 AI Coding 共享记忆层）、Trove AI（simonlin000，Obsidian 个人知识库）、concepts/memory-systems
+- 互链：新篇「相关归档」链 5 项；4 篇旧文 + 概念页 frontmatter 补 related/sources、文末追加「相关归档」回链，旧文正文未动
+- 图片：README 图（assets/*.gif、*.svg）未落盘，未引用为本地图片
+- 导航：`快速导航.md`「📚 RAG 与知识检索」置顶新增一行；README 与导航计数 459→**460/460**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-14] archive | awesome-design-md：给 AI Coding 装一套设计规范库（开源项目 + 公众号短图文）
+- 新增：`技能文档/2026-12-14-awesome-design-md-给AI-Coding装设计规范库-VoltAgent.md`（type: 开源项目；frontmatter 含 repo/repo_created/repo_pushed/stars/forks/license/language 等实测字段）
+- 素材：公众号「Github开源项目」短图文（1,310 字，2026-12-14 发布）+ 项目 README 全文（英文，24,880 字节）；**原文很短，主体内容译自 README**，正文与归档日志均已注明
+- 事实：star 140,199 / fork 15,214 / open issues 310 / MIT / 无主语言标记 / 约 2 MB / 建库 2026-03-31 / 推送 2026-12-11 / README 自述全球 #150，均为归档日 GitHub API 实查
+- 数字差异：原文标题「13万 Star」、正文「约 13.7 万 Star」，归档日实测 140,199；正文按实测值写，并在「实测数据」下方用 `> 归档按` 说明，标题原文保留在来源引用中
+- 未写收录总数：README 正文只按 11 个分类列站点、未汇总总数，故不写「收录了 N 个」
+- 查重：`VoltAgent|Volt|awesome-design-md` 0 命中 → 新增，不合并
+- 消歧（层次不同，各自保留）：新篇为**语料/规范库**，与 **方法层** Impeccable（Skill）、**产物层** OpenCoDesign（工具）构成「方法 → 语料 → 产物」；另互链 gzh-design-skill、OpenUI
+- 互链：新篇「相关归档」链 4 篇；3 篇旧文 frontmatter 补 related、文末追加「相关归档」回链，旧文正文未动
+- 图片：按派活要求未联网抓图；3 张插图为依据 README/原文绘制的 SVG 整理示意图，图注已标「非原文截图」
+- 导航：`快速导航.md`「🛠️ 工具与实用技能」置顶新增一行；README 与导航计数 460→**461/461**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-14] archive | 土豆姐（Lauren Tan @poteto）提示词合集与 pstack 全目录（用户一手整理稿）
+- 新增：`技能文档/2026-12-14-土豆姐Lauren-Tan提示词合集-pstack全目录.md`（type: 提示词合集；frontmatter 含 author/compiled_at/compiled_by/source_url/pstack_repo）
+- 素材：**用户提供的一手整理稿**（.md，436 行 / 36,513 字节，整理日期 2026-12-10），非公众号抓取；全程未联网、未 WebFetch、未补写原文没有的内容
+- 原样保留：英文提示词逐字照抄（含小写开头与原文标点）；中文翻译保留原措辞；12 词速查表、实证对比表、倒金字塔 5 层表、36 技能表、24 原则表全部按原文；文末「来源」「核实说明」两节完整保留
+- 归档增补：仅加 frontmatter、`## 归档说明`、目录、标题层级、`## 相关归档`、`## 归档日志`；正文未改写、未新增提示词/技能/原则；归档后 40,941 字节，未显著缩短
+- 查重：`土豆|poteto|pstack|Lauren` 命中 3 篇（11-24 GrokBot 源头 / 12-09 鱼皮拆解 / 12-13 pstack 上手指南），判定本篇为第三视角（一手提示词合集），保留三篇并双向互链，未合并
+- 数字归属：粉丝数、单月 PR 数、-31%/-61%、-43% Token 等保留原文归属，标注出自鱼皮文章；规则文件 94%/71% 标注为社区实测，未写成独立核实事实
+- 版本口径：36 技能表按原文 2026-12-07 快照 0.15.51 版；晋小辰篇记 60 skill 为不同时间点快照，正文已注明，未改旧篇
+- 互链：新篇「相关归档」链 5 篇；2 篇旧文 frontmatter 补 related、文末「相关归档」追加回链，旧文正文未动
+- 图片：原文无图片，**未创建 assets 目录**
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」紧随 pstack 12-13 行新增一行；README 与导航计数 461→**462/462**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-14] archive | Agent 创建 PR 超时重试会不会创建第二个？（可恢复动态 DAG 与外部写入去重）
+- 新增：`技能文档/2026-12-14-Agent创建PR超时重试会不会创建第二个-可恢复动态DAG-银河技术.md`（type: 技术短文）
+- 素材：公众号「Ray的银河技术」短图文，**浏览器实读**（公众号 curl 返回空壳页，原文纯文字无图无外链无代码块）；原文 681 字符逐字保留在「原文（逐字）」一节；原发布页仅显示"11月20日"无时分，publish_time 记 2026-11-20
+- 扩写口径：8 组技术概念（Planner/Join 三态/PostgreSQL 执行事实/Outbox/Lease·Epoch·Fencing/operation_id·intent_hash/超时先查远端/取消补偿与审计）逐条拆开，明确标注「原文」与「术语解释」；补解释均放 `> 归档按`，未编造代码/表结构/超时秒数/重试次数/实验结果
+- 查重：搜 Fencing / Lease / Epoch / operation_id / intent_hash → 0 命中，新增不合并；同主题互补篇 12-03 编排容错（Outbox 派发前 + Dispatch ID）、同作者银河技术 07-13/07-15、明队 12-10 五层架构，均双向互链消歧
+- 互链：新篇「相关归档」链 4 篇；4 篇旧文 frontmatter 补 related、文末追加「相关归档」回链，旧文正文未动
+- 图片：本篇无图，**未创建空 assets 目录**
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶新增一行；README 与导航计数 462→**463/463**
+- 约束：库根未新建文件；无半成品标记
+
+## [2026-12-15] archive | DeepSeek 不只是做 AI Coding，它正在造自己的 Agent 工作台（DSH 0.3 更新分析）
+- 新增：`技能文档/2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞.md`（type: 文章归档）
+- 素材：公众号「架构师（JiaGouX）」·若飞，原文 9,223 字符含 1 代码块、5 图；正文按分节重组，保留时间线、0.3 能力清单、cua-mcp、安全边界（松键守门/重置边界/飞书双插件/GitHub Webhook）、协议选型（Notion 46 工具/飞书 lark-cli 25 份/`/office`）、长任务兜底（权重 3:1→75%/60 秒判定/幂等提醒）与插件体系四个事实；已加 `## 关联分析`
+- 溯源：原文「第三方插件约 3.5 万个」后按派活红线未补写后续数字；参考资料按提供原文保留 10 条链接（派活称 11 条，实际提供 10 条）
+- 图片：5 图下载本地化至 `assets/2026-12-15-DSH-0.3-Agent工作台/`（img_001/002/003/005 为 PNG，img_004 为 GIF）
+- 查重：搜 cua-mcp / 0.3.0-rc / dshx.dev → 0 命中，新增不合并；与 DSH 生态 6 篇（12-09 DSH-projects、11-25 DS-Bot、10-31 Super-agent、11-06 NorthCUA、08-09 桌面自动化、12-14 超时重试幂等）双向互链消歧
+- 互链：新篇「相关归档」链 6 篇；6 篇旧文 frontmatter 补 related、文末「相关归档」追加回链，旧文正文未动
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶新增一行；README 与导航计数 463→**464/464**
+- 约束：未联网抓取正文、未使用 WebFetch；库根未新建文件；无半成品标记
+
+## [2026-12-15] archive | career-ops — AI 求职 Agent：先给岗位打分再决定投不投（开源github甄选）
+- 新增：`技能文档/2026-12-15-career-ops-AI求职Agent-岗位打分与简历定制-开源github甄选.md`（type: 开源项目）
+- 素材：公众号「开源github甄选」·老悠原文 1,360 字符（publish_time 2026-12-15 07:02）+ 项目 README 全文 47,365 字节 + 归档日 GitHub API 实查数据；未联网抓取正文、未使用 WebFetch
+- 硬内容：原文五个核心功能、两个代码块、运行要求、「写在最后」4 条判断与金句原样保留；补正关键形态为 Agent Skill / Claude Code 插件（`npx @santifer/career-ops init`，共享 SKILL.md 路由与 modes/*.md，`npm run scan` = `node scan.mjs`，`--verify` 用 Playwright 复核）
+- README 补充：A-H 评估（权重来源标注，估算永不进最高档）、Block G 岗位真实性、HITL 永不自动投递绝对保证（HTML 注释）、ATS PDF、deep/contacto/email、Portal Scanner 180+ 公司、面试故事库、谈薪、Dashboard TUI、Offer Stage、Pattern Analysis、插件默认关、20 种语言 README（实际列出 20，派活称 28 按实际记）
+- 实测数据：88,571⭐ / 16,089 fork / 680 open issues / MIT / JavaScript / 建库 2026-04-04 / 最近推送 2026-12-14 / 约 176 MB / v1.41.0（12-01） / contributors README 900+ vs API 30（分页口径）
+- 图片：6 图下载本地化至 `assets/2026-12-15-career-ops/`（img_001–004 PNG、img_005 JPG、img_006 GIF）
+- 查重：`career-ops` 命中同仓库旧篇 `2026-10-30-career-ops-开源AI求职Agent.md`（冰河技术体验视角）；判定不同来源/不同时间点的同一项目归档，保留两篇 + 双向消歧互链，未合并；同赛道 `ai-job-search` 为另一仓库（MadsLorentzen），保留两篇
+- 互链：旧篇 10-30 career-ops、ai-job-search、resume-template、FDE 作战手册均补 frontmatter related 与文末「相关归档」回链，旧文正文未动
+- 导航：`快速导航.md`「🤖 Claude Code & Codex」置顶新增一行；README 与导航计数 464→**465/465**
+- 约束：库根未新建文件；无半成品标记

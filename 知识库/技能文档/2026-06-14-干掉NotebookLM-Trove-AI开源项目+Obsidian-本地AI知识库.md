@@ -1,9 +1,13 @@
 ---
+type: comparison
 title: "干掉NotebookLM！这个开源项目+Obsidian，补齐了本地AI知识库的最后一块拼图"
 source: "Simonlin的精神世界"
 source_url: "https://mp.weixin.qq.com/s/ZQXtT1hhZOwTFKHVaRoMwA"
 date: "2026-06-14"
 tags: [Trove AI, Obsidian, 知识库, RAG, 本地部署, 开源, 稍后阅读]
+related:
+  - "2026-12-13-Park-Studio-本地优先Agent-First创作者操作系统-开源"
+  - "2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台"
 ---
 
 Hello 啊朋友们，我是 Simonlin。
@@ -212,3 +216,8 @@ Obsidian + Trove + DeepSeek，这三样东西凑在一起，才是本地知识�
 ![结尾图](../assets/2026-06-14-Trove-AI本地知识库/img_022.png)
 
 **GitHub：** https://github.com/simonlin000/trove-ai
+
+## 相关归档
+
+- [[2026-12-13-Park-Studio-本地优先Agent-First创作者操作系统-开源]] —— Obsidian 本地知识层的另一种用法：Trove 把外部信息收进 AI 图书馆，Park Studio 把本地 Obsidian 只读挂载为选题与脚本的素材源，并按文件夹限制 AI 参考范围。
+- [[2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台]] —— `topoteretes/cognee`：给 Agent 运行时用的长期记忆层，把文档/代码/对话建成可自托管知识图谱；Trove 偏个人知识管理/稍后阅读的 Obsidian 本地库，两者面向的对象不同（Agent 记忆 vs 人的知识库）。

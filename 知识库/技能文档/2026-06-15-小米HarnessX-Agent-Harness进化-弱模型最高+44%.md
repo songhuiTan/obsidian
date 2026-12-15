@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "小米 Darwin Agent 团队发布 HarnessX：Agent Harness 也能「进化」，弱模型最高 +44%"
 source: "Hyman的杂货铺"
 source_url: "https://mp.weixin.qq.com/s/x9MWptTps-nGUC2f7PEPHw"

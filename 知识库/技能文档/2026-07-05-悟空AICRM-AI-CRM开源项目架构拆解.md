@@ -1,3 +1,17 @@
+---
+type: concept
+title: "AI CRM 到底长什么样？一个开源项目拆给你看——悟空 AICRM 架构拆解"
+date: "2026-07-05"
+tags:
+  - 企业级AI
+  - SpringAI
+  - MCP
+  - 多租户
+  - 工具调用
+  - 设计
+source: "张三丰修炼AI（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/NYeY3mEUPwUnBXIsuCCUew"
+---
 # AI CRM 到底长什么样？一个开源项目拆给你看——悟空 AICRM 架构拆解
 
 > 来源：张三丰修炼AI（微信公众号）  

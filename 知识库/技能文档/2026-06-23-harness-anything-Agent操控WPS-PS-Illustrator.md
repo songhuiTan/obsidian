@@ -1,9 +1,12 @@
 ---
+type: note
+title: "GitHub 又一神器！47 个命令让 AI Agent 直接操控 WPS、PS 和 Illustrator"
 source: 微信公众号
 author: 极客之家（小黑）
 url: https://mp.weixin.qq.com/s/hg91AEbxHbRiRl86-hLquA
 date: 2026-06-23
 tags: [harness-anything, Agent, CLI, WPS, Office, Photoshop, Illustrator, Zotero, COM, Windows]
+source_url: "https://mp.weixin.qq.com/s/hg91AEbxHbRiRl86-hLquA"
 ---
 
 # GitHub 又一神器！47 个命令让 AI Agent 直接操控 WPS、PS 和 Illustrator

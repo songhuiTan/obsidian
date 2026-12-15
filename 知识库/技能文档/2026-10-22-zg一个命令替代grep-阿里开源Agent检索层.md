@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "zg 一个命令替代 grep+embedding，阿里开源的 Agent 检索层"
 source: "阿里巴巴 zvec 团队（AI 生成内容）"
 source_url: "https://mp.weixin.qq.com/s/TiGikppCfaC6Byz-6BUlwg"

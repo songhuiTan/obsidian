@@ -879,3 +879,89 @@
 - **(C)** 签字：A 层 24 页 `confidence: high` + B 层 32 页 `medium` 定性 + 追认 2 个 queries 页
 - **(D)** 30 个未纳入标签是否补进 taxonomy
 - **(E)** 根目录 5 个空文件是否删除
+
+## [2026-12-14] lint | 第25次健康检查 — 每周例行（双 Wiki 层）
+
+- 扫描：A 层 vault 根 24 页（16 entities + 6 concepts + 0 comparisons + 2 queries）+ B 层 `知识库/` 内 32 页（14+13+5+0）+ Layer 1 `知识库/` 技能文档 460 篇 + raw/ 7 文件
+- ⚖️ **规模口径复核（重要更正）**：`知识库/` 下 md 总数 514 = Layer 1 479 + B 层 wiki 32 + assets；**Layer 1 技能文档实为 460 篇（含 2 子目录）**，README / 快速导航 / 磁盘三方一致 ✅（此前「443 / 473」两个数字均为口径漂移，本次实测 460 为终值）
+- ⚖️ **两套 Wiki 层出现分化**：A 层 md5 聚合 `9ce5006a…` 与第 24 次逐字节相同，最新 mtime 仍 2026-10-12 — **第 10 周零改动**；**B 层本轮有实质更新**：`concepts/memory-systems.md`（2026-12-13）、`entities/openclaw.md`（12-12）、`entities/trellis.md`（12-12）已改，聚合 `09fb2887…`。
+  - ✅ **`memory-systems` 已吸收 `2026-12-13-Cognee-Agent长期记忆知识图谱`**（sources 第 8 条），上轮待办命中
+  - ⚠️ 但该页 `updated:` 仍为 `2026-07-21` — 违反了「更新页面必须 bump updated」规范（绿灯区格式问题）
+
+### 🔴 严重
+
+**1. 断链 — A 层 12 目标 / 17 处（持平第 24 次）**
+`openai`(×2: anthropic, 知识蒸馏) · `skill-development`(×3: book-to-skill, skilldag, openspace) · `knowledge-management`(×2: book-to-skill, compound-engineering) · `gstack`(×2: myharness) · `harness-architecture`(neuro-symbolic-ai) · `instreet`(openclaw) · `agent-reach`(opencli) · `bb-browser`(opencli) · `stitch-2.0`(claude-code) · `moonshot-ai`(知识蒸馏) · `xai`(知识蒸馏) · `wikilink`(llm-wiki-pattern:41)
+→ 修复：前 11 个建页或降级纯文本；`[[wikilink]]` 在反引号内属误报，建议改成 `` `[[wikilink]]` `` 不触发解析或改写为「wikilink」纯文本
+
+**2. 断链 — B 层 13 目标 / 63 处（较第 24 次 +2 目标，−1 处）**
+- 显示名当 slug 9 个 / **62 处**：`Claude Code`×14、`WorkBuddy`×11、`Trellis`×10、`OpenClaw`×8、`Hermes Agent`×6、`OpenSpace`×6、`PilotDeck`×3、`CoreCoder`×2、`OpenDev`×2 — **对应小写页 9/9 全部存在，一次批量替换可清零**
+- **新增 4 处「缺目录前缀」断链**（第 24 次未计）：`[[2026-12-10-MCP只是便桥…]]`、`[[2026-12-13-Cognee…]]`、`[[技能文档/DeerFlow 2.0 …]]`、`[[技能文档/Trellis-团队级…]]` — 目标文件均存在于 `知识库/技能文档/`，只差 `技能文档/` 前缀即可解析
+- 真缺失：`DeerFlow`、`Superpowers`（无页，建页或降级）
+
+**3. 红绿灯违规（红灯）**
+- A 层 **24/24 页 `confidence: high`** 无一获人工签字（第 25 周）
+- A 层 2 个 queries 页（`openclaw-web-search-tools`、`wechat-access-methods`）AI 单方面归档未审批（第 25 周）
+- B 层 **32/32 页 `confidence: medium`** — 上轮由 low 改 medium 后仍属 AI 单方面定性，需小谭确认
+
+### 🟡 高
+
+**4. 文档失同步（Spec 级违规，必须先修）**
+- `SCHEMA.md` 的 Tag Taxonomy 缺 **B 层专属结构**：`methodology`×14、`skill-system`×10、`production`×8、`enterprise`×6、`evaluation`×4、`knowledge-base`×3、`codex`×2、`hermes`、`aiops`、`aigc`、`governance`、`mcp`、`archive`、`orchestration`(12)、`comparison`(6) — **共 16 个标签无 taxonomy 归属**
+- A 层未纳入标签 16 个：`model`(4)、`cli`(3)、`research`(2)、`multi-agent`、`lab`、`ai-coding`、`platform`、`chrome/browser`、`orchestration`、`optimization`、`api`、`configuration`、`customization`、`technique`、`china`、`cloud`
+- `index.md` 头部「总页数：24 / 最后更新 2026-09-28」已过期 **77 天**，实际 24 页无变化（✅ 计数正确）但日期陈旧
+- `index.md`「知识库来源映射」表：**技能文档标 36 篇，实际 460 篇（落后 424 篇，第 6 周）**；教程指南标 3，实际 5；复盘日记标 3，实际 2
+- `知识库/index.md` 无「最后更新」字段和总页数计数 — 34 行描述中 32 条对应页面全存在 ✅，2 条为导航入口
+
+**5. 过期内容（黄灯「过时内容作废」，待人类裁决）**
+- A 层 **21/24 页超 90 天**：13 页 2026-05-05（**223 天**）、6 页 2026-06-04（**193 天**）、2 页 2026-08-17（**119 天**）
+- B 层 22/32 页 `updated: 2026-07-21`（**146 天**），10 页已在 12 月更新
+- 结构性停更：A 层 10 周零摄入，B 层虽更新但仅 3 页
+
+**6. 孤儿页（无入站链接）**
+- A 层 7 个（持平）：`book-to-skill`、`coze`、`langgraph`、`skilldag`、`neuro-symbolic-ai`、`openclaw-web-search-tools`、`wechat-access-methods`
+- B 层 10 个（上轮 12，✅ 改善 2）：`agent-observability`、`agentscope-vs-langgraph`、`claude-code-vs-codex`、`context-engineering`、`corecoder`、`harness-framework-comparison`、`langgraph-vs-deepagents-vs-hermes`、`memory-systems`、`openclaw`、`opendev`、`pilotdeck`、`rag-architecture-comparison`
+- 注：`memory-systems` 刚被更新但**仍无任何页链回来**，是「更新了但没接线」
+
+**7. 索引占位（A 层）** — index.md 48 条中 **24 条指向不存在页面**（清单同第 24 次）：agent-design-principles, agent-memory-system, agent-reach, ai-coding-practice, bb-browser, clawdbot, control-center, free-code, gstack, gstack-vs-ce, harness-architecture, harness-comparison, instreet, knowledge-management, last30days-cn, news-aggregator, obsidian-direct, playwright-scraper, retrospective-methods, skill-development, skywork-ppt, stitch-2.0, workflow-automation, zread-cli
+
+**8. raw/ 源漂移**
+- 7/7 文件 sha256 均未与当前正文匹配 —— **但边界无法核实**：正文末尾空白/换行口径在不同工具下不同，本轮用 `awk+shasum` 三种归一化口径均未命中。**不判定为 DRIFT**，标为「校验口径不可复现，建议重建 sha256 基线」
+- 遗留确认：`hermes-feishu-resource-library.md`、`hermes-full-config-guide.md`、`hermes-llm-wiki-实战-2026-04-17.md` 正文内仍嵌第二层 YAML frontmatter
+
+### 🟢 正常（无需处理）
+
+- **Frontmatter 必填 6 项**：A 24/24、B 32/32 全齐 ✅
+- **出站链接 ≥2**：A 24/24、B 32/32 全部达标 ✅
+- **concepts / 矛盾**：两层 `contested: true` 0、`contradictions:` 0、`confidence: low` 0 ✅
+- **大页面**：无 >200 行页面 ✅；`concepts/feishu-api-access.md` 190 行（第 21 次预警，距阈值 10 行）
+- **Log**：A 层 36 条、B 层 37 条，均 <500 ✅
+- **知识库计数**：README 460 / 快速导航 460 / 磁盘 460 三方一致 ✅
+
+### 📊 趋势（vs 第 24 次 2026-12-07）
+
+| 指标 | 第24次 | 本次 | 变化 |
+|---|---|---|---|
+| A 层断链 | 12/17 | 12/17 | 持平 |
+| B 层断链 | 11/64 | 13/63 | ↑2 目标（4 处缺前缀） |
+| A 层孤儿 | 7 | 7 | 持平 |
+| B 层孤儿 | 12 | 12 | 持平 |
+| A 层索引占位 | 24 | 24 | 持平 |
+| 过期 A/B | 21/32 | 21/32 | 持平 |
+| A 层 confidence high | 24 | 24 | 持平（第 25 周未签字） |
+| B 层 confidence medium | 32 | 32 | 持平 |
+| raw 漂移 | 0 | 不可核 | 校验口径失效 |
+| Layer 1 | 443 | **460** | 口径修正 |
+
+- ⚠️ **根目录残留**：`2026-06-02.md`、`2026-10-21.md`、`zai.md`、`教程指南.md`（均 0 字节）、`未命名.base`（40 B）— 第 2 次提出
+- ⚠️ **脱节持续**：Layer 1 460 篇 vs A 层 10 周零摄入。高价值未摄入素材累积：`LoopForge` 系列 → harness-engineering；`Super-agent 设计探索` 系列 → multi-agent-orchestration；`2026-11-14-Impeccable-给Codex装UI设计Skill` → entities/codex
+
+### 待决清单（第 18 次提出）
+
+- **(A)** 两套 Wiki 合并还是分工？← 不定这个，A 层 24 条占位断链无法决定（等待第 91 天）
+- **(B)** 绿灯修复包（可一次清零 66 处 🔴）：B 层 62 处显示名批量替换 + 4 处缺 `技能文档/` 前缀 + A 层 `[[wikilink]]` 示例
+- **(C)** 签字：A 层 24 页 `high` + B 层 32 页 `medium` + 追认 2 个 queries 页
+- **(D)** A 16 + B 16 = 32 个未纳入标签是否补进 SCHEMA taxonomy
+- **(E)** 根目录 5 个空文件是否删除
+- **(F)** raw/ 7 个 sha256 基线是否重建
+- **(G)** `index.md` 来源映射表（技能文档 36→460）与头部日期是否刷新（纯格式，可授权绿灯）

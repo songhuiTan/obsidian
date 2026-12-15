@@ -1,4 +1,5 @@
 ---
+type: concept
 title: UnWeaver — 实体级 VectorRAG 吊打 GraphRAG
 source: https://mp.weixin.qq.com/s/sroKRZZfW39IAe6q3gRahw
 author: 喜欢深究的

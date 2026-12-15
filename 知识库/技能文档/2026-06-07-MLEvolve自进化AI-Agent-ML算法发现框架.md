@@ -1,3 +1,17 @@
+---
+type: concept
+title: "会自进化的 AI Agent：MLEvolve 如何自己发现算法"
+date: "2026-06-07"
+tags:
+  - 搜索
+  - 自进化
+  - Memory
+  - 记忆
+  - 摘要
+  - 优化
+source: "论文收割机（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/FSr56CArua7c5eLKiItfxg"
+---
 # 会自进化的 AI Agent：MLEvolve 如何自己发现算法
 
 > 来源：论文收割机（微信公众号）

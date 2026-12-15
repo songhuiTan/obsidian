@@ -12,6 +12,7 @@ sources:
   - "技能文档/2026-07-07-AI-Agent生产级面试18问.md"
   - "技能文档/2026-07-13-DeepTutor-港大开源AI个性化辅导私教-25KStar.md"
   - "技能文档/2026-07-06-HereVault-把AI对话变成可检索的知识资产.md"
+  - "技能文档/2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台.md"
 confidence: medium
 ---
 
@@ -49,3 +50,4 @@ Agent 记忆系统是解决 AI Agent 跨会话上下文保持的核心方案。�
 - [[claude-code]] 的 CLAUDE.md 经验固化
 - HereVault 将 AI 对话转化为可检索的知识资产
 - DeepTutor 的个性化辅导记忆
+- [[2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台]] 的图结构记忆与 remember/recall/improve/forget 四操作

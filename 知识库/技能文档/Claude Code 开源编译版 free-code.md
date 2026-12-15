@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: Claude Code 开源编译版来了！45+实验功能全开，隐私无遥测，开发者终于等到了
 source: https://mp.weixin.qq.com/s/V1T3BJe5PIF5ZutRHyTJPw
 archived: 2026-04-02

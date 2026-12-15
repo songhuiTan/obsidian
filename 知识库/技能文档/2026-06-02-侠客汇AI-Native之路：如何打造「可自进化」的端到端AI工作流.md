@@ -1,4 +1,5 @@
 ---
+type: note
 title: "侠客汇 AI-Native 之路：如何打造「可自进化」的端到端 AI 工作流"
 author: 转转技术
 date: "2026-06-02"

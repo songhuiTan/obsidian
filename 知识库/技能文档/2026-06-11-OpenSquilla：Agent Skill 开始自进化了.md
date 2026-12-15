@@ -1,4 +1,5 @@
 ---
+type: note
 title: "一个令人惊艳的开源项目，Agent Skill 开始自进化了？"
 source: "苍何"
 source_url: "https://mp.weixin.qq.com/s/_V6t5xFR6PJdKE879Xt-DQ"

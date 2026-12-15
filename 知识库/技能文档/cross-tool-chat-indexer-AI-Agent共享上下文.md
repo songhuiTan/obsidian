@@ -1,3 +1,17 @@
+---
+type: concept
+title: "cross-tool-chat-indexer：让所有 AI Agent 共享上下文"
+date: "2026-07-10"
+tags:
+  - Claude
+  - 检索
+  - WorkBuddy
+  - Python
+  - Codex
+  - SQLite
+source: "九歌AI"
+source_url: "https://mp.weixin.qq.com/s/ELWydWM8gBq5kI0o9aYW4A"
+---
 # cross-tool-chat-indexer：让所有 AI Agent 共享上下文
 
 > 来源：九歌AI · 2026-07-10

@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "大项目长任务用 Trellis 默认配置就是找虐，我用 trellis-meta 定制了专属工作流"
+date: "2026-07-14"
+tags:
+  - 测试
+  - 工作流
+  - 长任务
+  - Workflow
+  - 优化
+  - Skill
+source: "风逆AI（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/uKCHcgyPNg6nWEFhv9fFOA"
+---
 # 大项目长任务用 Trellis 默认配置就是找虐，我用 trellis-meta 定制了专属工作流
 
 > 来源：风逆AI（微信公众号）

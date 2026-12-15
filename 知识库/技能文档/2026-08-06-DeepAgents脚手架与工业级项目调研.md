@@ -1,3 +1,16 @@
+---
+type: comparison
+title: "DeepAgents 脚手架生态与工业级项目调研"
+date: "2026-08-06"
+tags:
+  - DeepAgents
+  - LangChain
+  - Skill
+  - Agent框架
+  - Skills
+  - LangGraph
+source: "gbrain 知识库检索 + GitHub 开源项目调研（多轮对话汇总）"
+---
 # DeepAgents 脚手架生态与工业级项目调研
 
 > 归档：2026-08-06

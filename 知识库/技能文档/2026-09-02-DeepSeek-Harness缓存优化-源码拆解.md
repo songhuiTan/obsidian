@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "DeepSeek Harness 源码拆解：1/30 的输入价，99% 的缓存命中率"
 source: "叶小钗"
 source_url: "https://mp.weixin.qq.com/s/c_gGC9BJUhhEqIs0tybBfA"

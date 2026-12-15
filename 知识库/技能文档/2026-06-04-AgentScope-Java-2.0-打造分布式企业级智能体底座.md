@@ -1,4 +1,5 @@
 ---
+type: note
 title: "AgentScope Java 2.0：打造分布式、企业级智能体底座"
 source: "阿里云云原生"
 source_url: "https://mp.weixin.qq.com/s/X2p4olp1gPzQlmIMVKN2rw"

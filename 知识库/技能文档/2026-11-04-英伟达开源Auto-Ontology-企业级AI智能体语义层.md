@@ -1,9 +1,11 @@
 ---
-title: "拒绝"一本正经地胡说八道"！英伟达重磅开源 Auto Ontology，彻底打通企业级AI智能体落地的最后一公里"
+type: note
+title: "拒绝\"一本正经地胡说八道\"！英伟达重磅开源 Auto Ontology，彻底打通企业级AI智能体落地的最后一公里"
 source: "知识发电机（作者：知识姬 Mina）"
 source_url: "https://mp.weixin.qq.com/s/YKlj2D-4iCi9X6nl19A2aQ"
 date: "2026-11-04"
 tags: [语义层, 本体论, Text-to-SQL, MCP, 英伟达, 数据Agent, 知识图谱]
+related: ['技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab.md']
 ---
 
 # 拒绝"一本正经地胡说八道"！英伟达开源 Auto Ontology，打通企业级 AI 智能体落地最后一公里
@@ -181,3 +183,7 @@ Cursor 配置（`~/.cursor/mcp.json`）：
 - 抽取方式：浏览器 `#js_content` innerText（3,169 字）+ 图片按 data-src 懒加载逐张取回（1 张正文架构图 + 1 张封面，均 HTTP 200）
 - **事实核对（归档日实测）**：文章称"近 2000 Stars"→ 实测 3,559 ⭐；文章称三剑客为 nemotron-3-nano/embed-1b/rerank-vl-1b-v2 → README 已更新为 **nemotron-3.5** 系列；文章称"四大核心能力 Discover/Ground/Validate/Expose" → README 实为五项（Discover/Ground/**Certify**/Validate/Expose），本文按 README 五项呈现
 - 文章未提、已从 README 补入的关键信息：摄取端点无认证的安全边界、Helm/K8s 部署、Apache Ossie 标准互通、KumoRFM 外部上传风险、四个模型角色、十个连接器、不接受外部 PR
+
+## 相关归档
+
+- [[技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab]] — 人大 ruc-datalab 的 EvoOntology，同赛道不同实现：本篇 Auto-Ontology 走"自动编译 + 人工认证 + MCP 暴露"，**不强调自进化与版本门控**；EvoOntology 用执行轨迹进化 + 配对评估 + 可回滚版本，是"重自进化"取向，两者各自保留、不合并

@@ -1,3 +1,17 @@
+---
+type: concept
+title: "讲透 LangGraph：从状态图到 Agent 工程化 03｜从最小例子开始：StateGraph 是怎么建图的"
+date: "2026-07-09"
+tags:
+  - StateGraph
+  - LangGraph
+  - Python
+  - 工程化
+  - Agent 工程化
+  - 工作台
+source: "小张学AI Agent (zhanglongyanmany)"
+source_url: "https://mp.weixin.qq.com/s/SoBgYGhP6c-jM37oJ9aOoA"
+---
 # 讲透 LangGraph：从状态图到 Agent 工程化 03｜从最小例子开始：StateGraph 是怎么建图的
 
 > 来源：小张学AI Agent (zhanglongyanmany) · 2026-07-09

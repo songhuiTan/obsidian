@@ -1,3 +1,17 @@
+---
+type: note
+title: "港大开源 AgentSpace：把 AI Agent 从个人工具升级成数字员工"
+date: "2026-07-08"
+tags:
+  - 协作
+  - 港大
+  - 治理
+  - HKUDS
+  - 选题
+  - 标题
+source: "公众号 · 蕊择生活"
+source_url: "https://mp.weixin.qq.com/s/GRM8zC2IWOzeKom3hPgNRQ"
+---
 # 港大开源 AgentSpace：把 AI Agent 从个人工具升级成数字员工
 
 > **来源**：微信公众号「蕊择生活」

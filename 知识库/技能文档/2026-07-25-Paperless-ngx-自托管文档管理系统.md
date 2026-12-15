@@ -1,3 +1,17 @@
+---
+type: note
+title: "41.6k Stars，发票合同堆满硬盘还搜不到：Paperless-ngx 自动识别、分类和归档"
+date: "2026-07-25"
+tags:
+  - OCR
+  - 自托管
+  - 归档
+  - 开源
+  - Docker
+  - 搜索
+source: "开源小聪明"
+source_url: "https://mp.weixin.qq.com/s/xIHzd7HrJ4ufFWdULIKhHQ"
+---
 # 41.6k Stars，发票合同堆满硬盘还搜不到：Paperless-ngx 自动识别、分类和归档
 
 > 来源：开源小聪明 2026-07-25

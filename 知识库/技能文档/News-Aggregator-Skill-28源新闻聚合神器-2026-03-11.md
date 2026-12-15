@@ -1,4 +1,5 @@
 ---
+type: concept
 title: News Aggregator Skill - 28源新闻聚合神器
 author: bebop
 source: https://github.com/cclank/news-aggregator-skill

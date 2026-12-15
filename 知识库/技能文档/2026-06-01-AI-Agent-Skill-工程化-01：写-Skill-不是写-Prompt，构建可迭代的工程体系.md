@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "AI Agent Skill 工程化 01：写 Skill 不是写 Prompt，构建可迭代的工程体系"
 author: "前端AI行走"
 source_url: "https://mp.weixin.qq.com/s/SuhFmi23MkmHf_yhr7X-Ew"

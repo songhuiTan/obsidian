@@ -1,3 +1,17 @@
+---
+type: note
+title: "实测 17 种 Agentic Loop Engineering 技术：如何构建更可靠的 AI Agents"
+date: "2026-07-06"
+tags:
+  - Loop
+  - Loop Engineering
+  - 实测
+  - Python
+  - Memory
+  - 评估
+source: "AI研究生 / AI大模型观察站（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/LBu804xhbbeLvyYwE4s6bA"
+---
 # 实测 17 种 Agentic Loop Engineering 技术：如何构建更可靠的 AI Agents
 
 > **来源**：AI研究生 / AI大模型观察站（微信公众号）

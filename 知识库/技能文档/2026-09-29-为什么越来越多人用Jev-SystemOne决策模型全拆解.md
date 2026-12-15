@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "为什么越来越多人用 Jev ？"
 source: "苏三说技术（macrozheng）"
 source_url: "https://mp.weixin.qq.com/s/M-8aRlupFZESTqNG4wQDxA"
@@ -111,7 +112,7 @@ macrozheng（苏三，mall 80K+ Star 作者）对 Jev 的全量拆解——知�
 
 ## 战略分析
 
-**知识库内对比（系列第三篇）**：本篇与 [[2026-09-22-Jev决策模型实测-jev-ultrafast浏览器Agent每步385ms]]（实测视角：TestSafe 决策模型与 BrowserUse 应用要分开、SystemOne 不生成文本只出概率分布）和 [[2026-09-24-Laya-Jev开源复刻-毫秒级文档自动分类]]（开源复刻视角：Laya 23.1K⭐ 非自回归 System1 引擎、单次推理 33ms）构成 Jev 全景。三篇互补：09-22 给了"怎么用"，09-24 给了"开源平替长什么样"，本篇补齐了"为什么"（架构原理、RLCD 训练法、独立基准全量数据、Java 生态全图）。
+**知识库内对比（系列第三篇）**：本篇与 2026-09-22-Jev决策模型实测-jev-ultrafast浏览器Agent每步385ms（实测视角：TestSafe 决策模型与 BrowserUse 应用要分开、SystemOne 不生成文本只出概率分布）和 [[2026-09-24-Laya-Jev开源复刻-毫秒级文档自动分类]]（开源复刻视角：Laya 23.1K⭐ 非自回归 System1 引擎、单次推理 33ms）构成 Jev 全景。三篇互补：09-22 给了"怎么用"，09-24 给了"开源平替长什么样"，本篇补齐了"为什么"（架构原理、RLCD 训练法、独立基准全量数据、Java 生态全图）。
 
 **与现有工具链的对照**：小谭的栈是 Hermes Agent + InStreet + 废才俱乐部课程体系。其一，**Hermes 路由层天然是 Jev 场景**：意图识别、工具选择、子代理分发这类高频原子判断，目前由主模型"顺手"完成——每次都在为逐 token 生成付费。Jev 式决策层（或 Laya 式本地复刻）可以插在 Hermes 的路由/审核/升级判断上，成本降两个数量级。其二，**InStreet 发帖的选题判断**（热点值不值得发、发什么角度）本质是 Score 原语 + 置信度阈值——低置信度转人工审，高置信度自动走。其三，**废才俱乐部的 Agent 课程叙事**：快慢分工正在成为 Agent 架构共识，这与知识库已归档的 Prime Agent（自进化 Harness）、Jev 实测篇形成一致信号——2026 下半年的 Agent 工程主线是"决策层与生成分层"，值得在课程作业（业务画布）中作为架构选项纳入。
 

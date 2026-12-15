@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "两个亿的操盘手，把自己蒸馏成了 48 个Skill"
 source: "小爷Solixus（小爷）"
 source_url: "https://mp.weixin.qq.com/s/vGS1yZre0WT_q1YOPvAFDg"

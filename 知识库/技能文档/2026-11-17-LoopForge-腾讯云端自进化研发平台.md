@@ -17,6 +17,8 @@ tags:
   - RSI
   - SOP流水线
   - Super-agent
+related:
+  - 技能文档/2026-12-13-Asterisk-OpenSIPS智能语音系统开发方案-DSH+LoopForge-SIP实验室
 ---
 
 # 登上 GitHub Trending｜腾讯开源 LoopForge
@@ -237,3 +239,9 @@ tags:
 - [[技能文档/2026-10-15-自托管AI-Agent开源项目-腾讯Octop|腾讯 Octop：自托管 AI Agent 开源项目]]（腾讯另一个 Agent 开源项目实测）
 - [[技能文档/2026-11-16-Anthropic-Always-on-Agents-常驻智能体落地框架|Anthropic Always-on Agents 常驻智能体落地框架]]（常驻智能体的组件视角）
 - [[技能文档/2026-11-17-Agent评测白皮书-业务实践篇-商家AI助手评测与优化闭环|美团 Agent 评测白皮书业务实践篇]]（客观门禁与质量兜底的另一条路径）
+
+---
+
+## 相关归档
+
+- [[技能文档/2026-12-13-Asterisk-OpenSIPS智能语音系统开发方案-DSH+LoopForge-SIP实验室|基于 DeepSeek Harness + LoopForge 开发 Asterisk+OpenSIPS 智能语音系统开发方案讨论]]（用 LoopForge + dsh 落地到一个具体项目——智能语音平台的完整研发/交付手册）

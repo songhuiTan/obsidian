@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "PenguinHarness 0.2.1：用一句话让 Agent 搭建 Agent 应用的自进化 Agent Builder"
+date: "2026-08-08"
+tags:
+  - AI
+  - Agent
+  - Harness
+  - 自进化
+  - Skill
+  - Benchmark
+source: "小华同学ai"
+source_url: "https://mp.weixin.qq.com/s/jgDtAn4eD7QbSmDeMd2MFA"
+---
 # PenguinHarness 0.2.1：用一句话让 Agent 搭建 Agent 应用的自进化 Agent Builder
 
 > 来源：小华同学ai 2026-08-08

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "DeepAgents 深度源码解析与全框架工程实践"
 source: "因吹斯听-路路"
 source_url: "https://mp.weixin.qq.com/s/cvyVzwXaWeL9prjxxGK8Zg"

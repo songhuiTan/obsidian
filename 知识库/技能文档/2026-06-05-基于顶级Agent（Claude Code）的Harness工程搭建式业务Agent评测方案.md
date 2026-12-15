@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "基于顶级 Agent（Claude Code）的 Harness 工程搭建式业务 Agent 评测方案"
 source: "阿里云开发者"
 author: "泊予"

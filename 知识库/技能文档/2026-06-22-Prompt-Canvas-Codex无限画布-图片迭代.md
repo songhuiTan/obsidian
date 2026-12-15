@@ -1,9 +1,12 @@
 ---
+type: concept
+title: "给 Codex 装上无限画布，AI 改图终于不用翻对话记录了"
 source: 微信公众号
 author: 林月半子聊AI
 url: https://mp.weixin.qq.com/s/bnbeOWjlG2_znoG-2p9Zdw
 date: 2026-06-22
 tags: [Codex, Prompt Canvas, 无限画布, 图片迭代, 批注, MCP]
+source_url: "https://mp.weixin.qq.com/s/bnbeOWjlG2_znoG-2p9Zdw"
 ---
 
 # 给 Codex 装上无限画布，AI 改图终于不用翻对话记录了

@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "从零搭建云原生可观测性平台：Prometheus + Loki + Tempo + OpenTelemetry 实战"
+date: "2026-07-01"
+tags:
+  - OpenTelemetry
+  - 可观测
+  - 可观测性
+  - Java
+  - 云原生
+  - 可视化
+source: "白聊科技（埃里克森）"
+source_url: "https://mp.weixin.qq.com/s/s883tF32btGUOhBM4f1rew"
+---
 # 从零搭建云原生可观测性平台：Prometheus + Loki + Tempo + OpenTelemetry 实战
 
 > **来源**：白聊科技（埃里克森）  

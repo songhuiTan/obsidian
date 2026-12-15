@@ -1,10 +1,21 @@
 ---
+type: concept
+title: "深入解析 LangChain / Deep Agents：17 个开箱即用的中间件"
 source: 微信公众号
 author: AnthroTech AI
 account: AnthroTech AI
 date: 2026-06-28 13:30
 url: https://mp.weixin.qq.com/s/Tvzz0tX4JAYM-TYYj2MkTQ
-tags: LangChain, Deep Agents, Middleware, Agent工程, 上下文管理, 安全审计, 模型路由, 子代理
+tags:
+  - LangChain
+  - Deep Agents
+  - Middleware
+  - Agent工程
+  - 上下文管理
+  - 安全审计
+  - 模型路由
+  - 子代理
+source_url: "https://mp.weixin.qq.com/s/Tvzz0tX4JAYM-TYYj2MkTQ"
 ---
 
 # 深入解析 LangChain / Deep Agents：17 个开箱即用的中间件

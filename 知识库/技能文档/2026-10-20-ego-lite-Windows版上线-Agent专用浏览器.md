@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "评论区催爆的 ego lite Windows 版终于来了！"
 source: "程序员阿江-Relakkes（抖音）"
 source_url: "https://www.douyin.com/video/7698349679792164136"

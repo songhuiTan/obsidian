@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: Claude Code + 全新 Stitch 2.0 才是无限生成 80,000 元级别网站终极指南
 source: https://mp.weixin.qq.com/s/YybUFN6krThrtP-c0_XDug
 author: 请叫我"一点儿"

@@ -1,3 +1,15 @@
+---
+type: concept
+title: "gstack + CE 组合工作流 → Harness 差距分析与补全方案"
+date: "2026-04-06"
+tags:
+  - 工作流
+  - Harness
+  - Claude
+  - 插件
+  - Skill
+  - Claude Code
+---
 # gstack + CE 组合工作流 → Harness 差距分析与补全方案
 
 > 归档时间：2026-04-06

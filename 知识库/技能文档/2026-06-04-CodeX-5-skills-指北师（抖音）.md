@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "CodeX只需要这5个skills"
 author: "人工智障指北师😎"
 source_url: "https://www.douyin.com/video/7647395113735610361"

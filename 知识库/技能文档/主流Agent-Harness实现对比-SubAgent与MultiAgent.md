@@ -1,4 +1,5 @@
 ---
+type: comparison
 source: 微信公众号
 title: "主流Agent Harness实现对比——SubAgent与MultiAgent"
 author: 孔某人（孔某人的低维认知）

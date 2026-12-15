@@ -1,3 +1,19 @@
+---
+type: comparison
+title: "Matt Pocock 发了新 loop-me Skill：拷问 27 轮后，它把你的日常工作变成了自动流程"
+date: "2026-06-25"
+tags:
+  - Loop
+  - Skill
+  - Skills
+  - 自动化
+  - 工作流
+  - Workflows
+source: "Seebin 公众号"
+source_url: "https://mp.weixin.qq.com/s/9iOh0gG0Vp_gXip3FP6Xwg"
+related:
+  - 技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰
+---
 # Matt Pocock 发了新 loop-me Skill：拷问 27 轮后，它把你的日常工作变成了自动流程
 
 > **来源**：Seebin 公众号  
@@ -68,3 +84,7 @@ npx skills@latest add mattpocock/skills/in-progress/loop-me
 ## 关键词
 
 `Matt Pocock` `loop-me` `grill-me` `Skill` `工作流自动化` `Codex` `Claude Code` `苏格拉底式盘问` `Push Right` `Brief` `Loop 透镜` `worfklows spec`
+
+## 相关归档
+
+- [[技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰]] —— pstack 上手指南：与 Matt Pocock 按阶段接力（上游 `grill-me`/`to-spec`/`to-tickets` 拆需求，下游 `poteto-mode`/`correct` 做实测验收与防复发）。

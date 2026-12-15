@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "Codex 神级 Skill：一键把电脑流程操作整理成可复用 Skill"
+date: "2026-07-27"
+tags:
+  - AI
+  - Codex
+  - Skill
+  - 自动化
+  - 教程
+  - Computer Use
+source: "nana娜娜呀"
+source_url: "https://www.douyin.com/video/7667401468241112497"
+---
 # Codex 神级 Skill：一键把电脑流程操作整理成可复用 Skill
 
 > 来源：nana娜娜呀｜抖音 2026-07-27

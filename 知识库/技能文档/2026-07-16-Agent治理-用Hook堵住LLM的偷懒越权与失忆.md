@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Agent 治理：用 Hook 堵住 LLM 的偷懒、越权与失忆"
 source: "腾讯技术工程"
 source_url: "https://mp.weixin.qq.com/s/ISwjIw5lj7JlcQJV7BOx5g"

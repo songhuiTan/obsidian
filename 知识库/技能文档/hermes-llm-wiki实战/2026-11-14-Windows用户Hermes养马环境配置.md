@@ -1,4 +1,6 @@
 ---
+type: tutorial
+date: "2026-11-14"
 title: "windows用户大气Hermes小白从零配置出最舒服的养马环境，养马体验提升2-3倍，几乎完全告别指令~"
 source: "https://zcnv48kqce5a.feishu.cn/wiki/QP15wSI24iLyymkL3HgcSLLHnvh"
 source_platform: "飞书文档"

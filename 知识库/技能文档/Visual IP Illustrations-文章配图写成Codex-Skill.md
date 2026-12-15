@@ -1,3 +1,17 @@
+---
+type: concept
+title: "Visual IP Illustrations：文章配图这事，居然被写成了一个 Skill"
+date: "2026-07-05"
+tags:
+  - AIGC
+  - Codex
+  - Skill
+  - 配图
+  - Rust
+  - Prompt
+source: "Github开源项目（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/E_2h-rvhIb6HIyQRS7V_XA"
+---
 # Visual IP Illustrations：文章配图这事，居然被写成了一个 Skill
 
 > 来源：Github开源项目（微信公众号）  

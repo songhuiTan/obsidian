@@ -1,9 +1,11 @@
 ---
+type: note
 title: "[开源]基于 DeepSeek Harness/DSH 构建的可私有化部署企业 Agent 平台"
 source: "IT运维技术圈（作者：静静和小沐沐）"
 source_url: "https://mp.weixin.qq.com/s/4l5lCdoAvHX-xXPLKqHVkw"
 date: "2026-09-15"
 tags: [MOVO, DeepSeek-Harness, 企业Agent平台, 私有化部署, Skill治理, MCP, RAG, 多租户, 开源]
+related: ["2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工"]
 ---
 
 # MOVO：基于 DeepSeek Harness 的可私有化部署企业 Agent 平台
@@ -94,3 +96,7 @@ Python 72.1% / Vue 17.8% / TypeScript 7.4%。架构：用户工作空间与管�
 
 - 2026-09-16 归档（Firecrawl 抓取公众号原文 + GitHub 仓库实时数据）
 - 2026-12-09 数据复核：star 42→833，修正成熟度判断，补入团队官方架构篇互链
+
+## 相关归档
+
+- [[2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工]] —— **同赛道不同实现**：Weftrix（suwtyunwei/Weftrix，Apache-2.0）同样以 DSH 为执行引擎、在其上补企业应用层，但仓库与出发点不同，与 MOVO（himovo/movo）互不为分支。

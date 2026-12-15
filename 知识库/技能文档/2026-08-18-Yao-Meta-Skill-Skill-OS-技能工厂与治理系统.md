@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Yao Meta Skill：Skill OS——可复用 Agent Skill 的工程、评估、治理与可移植系统"
 source: "yaojingang (GitHub)"
 source_url: "https://github.com/yaojingang/yao-meta-skill"

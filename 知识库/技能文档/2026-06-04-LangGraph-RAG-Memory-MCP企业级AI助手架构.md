@@ -1,4 +1,5 @@
 ---
+type: concept
 title: LangGraph + RAG + Memory + MCP 企业级 AI 助手架构
 author: 技术自由圈
 source: "https://mp.weixin.qq.com/s/IxMH4KZbS63suk18bjHTRg"

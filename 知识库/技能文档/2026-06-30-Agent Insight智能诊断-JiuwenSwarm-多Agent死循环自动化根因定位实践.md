@@ -1,4 +1,5 @@
 ---
+type: note
 title: "Agent Insight智能诊断 × JiuwenSwarm：多Agent死循环的自动化根因定位实践"
 author: "Leon, spaklezfl (Agentic AI研习社)"
 source_url: "https://mp.weixin.qq.com/s/l_HXitfe1eq5_9A0d4h9jQ"

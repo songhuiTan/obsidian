@@ -1,5 +1,10 @@
 ---
+type: comparison
+title: "OpenMausBot：一个人拥有一整支 AI 团队"
+date: "2026-09-11"
 tags: [AI, OpenMausBot, 多Agent, Grok平替, 聊天式Agent, Claude, Codex, 视频归档]
+source: "猴子AI笔记·GitHub案例分享 第57集"
+source_url: "https://www.douyin.com/video/7684123584347884851"
 ---
 
 # OpenMausBot：一个人拥有一整支 AI 团队

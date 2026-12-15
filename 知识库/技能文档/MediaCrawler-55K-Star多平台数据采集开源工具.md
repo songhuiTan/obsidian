@@ -1,10 +1,22 @@
 ---
+type: tutorial
+title: "MediaCrawler：55K Star 多平台数据采集开源工具"
 source: 微信公众号
 author: 拾码备忘录
 account: 拾码备忘录
 date: 2026-07-06
 url: https://mp.weixin.qq.com/s/0nWthyouIE56WHwBFR284A
-tags: MediaCrawler, 数据采集, 爬虫, 小红书, 抖音, B站, 微博, 开源工具, Playwright
+tags:
+  - MediaCrawler
+  - 数据采集
+  - 爬虫
+  - 小红书
+  - 抖音
+  - B站
+  - 微博
+  - 开源工具
+  - Playwright
+source_url: "https://mp.weixin.qq.com/s/0nWthyouIE56WHwBFR284A"
 ---
 
 # MediaCrawler：55K Star 多平台数据采集开源工具

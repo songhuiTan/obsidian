@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "两个skills把产品经理从PRD中解脱出来"
 author: "张佳 / 喜新"
 date: "2026-07-03"

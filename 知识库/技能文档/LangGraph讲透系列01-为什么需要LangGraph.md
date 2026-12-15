@@ -1,10 +1,16 @@
 ---
+type: concept
 source: 微信公众号
 title: 讲透 LangGraph：从状态图到 Agent 工程化 01｜为什么需要 LangGraph：Agent 复杂之后，链式调用不够用了
 author: 张龙埋怨 / 小张学AI Agent
 date: 2026-07-07
 category: AI Agent 框架与工程化
-tags: LangGraph, StateGraph, Agent, Pregel, 状态图
+tags:
+  - LangGraph
+  - StateGraph
+  - Agent
+  - Pregel
+  - 状态图
 link: https://mp.weixin.qq.com/s/2syNP12IbRJrsS5IeiJKrA
 status: 已归档
 ---

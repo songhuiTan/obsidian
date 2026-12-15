@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "历时3个月，终于开源！基于Karpathy LLM-Wiki，我打造了一款会思考、探索、规划、生长的知识铸造平台"
 source: "是sudden哦（sudden的AI日常）"
 source_url: "https://mp.weixin.qq.com/s/tIZkeDPUx-pq7NCfKweJAg"
@@ -54,7 +55,7 @@ tags: [MindForge, LLM-Wiki, 知识库, 知识图谱, HITL, Karpathy, 开源, RAG
 - 有价值的建议一键生成研究计划；探索历史自动保存可回溯
 
 ### 🕸️ 知识图谱
-- 页面间 [[slug]] 双向链接，形成可导航、可溯源的知识网络
+- 页面间 `[[slug]]` 双向链接，形成可导航、可溯源的知识网络
 - 图谱视图：缩放、悬停高亮关联节点、点击跳转、关键词筛选（匹配节点+一度邻居）
 - 单页图谱视角：聚焦某个知识节点的全部关联
 - **关联查询纯本地计算，零 LLM 调用，秒开**
@@ -96,7 +97,7 @@ tags: [MindForge, LLM-Wiki, 知识库, 知识图谱, HITL, Karpathy, 开源, RAG
 |---|---|---|---|
 | 思想源头 | Karpathy LLM-Wiki | 三代演进（RAG→LLM Wiki→GBrain） | 用户自建体系 |
 | 知识结构 | 结构化 Wiki 页（摘要+方法+事实+来源） | 结论摘要+时间线 Markdown | Markdown wiki |
-| 图谱 | [[slug]] 双向链接 + 图谱视图（零 LLM） | 向量+图谱混合检索 | wikilink |
+| 图谱 | `[[slug]]` 双向链接 + 图谱视图（零 LLM） | 向量+图谱混合检索 | wikilink |
 | 体检/Lint | ✅ 健康度评分+一键修复 | ✅ 健康检查（orphans/stale/backlinks） | 手动维护 |
 | 摄入 | 两阶段（先规划人确认） | capture/ingest skill | kb-archive-article |
 | 探索 | 三栏缺口分析+一键研究计划 | gap analysis | - |

@@ -1,8 +1,16 @@
 ---
+type: concept
 title: Fable 5 下架，但它的工作流被 Codex 继承下来了！
 author: 字节笔记本
 date: "2026-06-17"
 source: "https://mp.weixin.qq.com/s/mPjX_NL4Pb-jiNQX2FW1RA"
+tags:
+  - Codex
+  - 工作流
+  - Skill
+  - 测试
+  - 截图
+  - 提示词
 ---
 
 # Fable 5 下架，但它的工作流被 Codex 继承下来了！

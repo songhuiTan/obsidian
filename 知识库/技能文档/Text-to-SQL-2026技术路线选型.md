@@ -1,10 +1,22 @@
 ---
+type: concept
+title: "Text-to-SQL 2026 技术路线选型"
 source: 微信公众号
 author: Bruce炳叔
 account: 炳叔看数据
 date: 2026-06-20 09:12
 url: https://mp.weixin.qq.com/s/KlNflz2OSpnDnqacwAZ1kQ
-tags: Text-to-SQL, NL2SQL, 语义层, BIRD榜单, dbt, Agentar SQL, 数据治理, 指标平台
+tags:
+  - Text-to-SQL
+  - NL2SQL
+  - 语义层
+  - BIRD榜单
+  - dbt
+  - Agentar SQL
+  - 数据治理
+  - 指标平台
+source_url: "https://mp.weixin.qq.com/s/KlNflz2OSpnDnqacwAZ1kQ"
+related: ['技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab.md']
 ---
 
 # Text-to-SQL 2026 技术路线选型
@@ -124,3 +136,7 @@ dbt Labs 的测试给了一个很清晰的信号：**同样的模型，加一层
 > 别急着追 BIRD 分数，先回头看看你的指标字典够不够清晰。那才是起点。
 
 **数据来源：** 蚂蚁数科 Agentar SQL 开源公告、dbt Labs 2026 语义层基准测试、TokenMix AI-Powered SQL 2026、BIRD-SQL 官方榜单、Gemini-SQL2 发布
+
+## 相关归档
+
+- [[技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab]] — 人大 EvoOntology 的 BIRD EX 72.4 正可与本篇四条技术路线（宽表 NL2SQL / ChatBI / 指标平台 / 本体神经网络）对照，理解"为何加一层语义能拉分"

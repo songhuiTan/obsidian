@@ -1,3 +1,17 @@
+---
+type: concept
+title: "AgentScope 2.0 深度解读：从架构原理到多智能体协作的生产级 Agent 框架"
+date: "2026-06-09"
+tags:
+  - AgentScope
+  - 架构
+  - 智能体
+  - 多智能体
+  - Hook
+  - 设计
+source: "公众号 · 雪花小神龙"
+source_url: "https://mp.weixin.qq.com/s/Un7JO9LRp_4edVDl0zGwmw"
+---
 # AgentScope 2.0 深度解读：从架构原理到多智能体协作的生产级 Agent 框架
 
 > **来源**：微信公众号「雪花小神龙」(AI技术前线)

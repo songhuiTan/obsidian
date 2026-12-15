@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "Pi Package 生态入门——从安装到社区精选 | Pi SDK 系列第 14 篇"
+date: "2026-07-06"
+tags:
+  - 搜索
+  - Prompt
+  - context-mode
+  - 效率工具
+  - Ollama
+  - 记忆
+source: "mijack / 麦坊（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/HnoPFD-HWKG5MKcvoLR0TQ"
+---
 # Pi Package 生态入门——从安装到社区精选 | Pi SDK 系列第 14 篇
 
 > **来源**：mijack / 麦坊（微信公众号）

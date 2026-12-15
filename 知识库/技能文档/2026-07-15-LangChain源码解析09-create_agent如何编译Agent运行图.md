@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "LangChain源码解析09：create_agent如何编译Agent运行图"
 source: "小张学AI Agent"
 source_url: "https://mp.weixin.qq.com/s/ViJHuCa32_AUGYn4yNKLDQ"

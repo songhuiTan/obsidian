@@ -1,3 +1,17 @@
+---
+type: concept
+title: "AI兵器谱第47期：ADK Python（Google Agent 开发套件）"
+date: "2026-08-01"
+tags:
+  - AI
+  - adk
+  - Agent
+  - Google
+  - 视频归档
+  - Python
+source: "AI架构前哨"
+source_url: "https://www.douyin.com/video/7668851750450908450"
+---
 # AI兵器谱第47期：ADK Python（Google Agent 开发套件）
 
 > 来源：AI架构前哨｜抖音 2026-08-01

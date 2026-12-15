@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "告别监控拼凑！AIOps 时代，开源神器 DataBuff 一站式智能搞定指标、链路与日志"
 source: "埃里克森 / 白聊科技"
 source_url: "https://mp.weixin.qq.com/s/AhqU67HQeiJTuAGweViGRw"

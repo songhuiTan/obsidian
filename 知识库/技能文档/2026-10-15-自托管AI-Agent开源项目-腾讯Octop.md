@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "给大家推荐一个自托管的 AI Agent开源项目（Octop）"
 source: "冰河技术（作者：冰河）"
 source_url: "https://mp.weixin.qq.com/s/y3f0gY60M0eObcVR3OmTug"

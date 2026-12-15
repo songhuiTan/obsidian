@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "PilotDeck：一个人指挥一支智能体军队"
+date: "2026-07-13"
+tags:
+  - 记忆
+  - 智能体
+  - Memory
+  - 实测
+  - 设计
+  - 翻译
+source: "公众号 · 逛逛GitHub"
+source_url: "https://mp.weixin.qq.com/s/qB7HrueopHhwbXv1L4EKMQ"
+---
 # PilotDeck：一个人指挥一支智能体军队
 
 > 作者：逛逛

@@ -1,10 +1,20 @@
 ---
+type: comparison
+title: "LangGraph vs DeepAgents vs Hermes：三大Agent框架核心源码拆解分析"
 source: 微信公众号
 author: 因吹斯听-路路
 account: 因吹斯听-路路
 date: 2026-06-24 09:02
 url: https://mp.weixin.qq.com/s/v1xZjJ6U5Z6_psDrHUgLSA
-tags: LangGraph, DeepAgents, Hermes Agent, Agent框架, 多Agent编排, 源码分析, 框架对比
+tags:
+  - LangGraph
+  - DeepAgents
+  - Hermes Agent
+  - Agent框架
+  - 多Agent编排
+  - 源码分析
+  - 框架对比
+source_url: "https://mp.weixin.qq.com/s/v1xZjJ6U5Z6_psDrHUgLSA"
 ---
 
 # LangGraph vs DeepAgents vs Hermes：三大Agent框架核心源码拆解分析

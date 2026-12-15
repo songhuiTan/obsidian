@@ -1,9 +1,12 @@
 ---
+type: concept
 title: "把Harness拆成插件，美团×中科大PluginRSI实现Agent分块式自进化"
 source: "模智空间（作者：小智）"
 source_url: "https://mp.weixin.qq.com/s/jtUa1vOQ55cd6WAEDQ4oSg"
 date: "2026-11-03"
 tags: [Harness自进化, 插件化, RSI, SWE-bench, Agent架构, 美团, 中科大]
+related:
+  - "[[2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰]]"
 ---
 
 # 把 Harness 拆成插件，美团×中科大 PluginRSI 实现 Agent 分块式自进化
@@ -173,3 +176,7 @@ Hermes 的 skill 体系已经是插件化架构（每个 skill 独立、有标�
 - 图片核对：8 张内容图经读图确认为架构图/流程图，论文原表（img_008）已转录为 Markdown 表格
 - **论文地址 `arxiv.org/pdf/2609.32423` 为文章口径，未独立核实**；GitHub 仓库文中未给出，未做 star 实测
 - 数字口径说明：正文表格取自文章中所附论文原表（img_008），与文章叙述的 69%/63%、65%/55% 一致，故按原表呈现
+
+## 相关归档
+
+- [[2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰]]：Agnes Harness 的产品化 RSI——回溯事件账本、验证后沉淀 Skills/Playbook。与本篇 PluginRSI「把改动做成可验证插件」是同一机制（RSI）的两种实现，可对照阅读。

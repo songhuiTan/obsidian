@@ -1,9 +1,12 @@
 ---
+type: note
 title: "SAG+LLM WIKI：我将称之为最强知识库！"
 author: "隐曜yinyo杂货铺"
 source_url: "https://mp.weixin.qq.com/s/cpv8FOCZ02UhiMuyyu3EkA"
 date: "2026-06-30"
 tags: [SAG, LLM Wiki, 知识库, RAG, GraphRAG, 组织记忆, 企业知识管理, SQL-RAG, 多跳检索, Karpathy]
+related:
+  - 技能文档/2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse.md
 ---
 
 # SAG+LLM WIKI：我将称之为最强知识库！
@@ -117,3 +120,7 @@ Karpathy 于 2026-04-04 发布 LLM Wiki gist。核心想法：**不要只让大�
 - SAG 论文：Yuchao Wu 等，《SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges》，arXiv:2606.15971，2026-06-14. [https://arxiv.org/abs/2606.15971](https://arxiv.org/abs/2606.15971)
 - Karpathy LLM Wiki gist：`llm-wiki.md`，2026-04-04. [https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 - nashsu/llm_wiki 项目：[https://github.com/nashsu/llm_wiki](https://github.com/nashsu/llm_wiki)
+
+## 相关归档
+
+- [[2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse]]——回答"个人本地底座三层职责怎么分、怎么按阶段落地"；本篇回答"企业级检索能力如何从 RAG 进化到 GraphRAG / SAG"，二者分别对应下层本地架构与上层检索能力。

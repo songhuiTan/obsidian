@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "RAG的后半程：RAG负责知道，ANYTHING2SKILL负责做到，帮Agent把知识变成能力"
 source: "Agentic AI研习社"
 source_url: "https://mp.weixin.qq.com/s/AXv-DBxRNJfzOtNY1-BtgA"

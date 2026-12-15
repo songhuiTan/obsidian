@@ -1,3 +1,14 @@
+---
+type: tutorial
+title: "Agent Reach - 微信公众号访问方法"
+tags:
+  - 微信
+  - MCP
+  - 标题
+  - CLI
+  - markdown
+  - Python
+---
 # Agent Reach - 微信公众号访问方法
 
 ## 概述

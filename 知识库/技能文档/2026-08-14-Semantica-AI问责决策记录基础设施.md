@@ -1,3 +1,17 @@
+---
+type: note
+title: "登顶 GitHub Trending！可以向 AI 查账、问责的开源神器 Semantica"
+date: "2026-08-14"
+tags:
+  - AI
+  - 知识图谱
+  - 审计
+  - MCP
+  - Codex
+  - 开源
+source: "丛林｜极客之家"
+source_url: "https://mp.weixin.qq.com/s/jEGj7JWKyeYUv7M9v0m5Lg"
+---
 # 登顶 GitHub Trending！可以向 AI 查账、问责的开源神器 Semantica
 
 > 来源：丛林｜极客之家 2026-08-14

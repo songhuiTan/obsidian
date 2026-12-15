@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Raven：一个入口管所有 Agent，自称 Harness of Harnesses"
 source: "抖音 @哈工大AI 工程师 Peter · 第231集"
 source_url: "https://v.douyin.com/kGcpGYpSyJA/"
@@ -7,6 +8,8 @@ date: "2026-10-22"
 publish_date: "2026-10-22 19:30"
 tags: [Raven, EverMind, Harness, 多Agent编排, DAG, RSI, 递归自我改进, EverOS]
 aliases: [Raven, Harness of Harnesses, EverMind Raven]
+related:
+  - "[[2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰]]"
 ---
 
 # Raven：一个入口管所有 Agent，自称 Harness of Harnesses
@@ -270,3 +273,7 @@ Raven 的解法是论文里那句关键设计：**评估标准不可修改**（"
 - **配图**：无。抖音视频无法直接下载帧，未创建 assets 目录
 - **核对结论**：**0.923 属实 / 0.776 归属无法确认 / 0.524 论文中不存在**
 - **同批归档**：Quarkus、AutoResearch、Orca、zg
+
+## 相关归档
+
+- [[2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰]]：同为 Harness 层框架。本篇 Raven 做「Harness 的 Harness」调度多个 Agent；那篇 Agnes Harness 面向 FDE 做单体运行/扩展底座，重点在双系统决策与 MHS 设备连接。

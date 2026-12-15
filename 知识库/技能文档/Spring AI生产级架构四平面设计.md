@@ -1,10 +1,21 @@
 ---
+type: tutorial
+title: "Spring AI 生产级进阶实战：RAG、Tool Calling、流式会话与多模型路由的架构闭环"
 source: 微信公众号
 author: 银河技术
 account: Ray的银河技术
 date: 2026-07-06 20:58
 url: https://mp.weixin.qq.com/s/VC6wauCvZwBgZuKXd68Z4Q
-tags: Spring AI, 生产架构, RAG, Tool Calling, 多模型路由, AI Gateway, 电商客服, 工程治理
+tags:
+  - Spring AI
+  - 生产架构
+  - RAG
+  - Tool Calling
+  - 多模型路由
+  - AI Gateway
+  - 电商客服
+  - 工程治理
+source_url: "https://mp.weixin.qq.com/s/VC6wauCvZwBgZuKXd68Z4Q"
 ---
 
 # Spring AI 生产级进阶实战：RAG、Tool Calling、流式会话与多模型路由的架构闭环

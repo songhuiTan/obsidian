@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "用 REA 让 Claude 逆向分析应用：从 Electron Bundle 到 Native Binary 的完整设置指南"
 source: "AI研究生 / AI大模型观察站"
 source_url: "https://mp.weixin.qq.com/s/huJwYeJQFmiOWTDHrytuiQ"

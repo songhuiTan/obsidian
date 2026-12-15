@@ -1,8 +1,16 @@
 ---
+type: tutorial
 title: LangGraph Academy学习笔记：从Prompt工程到Agent工程
 author: 士心亮途
 date: "2026-06-14"
 source: "https://mp.weixin.qq.com/s/ZZ_fMmP9wwvCjdhDH66a2w"
+tags:
+  - LangGraph
+  - ReAct
+  - Memory
+  - Prompt
+  - checkpoint
+  - Loop
 ---
 
 # LangGraph Academy学习笔记：从Prompt工程到Agent工程

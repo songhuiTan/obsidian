@@ -1,4 +1,5 @@
 ---
+type: note
 title: "一个任务一个 worktree，多个 agent 同时跑，10 万 Star 的 Orca 把这个事情做到了极致"
 source: "老码小张"
 source_url: "https://mp.weixin.qq.com/s/1SqAq7edhJW4YSn1TfmXGw"
@@ -226,6 +227,10 @@ relay 不要求手机和桌面互相暴露端口：两边都向 **relay cell** �
 3. **进程层被五个运行环境复用** —— `process-host` 不依赖 Electron，被桌面/headless/CLI/SSH/daemon 共用，代码路径不分叉。这是"多形态一内核"的标准做法。
 
 **不必迁移的**：Electron + xterm.js + WebGL 这套渲染栈。Hermes 是终端/IM 形态，不需要图形终端。
+
+## 相关归档
+
+- [[2026-12-11-Orca保姆级实战手册-多Agent编排与Bot团队-大头兵]] —— 同对象的**操作手册**（飞书文档，抖音 AI大头兵）：5 种 `/orchestration` 编排模式完整指令库 + Bot 团队搭建提示词（程序员 3 Bot / 自媒体 3 Bot）+ 新手 6 步上手清单。本篇讲「它为什么这么设计」，那篇讲「怎么用它」。
 
 ## 归档日志
 

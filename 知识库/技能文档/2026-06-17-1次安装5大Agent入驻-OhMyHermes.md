@@ -1,8 +1,16 @@
 ---
+type: tutorial
 title: 1次安装，5大Agent入驻！这个神器让AI化身全栈开发团队
 author: 知识发电机
 date: "2026-06-17"
 source: "https://mp.weixin.qq.com/s/V8SJYylzHFZu2PAo5FphqA"
+tags:
+  - 部署
+  - Hermes
+  - 全栈开发
+  - GitHub
+  - 运维
+  - Skills
 ---
 
 # 1次安装，5大Agent入驻！这个神器让AI化身全栈开发团队

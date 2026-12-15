@@ -1,4 +1,5 @@
 ---
+type: note
 title: "从OpenSpec到AIDLC，我是如何提升团队AI代码质量的"
 source: "骞先生 · Data Leads Future"
 source_url: "https://mp.weixin.qq.com/s/Rfn50Y62m_SgRZqErrp1Vw"

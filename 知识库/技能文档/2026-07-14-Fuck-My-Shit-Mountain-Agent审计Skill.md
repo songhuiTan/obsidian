@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "Fuck My Shit Mountain：专治「项目能跑，但总觉得屎山里埋了东西」"
+date: "2026-07-14"
+tags:
+  - 审计
+  - 测试
+  - Skill
+  - markdown
+  - GitHub开源
+  - gemini
+source: "Github开源项目（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/yodRO-EoL2VbgxnCNdwORA"
+---
 # Fuck My Shit Mountain：专治「项目能跑，但总觉得屎山里埋了东西」
 
 > 来源：Github开源项目（微信公众号）

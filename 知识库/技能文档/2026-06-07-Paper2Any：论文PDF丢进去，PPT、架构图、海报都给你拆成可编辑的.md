@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Paper2Any：论文 PDF 丢进去，PPT、架构图、海报都给你拆成可编辑的"
 author: Github开源项目
 date: "2026-06-07"

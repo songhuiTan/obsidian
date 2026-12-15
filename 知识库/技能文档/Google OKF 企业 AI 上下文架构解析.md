@@ -1,8 +1,17 @@
 ---
+type: concept
+title: "从 Vector Retrieval 到 Knowledge Graph：Google OKF 的企业 AI 上下文架构解析"
 source: "AI研究生 / AI大模型观察站"
 url: "https://mp.weixin.qq.com/s/GwuOid_f1VZeocn8SWWLzg"
 date: 2026-07-13
-tags: OKF, Knowledge Graph, RAG, Google, AI上下文, 企业架构
+tags:
+  - OKF
+  - Knowledge Graph
+  - RAG
+  - Google
+  - AI上下文
+  - 企业架构
+source_url: "https://mp.weixin.qq.com/s/GwuOid_f1VZeocn8SWWLzg"
 ---
 
 # 从 Vector Retrieval 到 Knowledge Graph：Google OKF 的企业 AI 上下文架构解析

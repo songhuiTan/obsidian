@@ -1,4 +1,5 @@
 ---
+type: note
 title: "为什么选择 LangGraph？"
 source: "大白话讲AI"
 source_url: "https://mp.weixin.qq.com/s/vKviHyRIwILbmUaNKlICPg"

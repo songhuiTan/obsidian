@@ -1,4 +1,5 @@
 ---
+date: "2026-12-10"
 type: note
 title: 拆开桌面 Agent 的黑盒：Harness、专家团、连接器与「大肥鱼」架构拆解
 author: 得闲发财

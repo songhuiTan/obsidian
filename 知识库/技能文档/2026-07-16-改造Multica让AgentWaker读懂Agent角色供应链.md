@@ -1,4 +1,5 @@
 ---
+type: note
 title: "我为什么改造Multica让它读懂AgentWaker"
 source: "code2rich"
 source_url: "https://mp.weixin.qq.com/s/8BIwK9If5nBJwEtEbLNE3w"

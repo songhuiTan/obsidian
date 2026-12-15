@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "新手也能手搓一个手机上真正可用的工作台？电脑端+手机端+平板端三端共用 · Step Code + Step Page 使用体验"
 source: "李君陌（抖音，Hermes&DSH 实战入门 第14集）"
 source_url: "https://v.douyin.com/TQDrmzeCIgk/"

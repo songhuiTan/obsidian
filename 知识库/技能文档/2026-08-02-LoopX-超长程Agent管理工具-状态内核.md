@@ -1,3 +1,17 @@
+---
+type: concept
+title: "LoopX：超长程 Agent 管理工具（loop engineering 状态内核）"
+date: "2026-08-02"
+tags:
+  - AI
+  - Loop Engineering
+  - 状态管理
+  - 字节跳动
+  - 开源
+  - Loop
+source: "字节笔记本"
+source_url: "https://mp.weixin.qq.com/s/QzdJveG6rAmr2Jpp3uZKuQ"
+---
 # LoopX：超长程 Agent 管理工具（loop engineering 状态内核）
 
 > 来源：字节笔记本｜公众号 2026-08-02

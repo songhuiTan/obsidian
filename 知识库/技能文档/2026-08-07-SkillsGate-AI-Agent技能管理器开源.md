@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "AI Agent 技能不用再手动装了！SkillsGate 开源技能管理器"
+date: "2026-08-07"
+tags:
+  - Skills
+  - Agent
+  - 开源
+  - Claude Code
+  - Codex
+  - 技能
+source: "开源星探"
+source_url: "https://mp.weixin.qq.com/s/qNJBCt9evmP9SFR7m15Cag"
+---
 # AI Agent 技能不用再手动装了！SkillsGate 开源技能管理器
 
 > 来源：开源星探 2026-08-07

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "OpenHands 源码解析（一）：那个最火的开源 AI 程序员，正在「拆掉」自己"
 author: "zhanglongyanmany (小张学AI Agent)"
 source_url: "https://mp.weixin.qq.com/s/2alDVCA3VVb5n3ghpfqwDw"

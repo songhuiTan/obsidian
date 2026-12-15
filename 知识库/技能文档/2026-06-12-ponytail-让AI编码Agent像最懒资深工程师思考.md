@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Ponytail：让AI编码Agent像最懒资深工程师一样思考"
 source: "Dietrich Gebert"
 source_url: "https://github.com/DietrichGebert/ponytail"

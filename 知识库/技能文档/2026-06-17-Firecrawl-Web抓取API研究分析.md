@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Firecrawl 深度研究：Web 数据抓取 API 及 Agent 集成分析"
 source: "GitHub"
 source_url: "https://github.com/firecrawl/firecrawl"

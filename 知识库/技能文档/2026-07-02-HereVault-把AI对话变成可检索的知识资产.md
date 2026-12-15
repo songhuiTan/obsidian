@@ -1,3 +1,16 @@
+---
+type: concept
+title: "HereVault：把 AI 对话变成可检索的知识资产"
+date: "2026-06-08"
+tags:
+  - 检索
+  - 记忆
+  - markdown
+  - BM25
+  - Obsidian
+  - 量化
+source: "公众号 · 浴霸兄"
+---
 # HereVault：把 AI 对话变成可检索的知识资产
 
 > 来源：公众号「浴霸兄」（作者：浴霸兄）

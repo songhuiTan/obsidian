@@ -1,3 +1,17 @@
+---
+type: note
+title: "又一个神级开源工具！用 Obsidian + Claude 整了个 AI 记忆外挂"
+date: "2026-07-04"
+tags:
+  - Claude
+  - Obsidian
+  - 记忆
+  - Claude Code
+  - 知识图谱
+  - 可视化
+source: "极客之家（小黑）"
+source_url: "https://mp.weixin.qq.com/s/75pT77D5rn4J_HeYeQGkfw"
+---
 # 又一个神级开源工具！用 Obsidian + Claude 整了个 AI 记忆外挂
 
 > **来源**：极客之家（小黑）  

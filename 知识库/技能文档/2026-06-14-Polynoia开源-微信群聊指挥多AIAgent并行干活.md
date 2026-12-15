@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Polynoia开源：微信群聊指挥多AI Agent并行干活！5+1状态机+12+Artifacts一码三端深度解析"
 source: "如此才是"
 source_url: "https://mp.weixin.qq.com/s/nDf89WBq3yug850oXh-f9Q"

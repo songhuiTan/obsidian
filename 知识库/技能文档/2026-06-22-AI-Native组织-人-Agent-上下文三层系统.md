@@ -1,3 +1,20 @@
+---
+type: comparison
+title: "60 分钟，成为 AI Native 组织：人、Agent 与上下文三层系统"
+date: "2026-06-21"
+related:
+  - 技能文档/2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse.md
+tags:
+  - Skill
+  - markdown
+  - InfoFlow
+  - Eval
+  - 原型
+  - 测试
+source: "公众号 · AI 启蒙小伙伴"
+source_url: "https://mp.weixin.qq.com/s/me57WtxigTxFaMM8mL5tjQ"
+---
+
 # 60 分钟，成为 AI Native 组织：人、Agent 与上下文三层系统
 
 > **来源：** 公众号「AI 启蒙小伙伴」@邵猛
@@ -166,3 +183,7 @@ Experience → Capture 这一环必须有人把关，否则错误 context 会污
 ## 归档日志
 
 - 2026-06-22 归档
+
+## 相关归档
+
+- [[2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse]]——组织管理视角讲"人、Agent、上下文"如何分工；该篇是单人系统的工程实现（InfoFlow 表结构、Context Hub 目录与权限代码），可视为其 context layer 的个人落地版。

@@ -1,3 +1,17 @@
+---
+type: concept
+title: "gimi-illustration：把\"文章配图\"做成 AI Agent Skill，让个人 IP 拥有\"视觉记忆\""
+date: "2026-07-23"
+tags:
+  - AI
+  - Skill
+  - 配图
+  - 记忆
+  - Prompt
+  - 生图
+source: "Code2Rich"
+source_url: "https://mp.weixin.qq.com/s/IvND7bIKFiL1EZO-snsDrQ"
+---
 # gimi-illustration：把"文章配图"做成 AI Agent Skill，让个人 IP 拥有"视觉记忆"
 
 > 来源：Code2Rich｜公众号 2026-07-23

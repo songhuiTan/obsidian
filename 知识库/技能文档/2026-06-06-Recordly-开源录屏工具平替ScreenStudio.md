@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Recordly：这个开源录屏工具，有点像 ScreenStudio 的平替路子"
 source: "硬核架构师"
 source_url: "https://mp.weixin.qq.com/s/bfuFhhifphfhye_jNHsA-Q"

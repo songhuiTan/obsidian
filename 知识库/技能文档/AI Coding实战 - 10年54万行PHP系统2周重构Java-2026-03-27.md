@@ -1,4 +1,6 @@
 ---
+type: tutorial
+date: "2026-03-27"
 title: AI Coding 实战：10年祖传系统，54万行代码，2周重构结束
 source: https://www.cnblogs.com/yexiaochai/p/19772177
 author: 叶小钗

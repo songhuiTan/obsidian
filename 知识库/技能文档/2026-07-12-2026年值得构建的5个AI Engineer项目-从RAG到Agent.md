@@ -1,3 +1,17 @@
+---
+type: note
+title: "2026 年值得构建的 5 个 AI Engineer 项目：从 RAG 到 Agent 的生产级实践"
+date: "2026-07-12"
+tags:
+  - RAG
+  - 生产级
+  - OpenAI
+  - ReAct
+  - Prompt
+  - Workflow
+source: "公众号 · AI大模型观察站"
+source_url: "https://mp.weixin.qq.com/s/iDpaFNXEOZqwJ9PVpMEivQ"
+---
 # 2026 年值得构建的 5 个 AI Engineer 项目：从 RAG 到 Agent 的生产级实践
 
 > 作者：AI研究生

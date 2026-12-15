@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "从 Vibe Coding 到 Harness——一套大仓 AI 工程化实战"
+date: "2026-07-06"
+tags:
+  - 测试
+  - Harness
+  - 代码审查
+  - vibe coding
+  - 工程化
+  - 前端
+source: "腾讯技术工程（fitchzheng、leoshli）"
+source_url: "https://mp.weixin.qq.com/s/LGo7daiYYRf1r_YY3r-cXw"
+---
 # 从 Vibe Coding 到 Harness——一套大仓 AI 工程化实战
 
 > **来源**：腾讯技术工程（fitchzheng、leoshli）

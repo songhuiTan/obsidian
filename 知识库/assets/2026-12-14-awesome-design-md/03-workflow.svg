@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0b1220"/>
+  <text x="60" y="72" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">两步用起来 + 一个复古彩蛋</text>
+  <text x="60" y="108" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#94a3b8">“当成设计参考库：先挑一套接近目标产品的视觉语言，再让工具按规范生成，后面自己微调。”</text>
+
+  <g font-family="Helvetica, Arial, sans-serif">
+    <circle cx="110" cy="210" r="34" fill="#38bdf8"/>
+    <text x="110" y="220" text-anchor="middle" font-size="30" font-weight="700" fill="#0b1220">1</text>
+    <text x="170" y="200" font-size="24" font-weight="700" fill="#f8fafc">复制某个站点的 DESIGN.md</text>
+    <text x="170" y="232" font-size="17" fill="#cbd5e1">放到项目根目录。README 原话：Copy a site's DESIGN.md into your project root.</text>
+
+    <circle cx="110" cy="330" r="34" fill="#a78bfa"/>
+    <text x="110" y="340" text-anchor="middle" font-size="30" font-weight="700" fill="#0b1220">2</text>
+    <text x="170" y="320" font-size="24" font-weight="700" fill="#f8fafc">告诉 AI agent 用它</text>
+    <text x="170" y="352" font-size="17" fill="#cbd5e1">“按这份设计规范生成页面” / “build me a page that looks like this”</text>
+
+    <circle cx="110" cy="450" r="34" fill="#34d399"/>
+    <text x="110" y="460" text-anchor="middle" font-size="30" font-weight="700" fill="#0b1220">3</text>
+    <text x="170" y="440" font-size="24" font-weight="700" fill="#f8fafc">自己微调</text>
+    <text x="170" y="472" font-size="17" fill="#cbd5e1">实际效果受模型能力、前端组件、图片素材、项目原有 CSS 影响；复杂交互与响应式细节仍需人收尾。</text>
+  </g>
+
+  <rect x="640" y="170" width="500" height="240" rx="16" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="670" y="214" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#fbbf24">Retro Web · DESIGN.md Nostalgia</text>
+  <text x="670" y="252" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#e2e8f0">“A Saturday series — DESIGN.md files</text>
+  <text x="670" y="276" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#e2e8f0">extracted from the web of the 1990s.”</text>
+  <text x="670" y="316" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#cbd5e1">Dell (1996)：黑框页面、色块“缎带卡片”、</text>
+  <text x="670" y="340" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#cbd5e1">Helvetica-Black 标题 + Times 正文、GIF 贴纸</text>
+  <text x="670" y="374" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#cbd5e1">Nintendo.com (2001)：Y2K 拉丝金属面板、</text>
+  <text x="670" y="398" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#cbd5e1">琥珀色导航、像素马里奥欢迎气泡</text>
+
+  <rect x="60" y="560" width="1080" height="90" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="90" y="596" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#f8fafc">每份文件还配 preview.html 与 preview-dark.html：色板、字阶、按钮、卡片的可视目录（亮/暗两版）。</text>
+  <text x="90" y="626" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#64748b">归档整理示意（依据 README 与公众号原文绘制，非原文截图）</text>
+</svg>

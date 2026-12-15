@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "实名感谢这个 30k Star 的项目救我狗命，让我不用自己做 PPT 了。"
+date: "2026-06-21"
+tags:
+  - PPT
+  - NotebookLM
+  - 迭代
+  - MiniMax
+  - 工作流
+  - Harness
+source: "公众号 · why技术"
+source_url: "https://mp.weixin.qq.com/s/rF3rZIB6nXZpHZ5URu2DOw"
+---
 # 实名感谢这个 30k Star 的项目救我狗命，让我不用自己做 PPT 了。
 
 > **来源：** 公众号「why技术」@歪歪

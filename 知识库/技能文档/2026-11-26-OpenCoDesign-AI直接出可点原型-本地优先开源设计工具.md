@@ -16,6 +16,8 @@ tags:
   - Electron
   - DESIGN.md
   - Agentic-Design
+related:
+  - 2026-12-14-awesome-design-md-给AI-Coding装设计规范库-VoltAgent
 ---
 
 # 画原型还要动手？Open CoDesign 让 AI 直接出图
@@ -184,3 +186,7 @@ winget install OpenCoworkAI.OpenCoDesign
 - 查重：`macremote` 无关；`codesign|CoDesign|CoWorkAI` 命中 2 处均为 **`codesign` 命令行**误匹配（wx-cli 笔记的 re-codesign 操作、OpenSpace 笔记），**本对象全库唯一，非重复**
 - 事实核对（`gh api` 实测）：8,262⭐ / 883 forks / 87 issues / TypeScript / MIT / 建库 2026-04-18 / 最后推送 2026-11-27 / **最新 release v0.3.0（文章写 v0.2.0，滞后一版）**
 - 深度来源：除公众号正文外，另读仓库 `README.md`（38 KB），补出 6 项原文未提内容：技能/`DESIGN.md` 两套架构、progressive disclosure 边界、Build-first 规则、Decompose to UI Kit 与 12 项布尔评分表、未代码签名、自陈契约测试的局限
+
+## 相关归档
+
+- [[技能文档/2026-12-14-awesome-design-md-给AI-Coding装设计规范库-VoltAgent|awesome-design-md]] —— **语料层**：现成的、提取自真实网站的设计规范集合。Open CoDesign 是「产出可点原型」的工具层，两者同样使用 DESIGN.md 承载设计规范，但一个是可复用的视觉语料库，一个是本地生成工具，可组合使用（方法 → 语料 → 产物）。

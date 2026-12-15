@@ -1,3 +1,17 @@
+---
+type: concept
+title: "部署了一个开源 AI 安全运营平台：告警自动收敛、LLM 研判、Agent 直接办案"
+date: "2026-08-08"
+tags:
+  - AI
+  - Agent
+  - 开源
+  - LLM
+  - 部署
+  - CLI
+source: "如此才是"
+source_url: "https://mp.weixin.qq.com/s/pTSNZ6PLl_7fgLePYwq2KQ"
+---
 # 部署了一个开源 AI 安全运营平台：告警自动收敛、LLM 研判、Agent 直接办案
 
 > 来源：如此才是 2026-08-08

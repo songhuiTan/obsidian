@@ -1,8 +1,16 @@
 ---
+type: tutorial
 title: RAGFlow 深度解析：企业知识库与 Agent 搭建的最强开源方案
 author: 菁菲乐园
 date: "2026-06-17"
 source: "https://mp.weixin.qq.com/s/A0jMnJW018DzcFNh3YIx8Q"
+tags:
+  - 知识库
+  - Coze
+  - 部署
+  - 检索
+  - Agent Canvas
+  - RAG
 ---
 
 

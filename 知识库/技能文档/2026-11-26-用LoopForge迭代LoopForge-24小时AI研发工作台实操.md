@@ -22,6 +22,8 @@ tags:
   - LoopForge
   - RSI
   - SOP流水线
+related:
+  - 技能文档/2026-12-13-Asterisk-OpenSIPS智能语音系统开发方案-DSH+LoopForge-SIP实验室
 ---
 
 # 用 LoopForge 迭代 LoopForge：24 小时 AI 研发工作台
@@ -440,3 +442,9 @@ LoopForge 的定位很克制：**不重造编程工具**，底层仍然是 CodeB
 
 - **2026-11-26 初版**：归档自「腾讯云开发者」胡丰《用 LoopForge 迭代 LoopForge：24 小时 AI 研发工作台实操》（`R14nVl-BAUJHdPhMOav7Fg`），含查重、`gh api` 核实与 issue 健康度分析。无配图。
 - **2026-11-30 合并**：同一作者（胡丰 / cocofhu）把同文发到「腾讯技术工程」（`sHfW4LA9-z-oCV92-it2yg`），**附录补全 5 个定时任务完整 Prompt 原文**（11-26 版只有引述）。按归档规则判定为**同对象内容重叠 → 合并**：Prompt 全文补入「四·B」章、18 张原版截图入位、事实表加 11-30 复测列、**修正原「issue 无人收敛」误判**（4.9:1 口径问题，详见第三节第 2 条）。未新建重复页面，计数不变。
+
+---
+
+## 相关归档
+
+- [[技能文档/2026-12-13-Asterisk-OpenSIPS智能语音系统开发方案-DSH+LoopForge-SIP实验室|基于 DeepSeek Harness + LoopForge 开发 Asterisk+OpenSIPS 智能语音系统开发方案讨论]]（用 LoopForge + dsh 落地到具体项目的完整研发/交付手册，可与本篇的 SOP 施工步骤对照阅读）

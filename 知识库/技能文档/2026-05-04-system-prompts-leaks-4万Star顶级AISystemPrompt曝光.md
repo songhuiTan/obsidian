@@ -1,3 +1,17 @@
+---
+type: note
+title: "4万Star开源神作曝光顶级AI们的System Prompt！太有意思了～"
+date: "2026-05-04"
+tags:
+  - System Prompt
+  - 提示词
+  - Claude Code
+  - 开源
+  - Skill
+  - Prompt
+source: "袋鼠帝｜袋鼠帝AI客栈"
+source_url: "https://mp.weixin.qq.com/s/jhWn2GROWbiqbhPhACuT-A"
+---
 # 4万Star开源神作曝光顶级AI们的System Prompt！太有意思了～
 
 > 来源：袋鼠帝｜袋鼠帝AI客栈 2026-05-04
@@ -105,7 +119,7 @@ xAI 给 Grok 写了至少 6 种完整角色，每种都有独立行为规范、�
 
 ## 关联阅读
 
-- [[2026-06-20-yao-meta-skill元skill创建框架-从prompt工程到skill工程]] — Skill 工程化方法论
+- [[2026-06-20-yao-meta-skill——元Skill创建框架-从Prompt工程到Skill工程]] — Skill 工程化方法论
 - [[2026-08-05-AI-Engineering-Production-Stack-2026-Claude-Code生产级]] — Claude Code 权限/上下文设计
 - [[2026-07-16-Agent治理-用Hook堵住LLM的偷懒越权与失忆]] — Agent 治理体系
 

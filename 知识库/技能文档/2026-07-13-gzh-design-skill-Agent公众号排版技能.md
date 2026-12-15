@@ -1,3 +1,19 @@
+---
+type: tutorial
+title: "gzh-design-skill：专为 AI Agent 打造的公众号排版技能"
+date: "2026-07-13"
+tags:
+  - Skill
+  - 技能
+  - markdown
+  - AI开源
+  - Claude
+  - 评测
+source: "公众号 · AI开源提效指南"
+source_url: "https://mp.weixin.qq.com/s/FYOMmtcgWpCi1RNeV3DQ3Q"
+related:
+  - 2026-12-14-awesome-design-md-给AI-Coding装设计规范库-VoltAgent
+---
 # gzh-design-skill：专为 AI Agent 打造的公众号排版技能
 
 > 作者：AI开源提效指南
@@ -126,3 +142,7 @@ references/
 - 归档日期：2026-07-13
 - 原文链接：https://mp.weixin.qq.com/s/FYOMmtcgWpCi1RNeV3DQ3Q
 - GitHub：https://github.com/isjiamu/gzh-design-skill
+
+## 相关归档
+
+- [[技能文档/2026-12-14-awesome-design-md-给AI-Coding装设计规范库-VoltAgent|awesome-design-md]] —— 同为「把设计约束写成 Agent 可读文件」，但落点不同：本篇是公众号排版的 Skill，那份是 Web UI 的视觉规范语料库。

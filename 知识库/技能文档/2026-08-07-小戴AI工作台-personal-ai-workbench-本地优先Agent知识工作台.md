@@ -1,3 +1,16 @@
+---
+type: note
+title: "小戴AI工作台（Personal AI Knowledge Workspace）— 本地优先、Agent 可调用的个人知识工作台"
+date: "2026-08-07"
+tags:
+  - AI
+  - Agent
+  - Obsidian
+  - 本地优先
+  - ReAct
+  - 工作台
+source: "GitHub 仓库调研"
+---
 # 小戴AI工作台（Personal AI Knowledge Workspace）— 本地优先、Agent 可调用的个人知识工作台
 
 > 来源：GitHub 仓库调研 2026-08-07

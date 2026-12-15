@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "腾讯内部在用的 AI 协作工具开源了，一条命令同步全组 Skill！"
 source: "芋道源码"
 source_url: "https://mp.weixin.qq.com/s/AYN-Erx47KdIlTb2e8rEcQ"

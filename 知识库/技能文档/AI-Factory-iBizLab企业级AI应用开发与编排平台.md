@@ -1,9 +1,12 @@
 ---
+type: comparison
+title: "AI Factory — 企业级 AI 应用开发与编排平台"
 source: https://mp.weixin.qq.com/s/J5pH0fJslm3DCgMsLcRxfQ
 author: 一飞开源
 date: 2026-06-25 10:10
 archived: 2026-06-25
 tags: [AI Factory, iBizLab, 企业级AI, 多智能体, 零代码, 云边协同, MIT协议, 企业级平台, 归档]
+source_url: "https://gitee.com/ibizlab/aifactory"
 ---
 
 # AI Factory — 企业级 AI 应用开发与编排平台

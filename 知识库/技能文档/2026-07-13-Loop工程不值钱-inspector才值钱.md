@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "Loop 工程不值钱，inspector 才值钱"
+date: "2026-06-19"
+tags:
+  - Loop
+  - 测试
+  - Claude
+  - worktree
+  - Claude Code
+  - Codex
+source: "公众号 · 深度记事"
+source_url: "https://mp.weixin.qq.com/s/ssuB55wItVpey9fLzpBj2A"
+---
 # Loop 工程不值钱，inspector 才值钱
 
 > 作者：Han HELOIR YAN, Ph.D.

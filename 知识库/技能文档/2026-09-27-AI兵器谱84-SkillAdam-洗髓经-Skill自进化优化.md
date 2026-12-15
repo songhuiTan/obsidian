@@ -1,5 +1,10 @@
 ---
+type: concept
+title: "AI兵器谱第84期：SkillAdam（Skill 洗髓经）"
+date: "2026-09-27"
 tags: [AI, SkillAdam, Skill进化, Agent, ClaudeCode, Codex, RUC, 腾讯, 视频归档]
+source: "AI架构前哨"
+source_url: "https://www.douyin.com/video/7690002074473434409"
 ---
 
 # AI兵器谱第84期：SkillAdam（Skill 洗髓经）

@@ -1,5 +1,6 @@
 ---
-title: "给 AI 编程时代的"靠谱乙方"：AWS 开源 AI-DLC，让 AI 编码不再像开盲盒"
+type: note
+title: "给 AI 编程时代的\"靠谱乙方\"：AWS 开源 AI-DLC，让 AI 编码不再像开盲盒"
 source: "AI 效率与文档工坊"
 source_url: "https://mp.weixin.qq.com/s/aBdH6FFEr1SFn00jI9GFxw"
 date: "2026-06-08"

@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "火了！DeepSeek-V4-Pro-0813刚发布3天，就超越Fable5！只需要用一个工具！"
 source: "AI沐（AI海森）· AI工具推荐"
 source_url: "https://mp.weixin.qq.com/s/YBllfAQ0xjD_EPkTpZuYMg"

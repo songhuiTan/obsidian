@@ -1,4 +1,6 @@
 ---
+type: note
+title: "蒸馏5家顶级大模型系统提示词后做的 Prompt Engineering Skill"
 tags:
   - Prompt Engineering
   - System Prompt

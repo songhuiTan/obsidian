@@ -1,8 +1,16 @@
 ---
+type: note
 title: Multica：一周涨 12K Star，Go 如何把 AI Agent 变成你的「项目队友」
 author: Go语言中文网
 date: "2026-04-20"
 source: "https://mp.weixin.qq.com/s/ZZyA_iLk8awhyWb2OEBrVA"
+tags:
+  - Multica
+  - daemon
+  - 项目管理
+  - SQL
+  - 后端
+  - Next.js
 ---
 
 # Multica：一周涨 12K Star，Go 如何把 AI Agent 变成你的「项目队友」

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Harness Engineering：让 AI Agent 从 Demo 走向生产级可靠性的关键"
 author: "AI研究生 / AI大模型观察站"
 date: "2026-07-03"

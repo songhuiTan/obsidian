@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "63K Star！企业文档进 AI 前，最值钱的脏活被这个开源项目接住了"
 source: "风筝手札"
 source_url: "https://mp.weixin.qq.com/s/vmlgwX6TrIMdu92gwJWimA"

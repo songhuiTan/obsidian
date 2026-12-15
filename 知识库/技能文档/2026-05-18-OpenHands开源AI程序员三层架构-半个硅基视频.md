@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "OpenHands 开源 AI 程序员：三层架构与工作流（半个硅基抖音视频）"
 source: "半个硅基（抖音）"
 source_url: "https://v.douyin.com/vOxP1U-tLsk/"

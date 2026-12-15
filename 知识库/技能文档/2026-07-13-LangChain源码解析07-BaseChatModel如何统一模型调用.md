@@ -1,8 +1,16 @@
 ---
+type: concept
+title: "LangChain源码解析07：BaseChatModel如何统一模型调用"
 source: "zhanglongyanmany / 小张学AI Agent"
 url: "https://mp.weixin.qq.com/s/hHbN-NPmvdDAPLjsscdWCA"
 date: 2026-07-13
-tags: LangChain, BaseChatModel, 源码解析, 模型调用, 统一协议
+tags:
+  - LangChain
+  - BaseChatModel
+  - 源码解析
+  - 模型调用
+  - 统一协议
+source_url: "https://mp.weixin.qq.com/s/hHbN-NPmvdDAPLjsscdWCA"
 ---
 
 # LangChain源码解析07：BaseChatModel如何统一模型调用

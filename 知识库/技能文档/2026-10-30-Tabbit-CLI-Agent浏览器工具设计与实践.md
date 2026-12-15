@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "为 Agent 构建浏览器工具：Tabbit CLI 的设计与实践"
 source: "美团技术团队"
 author: "薄佑思"

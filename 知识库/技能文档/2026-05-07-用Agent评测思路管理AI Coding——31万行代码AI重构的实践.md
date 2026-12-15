@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: 用Agent评测思路管理AI Coding——31万行代码AI重构的实践
 author: 美团技术团队
 source_url: "https://mp.weixin.qq.com/s/CTY5mdgKh6TmPrO6xsKhWQ"

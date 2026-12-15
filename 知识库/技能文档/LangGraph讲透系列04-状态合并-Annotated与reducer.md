@@ -1,3 +1,17 @@
+---
+type: concept
+title: "讲透 LangGraph：从状态图到 Agent 工程化 04｜状态合并：Annotated 与 reducer"
+date: "2026-07-10"
+tags:
+  - LangGraph
+  - Python
+  - 工程化
+  - Agent 工程化
+  - StateGraph
+  - 设计
+source: "公众号 · 小张学AI Agent"
+source_url: "https://mp.weixin.qq.com/s/ql6BoaFu1ygLtNmGReOoyQ"
+---
 # 讲透 LangGraph：从状态图到 Agent 工程化 04｜状态合并：Annotated 与 reducer
 
 > **来源**：微信公众号「小张学AI Agent」(zhanglongyanmany)

@@ -1,10 +1,12 @@
 ---
+type: comparison
 title: "分享一个基于本体论的智能问数系统OntoQuery"
 source: "青鸟的记忆（公众号：月夜烛峰）"
 source_url: "https://mp.weixin.qq.com/s/eO7mkCCvzqofxIRDF7X5PA"
 github: "https://github.com/yueyezhufeng/ontoquery"
 date: "2026-10-08"
 tags: [AI, NL2SQL, 本体论, Ontology, 知识工程, Java, SpringBoot, 数据治理]
+related: ['技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab.md']
 ---
 
 # OntoQuery — 基于本体论的智能问数系统（双管线对比）
@@ -151,3 +153,7 @@ NL2SQL 产品化常见做法是把表结构+问题直接交给大模型生成 SQ
 ## 归档日志
 
 - 2026-10-11 归档。Firecrawl 提取正文与元数据；图片 9 张：6 张 curl 直下（Referer+UA），3 张（img_004/005/006）遭 CDN 限流返回 243B 占位图，通过浏览器 CDP `Page.getResourceContent` 从页面缓存补齐；封面 cover.jpg 未入正文。GitHub 仓库 yueyezhufeng/ontoquery 经 API 核实（24⭐/15 fork/Apache-2.0/2026-10-08 创建，与文章发布同日）
+
+## 相关归档
+
+- [[技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab]] — 人大 ruc-datalab 的 EvoOntology，同赛道不同实现：本篇 OntoQuery 是个人级、面向智能问数的 Java/Spring 双管线对比系统；EvoOntology 是面向通用 Data Agent 的自进化语义层，有论文与三 benchmark 评测、有 MCP 插件，定位与量级不同，各自保留

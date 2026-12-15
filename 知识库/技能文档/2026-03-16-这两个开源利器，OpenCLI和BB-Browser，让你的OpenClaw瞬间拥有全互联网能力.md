@@ -1,3 +1,15 @@
+---
+type: note
+title: "这两个开源利器，OpenCLI和BB-Browser，让你的OpenClaw瞬间拥有“全互联网”能力"
+date: "2026-03-16"
+tags:
+  - OpenClaw
+  - API
+  - CLI
+  - AI代理
+  - 技能
+  - Playwright
+---
 # 这两个开源利器，OpenCLI和BB-Browser，让你的OpenClaw瞬间拥有“全互联网”能力
 
 **公众号**: 未找到公众号

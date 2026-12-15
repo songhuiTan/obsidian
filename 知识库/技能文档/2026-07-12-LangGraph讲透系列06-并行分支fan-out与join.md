@@ -1,3 +1,17 @@
+---
+type: concept
+title: "讲透 LangGraph：从状态图到 Agent 工程化 06｜并行分支：fan-out 与 join"
+date: "2026-07-12"
+tags:
+  - LangGraph
+  - Python
+  - Agent 工程化
+  - 工程化
+  - StateGraph
+  - API
+source: "公众号 · 小张学AI Agent"
+source_url: "https://mp.weixin.qq.com/s/70-_l2sqw8JoBMRPs3y7NQ"
+---
 # 讲透 LangGraph：从状态图到 Agent 工程化 06｜并行分支：fan-out 与 join
 
 > 作者：zhanglongyanmany（小张学AI Agent）

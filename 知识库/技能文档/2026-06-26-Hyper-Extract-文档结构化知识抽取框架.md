@@ -1,3 +1,16 @@
+---
+type: comparison
+title: "Hyper-Extract — 把文档抽成知识网：结构化知识抽取框架"
+date: "2026-06-26"
+tags:
+  - 知识图谱
+  - Obsidian
+  - LLM
+  - 法律
+  - 检索
+  - RAG
+source: "微信公众号 · 知识发电机（知识姬 Mina）"
+---
 # Hyper-Extract — 把文档抽成知识网：结构化知识抽取框架
 
 > 别再切文档喂AI了！Hyper-Extract 一条命令把非结构化文本抽成知识图谱/超图/时间图，支持 Obsidian 导出和 MCP 调用

@@ -1,4 +1,5 @@
 ---
+type: note
 title: "26k Star，又一大厂的 AI 代码审查神器开源了！"
 source: "极客之家（作者：丛林）"
 source_url: "https://mp.weixin.qq.com/s/RkStBzQ9xmdk9jjg5NO9dw"

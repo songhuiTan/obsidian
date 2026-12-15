@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: 从Skill Insight到Agent Insight：一次以Harness为中心的演进
 author: Agentic AI研习社
 source_url: "https://mp.weixin.qq.com/s/QlWqu0Gao-0QM1Dk7HdwpA"
@@ -10,17 +11,17 @@ tags: [Agent Insight, Skill Insight, Harness, AI可观测性, Agent评估, Agent
 
 > 一句话：当AI可靠性的重心从"模型/能力"转移到"harness（智能体运行时骨架）"，观测与评测就必须从围绕单个skill升级到围绕整个agent。本文重点讲清：转向Agent Insight后我们已经做到了什么，以及接下来往哪走。
 
-![Agent Insight演进概览图](../assets/2026-06-10-Skill%20Insight%E5%88%B0Agent%20Insight/img_001.jpg)
+![Agent Insight演进概览图](../assets/2026-06-10-Skill Insight到Agent Insight/img_001.jpg)
 
 过去两年，AI工程的重心经历了一次安静但根本的转移。2023–2024 年，行业把精力几乎都放在"把模型/能力调得更好"上；到了 2025 年，大家发现一个尴尬的事实：**调得再好的模型，搬到生产环境照样会失败**。失败不在模型本身，而在包裹模型的那层运行时基础设施。
 
 Skill Insight是我们最初围绕单个能力（skill）建立的观测、分析、评测与优化体系，它解决的是"零件好不好"。但当可靠性的瓶颈转移到能力之外，只盯零件就不够了。Agent Insight正是为此而生。本文面向决策层，先讲清为什么这次转变是必然的，再重点讲转向Agent Insight后我们的当前能力与未来演进。
 
-![从Skill Insight到Agent Insight对比图](../assets/2026-06-10-Skill%20Insight%E5%88%B0Agent%20Insight/img_002.png)
+![从Skill Insight到Agent Insight对比图](../assets/2026-06-10-Skill Insight到Agent Insight/img_002.png)
 
 # 一、从Skill Insight转向Agent Insight：从"看零件"升级到"看整车"
 
-![Harness可靠性瓶颈示意图](../assets/2026-06-10-Skill%20Insight%E5%88%B0Agent%20Insight/img_003.jpg)
+![Harness可靠性瓶颈示意图](../assets/2026-06-10-Skill Insight到Agent Insight/img_003.jpg)
 
 **当AI的可靠性瓶颈从"模型/能力"转移到Harness（运行时骨架）之后，真正变化的不是"要不要做Harness"，而是它对insight能力提出了全新的诉求。** Harness的行为是动态、多步、跨会话的，一个任务能否跑通往往取决于上下文怎么管、何时算完成这些运行时逻辑。这意味着：观测要从单个skill上移到完整轨迹，但更核心的诉求，落在测评与优化这两项能力上。
 
@@ -48,7 +49,7 @@ Skill Insight 与 Agent Insight 不是替代，而是包含与升级——后者
 
 ## 2.2 我们的未来演进方向
 
-![未来演进方向四维图](../assets/2026-06-10-Skill%20Insight%E5%88%B0Agent%20Insight/img_004.jpg)
+![未来演进方向四维图](../assets/2026-06-10-Skill Insight到Agent Insight/img_004.jpg)
 
 未来仍以评测为底座往前走——评测决定了能不能发现差距、能不能驱动优化。下面顺着以Agent框架为中心的四个维度（观测 / 评测 / 诊断 / 优化）逐一说明：中心是被服务的 Agent框架（Runtime / Harness），四个维度从外向内为它供给能力。
 

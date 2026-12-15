@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Claude Code 必备 skill，10 分钟做出专业 PPT、Excel 分析和 Word 报告"
 source: "码哥跳动"
 source_url: "https://mp.weixin.qq.com/s/9NkryQExMAcFA_8985howA"

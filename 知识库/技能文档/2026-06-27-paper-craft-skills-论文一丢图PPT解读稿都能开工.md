@@ -1,3 +1,17 @@
+---
+type: concept
+title: "paper-craft-skills：论文一丢，图、PPT、解读稿都能开工"
+date: "2026-06-28"
+tags:
+  - PPT
+  - 论文
+  - Skills
+  - 架构图
+  - 架构
+  - Paper2Any
+source: "公众号 · Github开源项目"
+source_url: "https://mp.weixin.qq.com/s/pFnli8y-0b1Xuzki0KXLGg"
+---
 # paper-craft-skills：论文一丢，图、PPT、解读稿都能开工
 
 > 文章来源：公众号「Github开源项目」

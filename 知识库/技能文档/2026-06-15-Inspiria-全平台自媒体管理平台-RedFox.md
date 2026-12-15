@@ -1,3 +1,17 @@
+---
+type: concept
+title: "开源全平台自媒体管理平台「灵感熔炉」— 基于 RedFox 数据源"
+date: "2026-06-15"
+tags:
+  - AI
+  - 自媒体
+  - 开源
+  - API
+  - 选题
+  - 重构
+source: "可爱的小Cherry"
+source_url: "https://mp.weixin.qq.com/s/yoZipnj3vEW8SLp2aBATqA"
+---
 # 开源全平台自媒体管理平台「灵感熔炉」— 基于 RedFox 数据源
 
 > 来源：可爱的小Cherry｜公众号 2026-06-15

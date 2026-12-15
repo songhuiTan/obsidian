@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "AI Berkshire：4.2K Star 开源项目，把四位投资大师的方法论变成 AI 技能，拿实盘收益说话"
+date: "2026-06-28"
+tags:
+  - 技能
+  - 方法论
+  - 开源项目
+  - Skills
+  - 搜索
+  - Skill
+source: "公众号 · 量子智元"
+source_url: "https://mp.weixin.qq.com/s/bNNV8sgOproD_XrZCdMXYA"
+---
 # AI Berkshire：4.2K Star 开源项目，把四位投资大师的方法论变成 AI 技能，拿实盘收益说话
 
 > 文章来源：公众号「量子智元」

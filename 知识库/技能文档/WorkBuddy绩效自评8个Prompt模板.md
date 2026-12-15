@@ -1,10 +1,19 @@
 ---
+type: comparison
+title: "WorkBuddy 提示词资产包 05：绩效自评万能模板（8个）"
 source: 微信公众号
 author: 韭菜大叔
 account: 数字化转型研习社
 date: 2026-06-01 07:11
 url: https://mp.weixin.qq.com/s/R2bjQRRYK_j7E-QeN1HCYg
-tags: WorkBuddy, 提示词, 绩效自评, 职场效率, Prompt模板, 年终总结
+tags:
+  - WorkBuddy
+  - 提示词
+  - 绩效自评
+  - 职场效率
+  - Prompt模板
+  - 年终总结
+source_url: "https://mp.weixin.qq.com/s/R2bjQRRYK_j7E-QeN1HCYg"
 ---
 
 # WorkBuddy 提示词资产包 05：绩效自评万能模板（8个）

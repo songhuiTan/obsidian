@@ -1,5 +1,6 @@
 ---
-title: "Function Call、MCP 与工具治理：从"模型会调用工具"到企业级 Agent 工具体系"
+type: concept
+title: "Function Call、MCP 与工具治理：从\"模型会调用工具\"到企业级 Agent 工具体系"
 author: "银河技术（Ray的银河技术）"
 source_url: "https://mp.weixin.qq.com/s/1v5Ljz_ov6NIOcttRFKkCw"
 date: "2026-06-28"

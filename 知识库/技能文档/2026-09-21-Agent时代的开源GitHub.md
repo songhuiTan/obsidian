@@ -1,4 +1,5 @@
 ---
+type: note
 title: "Agent 时代的开源 GitHub 来了。。。"
 source: "苍何（微信公众号）"
 source_url: "https://mp.weixin.qq.com/s/XpOC2SrGIKUsfHpbIhPaAQ"

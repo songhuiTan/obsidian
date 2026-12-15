@@ -1,3 +1,17 @@
+---
+type: concept
+title: "高德汽车业务 AI Native 工程实践｜基于 Qoder 的业务知识工程建设实践"
+date: "2026-08-04"
+tags:
+  - AI Coding
+  - 知识工程
+  - Qoder
+  - RAG
+  - 设计
+  - 工程实践
+source: "Qoder 官方博客（高德汽车业务团队）"
+source_url: "https://qoder.com/zh/blog/qoder-case-gaode"
+---
 # 高德汽车业务 AI Native 工程实践｜基于 Qoder 的业务知识工程建设实践
 
 > 来源：Qoder 官方博客（高德汽车业务团队）2026-08-04

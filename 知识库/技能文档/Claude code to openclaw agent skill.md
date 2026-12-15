@@ -1,3 +1,15 @@
+---
+type: tutorial
+title: "Claude Code 最小闭环核心文档：必知必会操作指南"
+tags:
+  - Claude
+  - Claude Code
+  - API
+  - Anthropic
+  - Prompt
+  - 技能
+source: "本文档综合了 Anthropic 官方文档、社区最佳实践、Discord/Reddit/X/Substack 等平台的实战经验编写而成。来源链接附于文末。"
+---
 # Claude Code 最小闭环核心文档：必知必会操作指南
 
 > **文档目的**：为 OpenClaw 提供一份完整的 Claude Code 操作知识体系，使其作为 agent skill 能够顺畅地调用和操控 Claude Code 完成编码、调试、部署等任务。

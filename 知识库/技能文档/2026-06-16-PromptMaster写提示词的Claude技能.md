@@ -1,4 +1,5 @@
 ---
+type: note
 title: "写提示词比写代码还累？装上这款插件，彻底终结'Ai听不懂人话'！"
 source: "知识发电机"
 source_url: "https://mp.weixin.qq.com/s/N6xmNG3VsEaKbWnhXLzY0Q"

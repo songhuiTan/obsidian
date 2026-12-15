@@ -1,4 +1,5 @@
 ---
+type: note
 title: "136k Star！微软开源了一个「AI 喂食工具」——PDF、Word、PPT、Excel、视频、音频一行命令全变 Markdown，LLM 真正读懂你的文档"
 source: "多米杨AI工具库"
 source_url: "https://mp.weixin.qq.com/s/q3JDrXeDUUrtzlknw_Ol8g"

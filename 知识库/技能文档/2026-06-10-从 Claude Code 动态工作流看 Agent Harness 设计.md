@@ -1,4 +1,5 @@
 ---
+type: note
 title: 从 Claude Code 动态工作流看 Agent Harness 设计
 author: 七牛开发者
 source_url: "https://mp.weixin.qq.com/s/p0GGbPMoLAvktx0p4U2xqw"
@@ -14,7 +15,7 @@ Claude Code 动态工作流的特点是，让 Agent 不只是在一个对话里�
 
 **Agent Harness 是什么**
 
-![Agent Harness 执行框架示意图](../assets/2026-06-10-Claude%20Code%20动态工作流/img_001.png)
+![Agent Harness 执行框架示意图](../assets/2026-06-10-Claude Code 动态工作流/img_001.png)
 
 我们先来解释一下 Harness。
 
@@ -30,11 +31,11 @@ Claude Code 本身就有一套默认 Harness，是这个编程 Agent 背后的�
 
 **动态工作流的工作原理**
 
-![动态工作流工作原理示意图](../assets/2026-06-10-Claude%20Code%20动态工作流/img_002.png)
+![动态工作流工作原理示意图](../assets/2026-06-10-Claude Code 动态工作流/img_002.png)
 
 Dynamic Workflows 会先执行一个 JavaScript 文件。这个文件中有一些特殊函数，可以用来创建和协调多个 subagent。它还支持标准 JavaScript 能力，比如 JSON、Math、Array，来处理结构化数据。
 
-![工作流通过 JavaScript 协调 subagent 的流程](../assets/2026-06-10-Claude%20Code%20动态工作流/img_003.png)
+![工作流通过 JavaScript 协调 subagent 的流程](../assets/2026-06-10-Claude Code 动态工作流/img_003.png)
 
 图 1：上图展示了工作流是如何通过 JavaScript 协调 subagent
 
@@ -50,7 +51,7 @@ worktree 解决的是隔离问题。在做大规模项目重构时，不同子 A
 
 **动态工作流的重要性**
 
-![动态工作流的重要性图示](../assets/2026-06-10-Claude%20Code%20动态工作流/img_004.png)
+![动态工作流的重要性图示](../assets/2026-06-10-Claude Code 动态工作流/img_004.png)
 
 上面也提过，Claude Code 默认的 Harness 已经很好用，足以覆盖很多日常编码任务。但它的计划和执行主要还是发生在同一个上下文窗口里。一旦任务变长、复杂化，需要大规模并行和严格验证，这种方式就容易暴露出一些问题。官方提到了下面这些典型失败场景：
 
@@ -68,13 +69,13 @@ worktree 解决的是隔离问题。在做大规模项目重构时，不同子 A
 
 **动态工作流 vs 静态工作流**
 
-![动态工作流与静态工作流对比图](../assets/2026-06-10-Claude%20Code%20动态工作流/img_005.png)
+![动态工作流与静态工作流对比图](../assets/2026-06-10-Claude Code 动态工作流/img_005.png)
 
 在 Dynamic Workflows 之前，开发者也可以用 Claude Agent SDK，或者 claude -p 指令去协调多个 Claude Code 实例，做一套 Static workflow，即：静态工作流。
 
 由于静态工作流要提前考虑各种边界情况，所以通常会写得比较通用。Dynamic Workflows 的思路会更灵活。Claude 可以根据当前任务，生成一套更贴合任务本身的 Harness。动态工作流不是提前写死一个固定流程，而是根据这次任务现场定制流程。
 
-![静态工作流与动态工作流的对比示意图](../assets/2026-06-10-Claude%20Code%20动态工作流/img_006.png)
+![静态工作流与动态工作流的对比示意图](../assets/2026-06-10-Claude Code 动态工作流/img_006.png)
 
 图 2："静态工作流"和"动态工作流"的对比。
 
@@ -86,15 +87,15 @@ worktree 解决的是隔离问题。在做大规模项目重构时，不同子 A
 
 **典型工作流模式**
 
-![六种典型工作流模式总览](../assets/2026-06-10-Claude%20Code%20动态工作流/img_007.png)
+![六种典型工作流模式总览](../assets/2026-06-10-Claude Code 动态工作流/img_007.png)
 
 Claude 原文里总结了六种常见模式，通过它们我们可以快速了解 Dynamic Workflows 到底能做什么。
 
-![Classify-and-act 模式示意图](../assets/2026-06-10-Claude%20Code%20动态工作流/img_008.png)
+![Classify-and-act 模式示意图](../assets/2026-06-10-Claude Code 动态工作流/img_008.png)
 
 **Classify-and-act：先分类，再行动**
 
-![先分类再行动工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_009.png)
+![先分类再行动工作流](../assets/2026-06-10-Claude Code 动态工作流/img_009.png)
 
 这个模式会先让一个分类 Agent 判断任务属于哪一类，再根据分类结果 classifier，把任务交给不同 Agent，或者进入不同的处理流程。流程末尾也可以再加一个分类器，用来判断最终输出属于哪种类型。
 
@@ -102,7 +103,7 @@ Claude 原文里总结了六种常见模式，通过它们我们可以快速了�
 
 **Fanout-and-synthesize：拆开并行，最后汇总**
 
-![拆开并行最后汇总工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_010.png)
+![拆开并行最后汇总工作流](../assets/2026-06-10-Claude Code 动态工作流/img_010.png)
 
 这个模式会把一个大任务拆成很多小步骤，每个小步骤交给一个 Agent 处理，最后再把所有结果合并。
 
@@ -114,7 +115,7 @@ Claude 官方指出，这种模式适合大量小步骤，或者每一步都需�
 
 **Adversarial verification：对抗式验证**
 
-![对抗式验证工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_011.png)
+![对抗式验证工作流](../assets/2026-06-10-Claude Code 动态工作流/img_011.png)
 
 这个模式会在一个 Agent 产出结果之后，再启动另一个 Agent 按照既定标准进行验证，甚至专门从反方向检查它的问题。
 
@@ -126,7 +127,7 @@ Claude 官方指出，这种模式适合大量小步骤，或者每一步都需�
 
 **Generate-and-filter：生成，再筛选**
 
-![生成再筛选工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_012.png)
+![生成再筛选工作流](../assets/2026-06-10-Claude Code 动态工作流/img_012.png)
 
 这个模式会先生成一批候选结果，再根据评分标准、验证流程或去重逻辑，从中筛出质量更高的结果。
 
@@ -134,7 +135,7 @@ Claude 官方指出，这种模式适合大量小步骤，或者每一步都需�
 
 **Tournament：锦标赛式比较**
 
-![锦标赛式比较工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_013.png)
+![锦标赛式比较工作流](../assets/2026-06-10-Claude Code 动态工作流/img_013.png)
 
 Tournament 模式会让多个 Agent 用不同思路解决同一个任务，再通过两两比较，让评审 Agent 选出更好的结果，直到得到最终胜出方案。
 
@@ -144,7 +145,7 @@ Tournament 模式会让多个 Agent 用不同思路解决同一个任务，再�
 
 **Loop until done：直到完成为止**
 
-![直到完成为止工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_014.png)
+![直到完成为止工作流](../assets/2026-06-10-Claude Code 动态工作流/img_014.png)
 
 对于工作量不确定的任务，工作流可以持续启动 Agent，直到满足预设的停止条件。像是没有新的发现、日志里不再出现新的错误，或者测试已经全部通过，都可以是停止条件。
 
@@ -154,7 +155,7 @@ Tournament 模式会让多个 Agent 用不同思路解决同一个任务，再�
 
 **动态工作流的使用场景**
 
-![动态工作流六大使用场景](../assets/2026-06-10-Claude%20Code%20动态工作流/img_015.png)
+![动态工作流六大使用场景](../assets/2026-06-10-Claude Code 动态工作流/img_015.png)
 
 这里给出六大动态工作流的使用场景：
 
@@ -182,7 +183,7 @@ Claude Code 里的 /deep-research skill 也用了 Dynamic Workflows。它会并�
 
 官方给出的思路是：先让一个 Agent 找出报告里的所有待核查说法，再为每条说法启动一个子 Agent 分别检查。必要时，还可以再加一个验证 Agent，专门来判断引用来源的质量是否足够高。
 
-![抽取待核查说法到验证的流程](../assets/2026-06-10-Claude%20Code%20动态工作流/img_016.png)
+![抽取待核查说法到验证的流程](../assets/2026-06-10-Claude Code 动态工作流/img_016.png)
 
 图 10："抽取待核查说法 → 分别验证 → 再检查来源质量"的流程
 
@@ -194,7 +195,7 @@ Claude 原文还提到，很多团队都会遇到需要排序的对象，像是�
 
 如果把 1000 行数据直接塞进一个 prompt，让模型一次性排序，质量很容易下降，也可能超出上下文限制。更合适的做法，是把排序过程拆开：可以先让模型做两两比较，或者先按优先级分组，再分别排序和合并。
 
-![大规模排序工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_017.png)
+![大规模排序工作流](../assets/2026-06-10-Claude Code 动态工作流/img_017.png)
 
 **记忆和规则遵守**
 
@@ -202,7 +203,7 @@ Claude 还提到一个很实用的做法：如果你发现它总是漏掉某些�
 
 这个流程也可以反过来用：从最近的 session 和 code review comment 里，找出你反复纠正 Claude 的地方，再把这些纠正聚类、验证，最后沉淀回 CLAUDE.md。
 
-![记忆和规则遵守工作流](../assets/2026-06-10-Claude%20Code%20动态工作流/img_018.png)
+![记忆和规则遵守工作流](../assets/2026-06-10-Claude Code 动态工作流/img_018.png)
 
 这个用法挺有意思。它把"人类反复纠错"变成了一套可以沉淀的规则更新流程。Agent 做完任务之后，系统还能从人和 Agent 的互动历史里提取规则，再反过来改善下一次执行。
 
@@ -218,7 +219,7 @@ Claude 还提到一个很实用的做法：如果你发现它总是漏掉某些�
 
 **动态工作流的局限性**
 
-![动态工作流局限性图示](../assets/2026-06-10-Claude%20Code%20动态工作流/img_019.png)
+![动态工作流局限性图示](../assets/2026-06-10-Claude Code 动态工作流/img_019.png)
 
 Dynamic Workflows 很强，但不适合所有任务。
 
@@ -240,7 +241,7 @@ Claude 原文最后给了一些使用建议。
 
 最后，workflow 还可以保存和分享。官方提到，可以在 workflow 菜单里按 s 保存工作流，也可以把它们 check in 到 ~/.claude/workflows，或者通过 skill 分发。
 
-![工作流保存分享示意图](../assets/2026-06-10-Claude%20Code%20动态工作流/img_020.png)
+![工作流保存分享示意图](../assets/2026-06-10-Claude Code 动态工作流/img_020.png)
 
 图 13：workflow 可以被保存、复用和分发
 
@@ -248,7 +249,7 @@ Claude 原文最后给了一些使用建议。
 
 **从动态工作流看 Agent Harness 设计**
 
-![Agent Harness 设计总结图](../assets/2026-06-10-Claude%20Code%20动态工作流/img_021.png)
+![Agent Harness 设计总结图](../assets/2026-06-10-Claude Code 动态工作流/img_021.png)
 
 如果只看功能，Dynamic Workflows 是 Claude Code 的一个新能力：让 Claude 根据任务生成工作流，调度多个子 Agent。
 

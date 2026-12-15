@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "给 Claude Code 装代码图谱：工具调用降 47%、Token 降 32%，附 3 个开源工具对比"
+date: "2026-08-07"
+tags:
+  - MCP
+  - Claude Code
+  - Token优化
+  - AI编程
+  - Claude
+  - 工具调用
+source: "码哥｜码哥跳动"
+source_url: "https://mp.weixin.qq.com/s/s2fgHY8ndmgef3WljoWYpQ"
+---
 # 给 Claude Code 装代码图谱：工具调用降 47%、Token 降 32%，附 3 个开源工具对比
 
 > 来源：码哥｜码哥跳动 2026-08-07

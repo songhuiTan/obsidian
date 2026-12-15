@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "从零搭建 Harness Engineering 框架：Rule、Skill、Sub-Agent 等工程落地完整路径"
+date: "2026-07-05"
+tags:
+  - Harness
+  - Agent工程化
+  - multi-agent
+  - Skill
+  - Hermes
+  - 设计
+source: "DeepHub IMBA（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/zZSmkxfWYFijoGR8onbi-Q"
+---
 # 从零搭建 Harness Engineering 框架：Rule、Skill、Sub-Agent 等工程落地完整路径
 
 > 来源：DeepHub IMBA（微信公众号）  

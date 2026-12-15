@@ -1,4 +1,5 @@
 ---
+type: note
 title: Abogen — 电子书转有声书 + 同步字幕
 source: https://mp.weixin.qq.com/s/O02XieSaMvCYW4TOoqAn6w
 author: 丛林

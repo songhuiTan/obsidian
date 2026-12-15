@@ -1,4 +1,5 @@
 ---
+type: tutorial
 source: 微信公众号
 title: "绷不住了，Agent 每次从零烧 token？6.6k Star OpenSpace 把 Skill 变成会进化的资产"
 author: 小华（小华同学ai）

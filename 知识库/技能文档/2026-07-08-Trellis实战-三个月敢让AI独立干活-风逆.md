@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "用了三个月 Trellis，终于敢让 AI 独立干活了 — 风逆实战复盘"
+date: "2026-07-08"
+tags:
+  - AI
+  - Harness
+  - AI编程
+  - 团队协作
+  - 记忆
+  - 复盘
+source: "风逆｜风逆AI"
+source_url: "https://mp.weixin.qq.com/s/WEwUEh5CECGpU7aiXHH8eQ"
+---
 # 用了三个月 Trellis，终于敢让 AI 独立干活了 — 风逆实战复盘
 
 > 来源：风逆｜风逆AI 2026-07-08

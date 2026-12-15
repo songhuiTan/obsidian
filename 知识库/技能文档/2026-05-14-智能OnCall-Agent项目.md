@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "智能 OnCall Agent 项目 — 大模型Agent开发实战"
 source: "nullbody笔记"
 source_url: "https://mp.weixin.qq.com/s/6crIyIrfWOSoXYmxeDTRYw"

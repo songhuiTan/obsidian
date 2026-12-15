@@ -1,3 +1,19 @@
+---
+type: comparison
+title: "我用 Matt Pocock 的 Teach Skill 学 Loop Engineering：一套任何人都能学会的学习方法论"
+date: "2026-06-28"
+tags:
+  - Loop
+  - Loop Engineering
+  - Skill
+  - Skills
+  - 方法论
+  - 设计
+source: "公众号 · 观澜逸趣"
+source_url: "https://mp.weixin.qq.com/s/CLVRJlPWsGrVxFXt4k7LPQ"
+related:
+  - 技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰
+---
 # 我用 Matt Pocock 的 Teach Skill 学 Loop Engineering：一套任何人都能学会的学习方法论
 
 > **来源**：微信公众号「观澜逸趣」(kunbo)
@@ -185,3 +201,7 @@ Mission 像过滤器：所有内容都要回答"这对我达成目标有没有�
 - Matt Pocock /teach Skill：https://github.com/mattpocock/skills/tree/main/skills/productivity/teach
 - Addy Osmani Loop Engineering：https://addyosmani.com/blog/loop-engineering/
 - Cobus Greyling loop-engineering：https://github.com/cobusgreyling/loop-engineering
+
+## 相关归档
+
+- [[技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰]] —— pstack 上手指南：与 Matt Pocock 按阶段接力（上游 `grill-me`/`to-spec`/`to-tickets` 拆需求，下游 `poteto-mode`/`correct` 做实测验收与防复发）。

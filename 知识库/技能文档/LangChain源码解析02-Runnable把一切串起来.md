@@ -1,4 +1,5 @@
 ---
+type: concept
 source: 微信公众号
 title: "LangChain源码解析02：Runnable把一切串起来"
 author: 小张学AI Agent

@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "把 DSH 改成自己的桌面 Agent，核心功能开源了"
 source: "抖音 · 苦苦菜（Coding）"
 source_url: "https://www.douyin.com/video/7693193486291569956"

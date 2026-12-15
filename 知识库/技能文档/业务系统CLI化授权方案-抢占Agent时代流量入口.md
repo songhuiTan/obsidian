@@ -1,10 +1,18 @@
 ---
+type: comparison
 source: 微信公众号
 title: 业务系统 CLI 化授权方案：抢占 Agent 时代的流量入口
 author: Anhui / 未来程式
 date: 2026-07-05
 category: AI Agent 框架与工程化
-tags: CLI, 授权, OAuth, DeviceFlow, PAT, Agent, 架构设计
+tags:
+  - CLI
+  - 授权
+  - OAuth
+  - DeviceFlow
+  - PAT
+  - Agent
+  - 架构设计
 link: https://mp.weixin.qq.com/s/HTTdNVwLqhGIPnhfbKxKXw
 status: 已归档
 ---

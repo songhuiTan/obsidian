@@ -1,4 +1,5 @@
 ---
+type: tutorial
 source: 微信公众号
 title: "傻瓜式Loop教程来了：一行命令直接上手，GitHub狂揽4.5k Star"
 author: 量子位

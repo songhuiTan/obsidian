@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Astron Agent — 科大讯飞企业级 Agentic Workflow 平台开源拆解"
 source: "GitHub / 科大讯飞 Astron 开源矩阵"
 source_url: "https://github.com/iflytek/astron-agent"

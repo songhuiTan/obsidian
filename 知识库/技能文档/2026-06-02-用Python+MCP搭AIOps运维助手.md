@@ -1,8 +1,16 @@
 ---
+type: comparison
 title: 用 Python + MCP 搭一个 AIOps 运维助手：从 Linux 巡检到 AI 归因
 author: 枫的空间
 date: "2026-06-02"
 source: "https://mp.weixin.qq.com/s/AAoD_hmHpbIEkSw7MwVCXA"
+tags:
+  - 运维
+  - AIOps
+  - Python
+  - Linux
+  - MCP
+  - DeepSeek
 ---
 
 # 用 Python + MCP 搭一个 AIOps 运维助手：从 Linux 巡检到 AI 归因

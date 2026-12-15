@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "Open Notebook — 3.2万 Star 的开源本地 AI 知识库，Notebook LM 替代品"
+date: "2026-06-21"
+tags:
+  - 知识库
+  - API
+  - Docker
+  - 搜索
+  - Claude
+  - TTS
+source: "公众号 · 极客之家"
+source_url: "https://mp.weixin.qq.com/s/ACLLu6zMlnEgXcte7v1JYQ"
+---
 # Open Notebook — 3.2万 Star 的开源本地 AI 知识库，Notebook LM 替代品
 
 > **来源：** 公众号「极客之家」@丛林

@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "免费开源：烧了1亿Token原型Skill，真的好用"
 source: "产品经理老王霸"
 source_url: "https://mp.weixin.qq.com/s/pHspNo01LnNi3h04iEnlhg"

@@ -1,4 +1,6 @@
 ---
+type: concept
+date: "2026-03-27"
 title: OpenDeepCrew - AI Coding Agent 团队编排服务器
 source: https://www.npmjs.com/package/@opendeepcrew/opendeepcrew
 author: OpenDeepCrew (dev@opendeepcrew.com)

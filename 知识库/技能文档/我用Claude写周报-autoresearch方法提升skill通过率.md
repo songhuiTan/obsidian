@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: 我用Claude写周报，结果被老板骂了——后来我用Karpathy的autoresearch方法，把skill通过率从50%提升到了90%
 source: https://mp.weixin.qq.com/s/ourgjuzpj6uJb3W73c6Y-g
 author: 鲲鹏Talk

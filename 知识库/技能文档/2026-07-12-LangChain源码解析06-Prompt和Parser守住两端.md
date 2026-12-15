@@ -1,3 +1,17 @@
+---
+type: concept
+title: "LangChain 源码解析 06：Prompt 和 Parser 守住两端"
+date: "2026-07-12"
+tags:
+  - Prompt
+  - LangChain
+  - 源码解析
+  - Runnable
+  - Tracing
+  - Python
+source: "公众号 · 小张学AI Agent"
+source_url: "https://mp.weixin.qq.com/s/qKk6xfZRkSCpBeQlEHBrAA"
+---
 # LangChain 源码解析 06：Prompt 和 Parser 守住两端
 
 > 作者：zhanglongyanmany（小张学AI Agent）

@@ -1,9 +1,12 @@
 ---
+type: tutorial
 title: "CodeFlow重磅开源！需求，测试，运维，交付，一套面向产研团队的 AI 软件工厂"
 source: "测试开发实战"
 source_url: "https://mp.weixin.qq.com/s/X3BBCl6e8j7eJGAZTXBl3w"
 date: "2026-11-23"
 tags: [AI, Agent, 软件工厂, 需求交付, 开源, TypeScript, GPL-3.0]
+related:
+  - 技能文档/2026-12-13-Asterisk-OpenSIPS智能语音系统开发方案-DSH+LoopForge-SIP实验室
 ---
 
 # CodeFlow — 需求进、可验收的交付出
@@ -181,3 +184,9 @@ AI 写代码的速度越来越快，一条需求从提出到验收的时间却�
 - 仓库事实核对：`qsumm/CodeFlow` 归档日实测 6⭐/3 fork/0 issue/TypeScript/GPL-3.0/建库 2026-11-06/pushed 2026-11-24（GitHub API 实测，非文章口径）
 - 文章案例（20 分钟电商系统、50 分钟压测工具）与「VIP 版本」「六种客户端」等均为**文章口径，未独立验证**
 - 正文 23 张配图中下载 6 张关键图（官网首页、产品能力全景、澄清界面等），其余为重复的操作截图，按视觉预算省略；图片引用与磁盘集合已核对一致
+
+---
+
+## 相关归档
+
+- [[技能文档/2026-12-13-Asterisk-OpenSIPS智能语音系统开发方案-DSH+LoopForge-SIP实验室|基于 DeepSeek Harness + LoopForge 开发 Asterisk+OpenSIPS 智能语音系统开发方案讨论]]（同为「AI 原生研发 SOP」路线：澄清前置 + 完成门 + 交付物可验收，本篇是其落地到语音项目的一套完整方案）

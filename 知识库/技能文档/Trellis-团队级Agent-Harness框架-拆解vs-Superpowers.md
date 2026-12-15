@@ -1,3 +1,17 @@
+---
+type: concept
+title: "还只用 Superpowers 吗？别错过这个黑马项目！Trellis 团队级 Agent Harness 框架拆解"
+date: "2026-07-07"
+tags:
+  - Agent Harness
+  - Harness
+  - 协作
+  - 记忆
+  - LLM Wiki
+  - 工作流
+source: "公众号 · AI海森"
+source_url: "https://mp.weixin.qq.com/s/qG7SYIc2IQ2UbhUub2Hwcg"
+---
 # 还只用 Superpowers 吗？别错过这个黑马项目！Trellis 团队级 Agent Harness 框架拆解
 
 > **来源**：微信公众号「AI海森」(AI沐)

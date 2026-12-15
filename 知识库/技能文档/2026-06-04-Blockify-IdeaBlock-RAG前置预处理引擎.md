@@ -1,9 +1,12 @@
 ---
+type: comparison
+title: "暴力切块正在毁掉你的 RAG！开源 Blockify 用 IdeaBlock 重构知识库，实测幻觉大幅下降"
 source: 微信公众号
 author: 开源软件社
 url: https://mp.weixin.qq.com/s/4RQf74W--Ckfas6IfF2F4w
 date: 2026-06-04
 tags: [RAG, Blockify, IdeaBlock, 分块, 语义拆分, 去重, 知识库, 开源]
+source_url: "https://mp.weixin.qq.com/s/4RQf74W--Ckfas6IfF2F4w"
 ---
 
 # 暴力切块正在毁掉你的 RAG！开源 Blockify 用 IdeaBlock 重构知识库，实测幻觉大幅下降

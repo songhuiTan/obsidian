@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "一个人顶一个团队：Claude Code + Aperant = 一支自动干活的开发小队"
 source: "Java基基"
 source_url: "https://mp.weixin.qq.com/s/XeGdE4mW15vUMb6AMlKnzw"
@@ -149,7 +150,7 @@ Aperant 的做法：在界面上建一个任务，用自然语言说清想要什
 
 - [[技能文档/2026-10-22-一个任务一个worktree-Orca多Agent并行10万星]] — 同一套「一任务一 worktree」思路的主流实现，Orca 10 万星。对比看：Orca 强在状态归一化和跨端，Aperant 强在 Kanban 阶段流转和 QA 关卡。
 - [[技能文档/2026-06-14-Polynoia开源-微信群聊指挥多AIAgent并行干活]] — 另一条多 Agent 并行路线：IM 风格 + DAG 自动拆任务。
-- [[技能文档/2026-11-02-卡兹克Agent自动化系统全景]] — 同一命题的另一面：不拆并行，而是把「事件的起点」从人身上拿掉。
+- [[技能文档/2026-11-04-Agent-Autoloop-卡兹克开源Agent自动化系统]] — 同一命题的另一面：不拆并行，而是把「事件的起点」从人身上拿掉。
 
 ## 归档日志
 

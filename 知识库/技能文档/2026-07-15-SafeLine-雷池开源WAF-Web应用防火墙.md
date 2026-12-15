@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "GitHub 狂揽 21.7K Star！这个国产开源神器解救你裸奔的网站。"
+date: "2026-07-15"
+tags:
+  - 部署
+  - 微信
+  - 自动化
+  - API
+  - SQL
+  - 流量
+source: "逛逛GitHub（微信公众号）"
+source_url: "https://mp.weixin.qq.com/s/8B6Ifw-fJ2odZ0a340We6A"
+---
 # GitHub 狂揽 21.7K Star！这个国产开源神器解救你裸奔的网站。
 
 > 来源：逛逛GitHub（微信公众号）

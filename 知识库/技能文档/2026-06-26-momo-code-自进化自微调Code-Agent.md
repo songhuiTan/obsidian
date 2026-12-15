@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: "我做了全球首个会「自进化」「自微调」的 Code Agent：momo Code（V1.0.0）"
 author: "莫莫momozi (momo子讲AI)"
 source_url: "https://mp.weixin.qq.com/s/MWW8eczRSylEAoRELntS7Q"

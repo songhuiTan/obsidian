@@ -1,8 +1,17 @@
 ---
+type: comparison
+title: "滴滴面试：如何设计一个 Langfuse+RAGAS 可观测+评测 生产级基建"
 source: "45岁老架构师尼恩 / 技术自由圈"
 url: "https://mp.weixin.qq.com/s/bjMy_oK-h5zHgDxGUwQSjw"
 date: 2026-07-14
-tags: Langfuse, RAGAS, 可观测, 评测, 生产级基建, LLMOps
+tags:
+  - Langfuse
+  - RAGAS
+  - 可观测
+  - 评测
+  - 生产级基建
+  - LLMOps
+source_url: "https://mp.weixin.qq.com/s/bjMy_oK-h5zHgDxGUwQSjw"
 ---
 
 # 滴滴面试：如何设计一个 Langfuse+RAGAS 可观测+评测 生产级基建

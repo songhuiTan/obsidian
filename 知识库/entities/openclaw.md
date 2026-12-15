@@ -60,7 +60,7 @@ OpenClaw 作为"项目经理"角色，负责需求理解、任务拆解、进度
 - [[OpenSpace]] —— Skill 进化框架，可增强 OpenClaw 技能市场
 - [[PilotDeck]] —— 清华同体系的多 Agent 操作系统
 - [[WorkBuddy]] —— 生产级 Agent 方法论参考
-- [[DeerFlow]] —— 字节开源集成的工作流引擎
+- [[技能文档/DeerFlow 2.0 - 字节Super Agent Harness-2026-03-27]] —— 字节开源集成的工作流引擎
 - [[Hermes Agent]] —— 同为 Agent 框架，不同设计路径
 
 ## 与其他实体的关系

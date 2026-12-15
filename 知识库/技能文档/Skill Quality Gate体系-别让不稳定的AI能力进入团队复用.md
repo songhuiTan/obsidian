@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "Skill Quality Gate 体系：别让不稳定的 AI 能力进入团队复用"
+date: "2026-07-02"
+tags:
+  - Skill
+  - 测试
+  - 设计
+  - Prompt
+  - markdown
+  - 可观测
+source: "公众号 · 质量引擎"
+source_url: "https://mp.weixin.qq.com/s/PzDTOIup8T0ufhA5Jze5dA"
+---
 # Skill Quality Gate 体系：别让不稳定的 AI 能力进入团队复用
 
 > **来源**：微信公众号「质量引擎」(清衡)

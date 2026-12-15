@@ -1,3 +1,17 @@
+---
+type: comparison
+title: "为什么有人开始用 CE 替代 Superpowers？关键不只是流程，而是\"记忆\""
+date: "2026-04-06"
+tags:
+  - 记忆
+  - Anthropic
+  - 工作流
+  - CompoundEngineering
+  - Agent工作流
+  - 实测
+source: "公众号 · 探索与发现-Ultra"
+source_url: "https://x.com/xxxjzuo/status/2038086450013495554"
+---
 # 为什么有人开始用 CE 替代 Superpowers？关键不只是流程，而是"记忆"
 
 > 来源：微信公众号「探索与发现-Ultra」| 2026年4月2日

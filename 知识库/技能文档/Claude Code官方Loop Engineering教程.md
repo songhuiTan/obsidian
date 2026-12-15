@@ -1,10 +1,18 @@
 ---
+type: tutorial
+title: "Claude Code官方Loop Engineering教程：基于Fable 5的实践示例"
 source: 微信公众号
 author: 鲁工
 account: AI编程实验室
 date: 2026-07-06 10:18
 url: https://mp.weixin.qq.com/s/GWuI99YhbU3yo4-EnpGrvw
-tags: Claude Code, Loop Engineering, Agent, AI编程, Fable 5
+tags:
+  - Claude Code
+  - Loop Engineering
+  - Agent
+  - AI编程
+  - Fable 5
+source_url: "https://mp.weixin.qq.com/s/GWuI99YhbU3yo4-EnpGrvw"
 ---
 
 # Claude Code官方Loop Engineering教程：基于Fable 5的实践示例

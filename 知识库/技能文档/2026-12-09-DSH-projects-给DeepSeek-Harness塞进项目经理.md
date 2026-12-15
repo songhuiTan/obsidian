@@ -5,6 +5,8 @@ date: '2026-12-09'
 github: 'https://github.com/hovocope135-tech/DSH-projects'
 source: 芋道源码（转 AI探针）
 source_url: 'https://mp.weixin.qq.com/s/_bQ-lRNWoseCPVLKp19cRA'
+source_2: AI开源无界（@小知，2026-11-23，转载删减版）
+source_url_2: 'https://mp.weixin.qq.com/s/tgNWwAtV9Uan84vJZZih1w'
 captured_at: '2026-12-10T01:53:26.832Z'
 captured_via: capture-cli
 ingested_via: put_page
@@ -19,6 +21,9 @@ tags:
   - AI
   - DeepSeek-Harness
   - DSH-插件
+related:
+  - 2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工
+  - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
 ---
 
 # DSH-projects — 管理多 Agent 是伪命题，真正要管的只有 Context
@@ -251,3 +256,9 @@ macOS 上按 `⌥⇧M` 框选屏幕局部，可在小窗结合二面题上下文
 ## 归档日志
 
 - 2026-12-10 归档（Firecrawl 抓取正文 + 原文图片 4 张落 `assets/2026-12-09-DSH-projects任务上下文包/`；GitHub star/LICENSE 经 `api.github.com/search` + `raw.githubusercontent.com` 实测复核：750⭐ / MIT / 建库 2026-11-17 / 自述 1.0。文章称「近 700 Star」与实测一致，不作差异标注。已查重：库内 DSH 生态 20+ 篇无本篇对象，属新对象）
+- 2026-12-12 同文二次来源登记：公众号「AI开源无界」@小知 于 2026-11-23 09:15 发布的《又一神级 DeepSeek 插件诞生了：它自主拆任务、盯进度，我们只负责验收》（https://mp.weixin.qq.com/s/tgNWwAtV9Uan84vJZZih1w ）为**同一对象的转载删减版**——关键特征（Tacit / hovocope135-tech / 48 秒 vs 11.6 分钟对比实验 / 待你决定 / 个人助理 / 捏脸向导 / 时间线）与本篇完全一致，但正文仅 3,452 字符、13 图，只覆盖本篇 94 个实质句中的 4 句（4.3%）。本篇含而转载版没有的内容：Raft 协议冻结会话前缀、「12 个项目建过 18 个角色」的弯路、8 个开源多 Agent 实现的对比结论、`cordis.patch.yml` 兼容网关配置、750⭐ 实测数据。**故保留本篇，不为转载版新建条目。**
+
+## 相关归档
+
+- [[2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工]] —— **层次不同**：本篇是 DSH 内的项目管理插件（宿主里塞项目经理），那篇是建在 DSH 之上的智能体平台（模型/Agent/工具/权限/知识库一体），可对照「插件 vs 平台」两条路线。
+- [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 版本更新分析：cua-mcp 独立服务、安全边界设计与长任务兜底，可与本篇的时间线/项目管理视角对照。

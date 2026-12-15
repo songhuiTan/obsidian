@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "AgentDesk：任务卡驱动的多 Agent 开发工作流 Skill"
 source: "LevixDD (GitHub)"
 source_url: "https://github.com/LevixDD/AgentDeskSkill"

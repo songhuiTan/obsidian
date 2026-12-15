@@ -1,3 +1,17 @@
+---
+type: note
+title: "25k Star，港大开源了一款 AI 个性化辅导私教：DeepTutor"
+date: "2026-07-13"
+tags:
+  - 港大
+  - 技能
+  - Memory
+  - Docker
+  - 记忆
+  - Claude
+source: "公众号 · 极客之家"
+source_url: "https://mp.weixin.qq.com/s/MfTnEwjQlBJX4bf0JsqbRw"
+---
 # 25k Star，港大开源了一款 AI 个性化辅导私教：DeepTutor
 
 > 作者：小黑

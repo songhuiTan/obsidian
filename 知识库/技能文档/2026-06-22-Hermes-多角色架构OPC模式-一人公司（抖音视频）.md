@@ -1,3 +1,17 @@
+---
+type: concept
+title: "Hermes 多角色架构 OPC 模式 — 一人公司 Hermes Agent Team"
+date: "2026-06-21"
+tags:
+  - Hermes
+  - 架构
+  - Hermes Agent
+  - 一人公司
+  - 协作
+  - Orchestrator
+source: "🎵 抖音 @小屿AI实战笔记"
+source_url: "https://v.douyin.com/GzM3rhWm6Xc/"
+---
 # Hermes 多角色架构 OPC 模式 — 一人公司 Hermes Agent Team
 
 > **来源：** 🎵 抖音 @小屿AI实战笔记

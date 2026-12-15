@@ -1,3 +1,17 @@
+---
+type: tutorial
+title: "一天94次提交！我用OpenClaw指挥Claude Code，3天搭出一套AI开发团队"
+date: "2026-03-14"
+tags:
+  - Claude
+  - OpenClaw
+  - Claude Code
+  - API
+  - AI开发
+  - Codex
+source: "公众号 · 刘邦学AI"
+source_url: "https://mp.weixin.qq.com/s/nTwwhLeFD1g1LH2tZL62uw"
+---
 # 一天94次提交！我用OpenClaw指挥Claude Code，3天搭出一套AI开发团队
 
 ## 文章信息

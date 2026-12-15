@@ -1,9 +1,12 @@
 ---
+type: concept
 title: "深度体验 AgentMemory：给企业 AI Coding 装上共享工程记忆层"
 source: "AI大模型应用实践"
 source_url: "https://mp.weixin.qq.com/s/KFefliYFrGS9JdA9x8FZrA"
 date: "2026-06-15"
 tags: [AI, Agent, Memory, 记忆, 开源, AI Coding, MCP, 工程化]
+related:
+  - "2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台"
 ---
 
 # 深度体验 AgentMemory：给企业 AI Coding 装上共享工程记忆层
@@ -245,3 +248,7 @@ AgentMemory 未必能让 Coding Agent 立刻变得更聪明，但它可以降低
 > **接入方式：** Hooks（自动捕获）+ MCP Tools + REST API  
 > **适用工具：** Claude Code、Cursor、自研 Agent 等  
 > **项目地址：** GitHub 23k+ stars
+
+## 相关归档
+
+- [[2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台]] —— `topoteretes/cognee`（Apache-2.0，Python）：把文档/代码/对话/数据库记录统一成可自托管知识图谱，提供 remember/recall/improve/forget 四操作；AgentMemory 偏向企业 AI Coding 的共享工程记忆（Hooks + MCP + REST，团队协作视角），Cognee 覆盖更宽且强调图结构，两者对象与侧重不同。

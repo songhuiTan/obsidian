@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "开源我这折腾了1年的「Agent自动化系统」，愿所有人都能感受Agent的魅力"
 source: "数字生命卡兹克"
 source_url: "https://mp.weixin.qq.com/s/T9_acg247gxzUNL4j5zrCw"

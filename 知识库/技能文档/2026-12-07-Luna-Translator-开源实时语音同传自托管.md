@@ -1,4 +1,5 @@
 ---
+type: note
 title: "逛 GitHub 发现一个 4000+ 人点赞的实时翻译工具，实用性很高。"
 source: "逛逛GitHub"
 source_url: "https://mp.weixin.qq.com/s/cXqP5kvAQ-e2hUQ7TjluGA"

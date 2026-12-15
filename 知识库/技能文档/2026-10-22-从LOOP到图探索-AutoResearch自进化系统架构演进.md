@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "从LOOP到图探索 - 算法模型的AutoResearch自进化系统架构演进之路"
 source: "美团技术团队"
 source_url: "https://mp.weixin.qq.com/s/PtvsHCfKTxyW4-amn19frQ"

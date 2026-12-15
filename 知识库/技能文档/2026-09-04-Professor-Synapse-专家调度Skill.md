@@ -1,4 +1,5 @@
 ---
+type: comparison
 title: "Professor Synapse：给 AI 装个'专家调度系统'的开源 Skill"
 source: "patrick（Ai实用talk）"
 source_url: "https://mp.weixin.qq.com/s/1nxGBUV_jd_w2KIZIcbFBw"

@@ -1,4 +1,6 @@
 ---
+type: concept
+title: "agent-next：把测试 Agent 接进流水线——工作流、门禁与 Lazy Load 的 Harness 实践"
 tags:
   - Agent
   - Harness工程

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "Anthropic 最新拆解：Always-on Agents（常驻智能体）的完整落地思路"
 source: "模智空间"
 source_url: "https://mp.weixin.qq.com/s/C8CTefmyZFiTS-lUEJgMXg"
@@ -39,7 +40,7 @@ Anthropic 的解法**不是写一套复杂的提示词**，而是用 5 套解耦
 
 常驻 Agent 的原子单位叫 **Run（运行轮次）**：收到触发事件 → 执行任务 → 持久化全部状态 → 休眠。所有工作被切成一次次短暂的 Run，Run 被包裹在 **Session（会话）** 中，会话记录消息与工具调用历史。
 
-![Agent 大部分时间处于 Asleep（no tokens spent）；一个 webhook 抵达后唤醒短暂的 Run：①事件抵达 ②会话开启 ③Agent 主循环运行 ④Run 回写状态，底部为跨 Run 存续的 Stored state](.../assets/2026-11-16-Always-on-Agents/img_002.png)
+![Agent 大部分时间处于 Asleep（no tokens spent）；一个 webhook 抵达后唤醒短暂的 Run：①事件抵达 ②会话开启 ③Agent 主循环运行 ④Run 回写状态，底部为跨 Run 存续的 Stored state](../assets/2026-11-16-Always-on-Agents/img_002.png)
 
 完整循环：
 
@@ -55,7 +56,7 @@ Anthropic 的解法**不是写一套复杂的提示词**，而是用 5 套解耦
 
 普通 Agent 多由用户消息直接触发；常驻 Agent 把所有触发源**隔离**——用户输入、第三方 webhook、后台任务完成通知——全部先投递到收件箱，而不是直接调用 Agent。
 
-![事件收件箱结构：外部事件经 Handler 快速写入持久化事件表，后台 Worker 扫描待处理事件后触发 Run，保证崩溃可恢复、事件不丢失](.../assets/2026-11-16-Always-on-Agents/img_003.png)
+![事件收件箱结构：外部事件经 Handler 快速写入持久化事件表，后台 Worker 扫描待处理事件后触发 Run，保证崩溃可恢复、事件不丢失](../assets/2026-11-16-Always-on-Agents/img_003.png)
 
 收件箱本质是一张数据库表，三件基础部件：
 
@@ -81,7 +82,7 @@ Anthropic 的解法**不是写一套复杂的提示词**，而是用 5 套解耦
 - **跟进提醒（Follow-up）**：Agent 给自己设的时间点，如"一小时后检查对方是否回复邮件"
 - **周期调度（Schedule）**：用户预设的重复任务，如每天早 8 点生成业务简报
 
-![定时器不直接启动 Agent：Scheduler 轮询扫出到期定时器，更新记录（一次性标记完成／周期性推进下次时间）后向事件收件箱写入一条事件，再由 Worker 正常唤醒 Run](.../assets/2026-11-16-Always-on-Agents/img_004.png)
+![定时器不直接启动 Agent：Scheduler 轮询扫出到期定时器，更新记录（一次性标记完成／周期性推进下次时间）后向事件收件箱写入一条事件，再由 Worker 正常唤醒 Run](../assets/2026-11-16-Always-on-Agents/img_004.png)
 
 定时器**独立存放在另一张表**，不与收件箱混在一起。定时器本身不直接启动 Agent，而是由调度后台服务 Scheduler 轮询：
 
@@ -108,7 +109,7 @@ Agent 反复休眠、上下文窗口反复重置，记忆系统就是它的**外
 
 对应到具体落盘（见下图）：`instructions.md`（每次必加载）、`index.md` + `notes/` 子文件（笔记索引 → 按需展开）、`reported.md`（已推送过什么）、`progress/`（每任务一份进度）。
 
-![记忆分层与落盘结构：用户指令 instructions.md 每次 Run 必加载；用户笔记 index.md 索引 + notes/ 子文件按需读取；历史消息 reported.md 记录已推送内容；任务进度 progress/ 每个进行中任务一份文档](.../assets/2026-11-16-Always-on-Agents/img_005.png)
+![记忆分层与落盘结构：用户指令 instructions.md 每次 Run 必加载；用户笔记 index.md 索引 + notes/ 子文件按需读取；历史消息 reported.md 记录已推送内容；任务进度 progress/ 每个进行中任务一份文档](../assets/2026-11-16-Always-on-Agents/img_005.png)
 
 **梦境（dreaming）机制**：Agent 空闲时复盘历史会话，提炼更新记忆、淘汰过时信息、挖掘跨会话模式。
 
@@ -124,13 +125,13 @@ Agent 反复休眠、上下文窗口反复重置，记忆系统就是它的**外
 | **自动模式 Auto-mode** | 用分类器识别高风险动作、拦截危险行为、引导 Agent 找更安全方案。但**最高风险的决策仍必须交人类审核** |
 | **延迟工具调用 Deferred tool calls** | 遇到需用户确认/补充信息的操作，Agent 终止本轮 Run、保存会话状态、发起审批请求。用户回复作为新事件进收件箱，唤醒 Agent 恢复会话。等待期间 Worker 可处理别的事件，不整体阻塞 |
 
-![权限三层防护：敏感凭据由外部代理注入、Agent 不持密钥；分类器在 Auto-mode 下拦截高危动作；需确认的操作转为延迟工具调用，终止本轮 Run 并向用户发起审批](.../assets/2026-11-16-Always-on-Agents/img_006.png)
+![权限三层防护：敏感凭据由外部代理注入、Agent 不持密钥；分类器在 Auto-mode 下拦截高危动作；需确认的操作转为延迟工具调用，终止本轮 Run 并向用户发起审批](../assets/2026-11-16-Always-on-Agents/img_006.png)
 
 ## 六、发件箱：把控输出，避免轰炸
 
 普通对话生成内容直接流式推给用户；常驻 Agent 多在后台工作，用户不需要看每一步思考，只需要最终结果和关键摘要。
 
-![发件箱与消息投递器：单次运行只产出三种结局——无需通知、发送消息、询问用户；消息进入发件箱表（时间／内容／状态，如 14:10 尚未收到回复·待发送），由后台消息投递器合并限流后推给用户，或经自有界面展示](.../assets/2026-11-16-Always-on-Agents/img_007.gif)
+![发件箱与消息投递器：单次运行只产出三种结局——无需通知、发送消息、询问用户；消息进入发件箱表（时间／内容／状态，如 14:10 尚未收到回复·待发送），由后台消息投递器合并限流后推给用户，或经自有界面展示](../assets/2026-11-16-Always-on-Agents/img_007.gif)
 
 一次 Run 结束只有三种结局：
 
@@ -150,7 +151,7 @@ Agent 反复休眠、上下文窗口反复重置，记忆系统就是它的**外
 
 ## 七、整机闭环
 
-![五组件闭环全景（原图为动图）：What starts a run（Timers→Event inbox）→ What a run works with（A run in a session ⇄ Memory / Permissions，可自设 follow-up 回到 Timers）→ What leaves a run（Outbox → The user），用户的回答案为一条事件回到收件箱](.../assets/2026-11-16-Always-on-Agents/img_001.gif)
+![五组件闭环全景（原图为动图）：What starts a run（Timers→Event inbox）→ What a run works with（A run in a session ⇄ Memory / Permissions，可自设 follow-up 回到 Timers）→ What leaves a run（Outbox → The user），用户的回答案为一条事件回到收件箱](../assets/2026-11-16-Always-on-Agents/img_001.gif)
 
 定时器或外部系统产生事件 → 写入事件收件箱 → Worker 拾取、启动 Run、开启或恢复会话 → 运行之初读取记忆拿到用户指令与任务进度 → 每步工具调用经权限校验 → 完成本轮更新记忆 → 产出消息送发件箱 → 分发到用户。
 

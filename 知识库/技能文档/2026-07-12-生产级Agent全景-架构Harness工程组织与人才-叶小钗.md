@@ -1,3 +1,19 @@
+---
+type: concept
+title: "生产级 Agent 全景：架构、Harness 工程、组织与人才"
+date: "2026-07-12"
+tags:
+  - 架构
+  - Harness
+  - 生产级
+  - Loop
+  - Skill
+  - 设计
+source: "公众号 · 叶小钗"
+source_url: "https://mp.weixin.qq.com/s/rZEqIQR-RcNBWMH_9xq2bw"
+related:
+  - "[[2026-12-12-阿里云AI-Agent-Handbook-30章踩坑记录-何码先生]]"
+---
 # 生产级 Agent 全景：架构、Harness 工程、组织与人才
 
 > 作者：叶小钗
@@ -221,3 +237,7 @@ Demo 通常只覆盖前两个阶段，工程工作在后面四个。
 - 公众号：叶小钗
 - 归档日期：2026-07-12
 - 原文链接：https://mp.weixin.qq.com/s/rZEqIQR-RcNBWMH_9xq2bw
+
+## 相关归档
+
+- [[2026-12-12-阿里云AI-Agent-Handbook-30章踩坑记录-何码先生]]｜本篇回答"生产级 Agent 的架构、Harness 工程、组织与人才怎么配"，是自上而下的全景；那篇是阿里云《AI Agent Handbook》读书笔记，提供自下而上的踩坑清单与六条约束自检表，可当作前者的落地检查项。

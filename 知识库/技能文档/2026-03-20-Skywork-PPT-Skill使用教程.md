@@ -1,4 +1,5 @@
 ---
+type: tutorial
 title: 装了一个Skill，PPT从灾难变成了咨询公司水准
 author: 大刘
 date: 2026-03-20

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: "[开源]一款企业级可视化智能体平台，完整的 Agent 工程化解决方案"
 source: "一飞开源"
 source_url: "https://mp.weixin.qq.com/s/0YuBMU0v0F9J2QCLU5FmdA"
