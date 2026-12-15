@@ -129,7 +129,7 @@ RAG-Anything 的切入点很精准：**不把文档拆成孤立的文字碎片�
 - [[2026-06-17-RAGFlow深度解析-企业知识库与Agent搭建]] — 企业级 RAG 全栈方案，与 RAG-Anything 直接可比；RAGFlow 偏工程化部署，RAG-Anything 偏跨模态理解深度
 - [[2026-06-20-从原始到Agentic——8种RAG架构深度解析与生产实践指南]] — RAG 架构演进全景，本篇可定位为"图谱增强型多模态 RAG"的一个实例
 - [[2026-08-18-TokBrain-抖音内容本地多模态知识库]] — 同样是多模态本地知识库路线的实践
-- [[2026-07-13-DeepTutor-港大开源AI个性化辅导私教-25KStar]] / [[港大开源AgentSpace-数字员工协作空间]] / [[OpenSpace-Skill进化-HKUDS-6600Star]] — 同属 HKUDS 港大团队开源系列，可横向观察该团队的技术取向
+- [[2026-07-13-DeepTutor-港大开源AI个性化辅导私教-25KStar]] / [[技能文档/2026-07-08-港大开源AgentSpace-数字员工协作空间]] / [[技能文档/2026-07-09-OpenSpace-Skill进化-HKUDS-6600Star]] — 同属 HKUDS 港大团队开源系列，可横向观察该团队的技术取向
 - [[2026-12-02-GenericAgent-三千行核心代码的自我进化Agent]] — 同日归档，同为"把某个环节做到极致"的开源项目，但 RAG-Anything 的社区热度曲线健康得多
 
 ## 归档日志

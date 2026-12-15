@@ -105,4 +105,4 @@ skill 文件为纯 markdown 规则，零网络/执行调用，已逐文件核查
 
 - [[2026-08-02-no-ai-slop-去除AI味写作Skill]]
 - [[2026-06-10-昨天GitHub被AI屠榜了但这波风向变了]]
-- [[Prompt-Engineering_Skill-蒸馏5家系统提示词]]
+- [[技能文档/2026-07-12-Prompt-Engineering_Skill-蒸馏5家系统提示词]]

@@ -7,9 +7,9 @@ tags: [agent-framework, harness, skill-system]
 sources:
   - 技能文档/2026-07-18-DeepAgents深度源码解析与工程实践.md
   - 技能文档/2026-07-07-深入理解Deep-Agents-Subagents子代理编排机制.md
-  - 技能文档/DeepAgents为什么值得学-LangGraph实践者视角.md
-  - 技能文档/LangChain-DeepAgents-17个内置中间件详解.md
-  - 技能文档/LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解.md
+  - 技能文档/2026-06-12-DeepAgents为什么值得学-LangGraph实践者视角.md
+  - 技能文档/2026-06-28-LangChain-DeepAgents-17个内置中间件详解.md
+  - 技能文档/2026-06-24-LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解.md
 confidence: medium
 ---
 

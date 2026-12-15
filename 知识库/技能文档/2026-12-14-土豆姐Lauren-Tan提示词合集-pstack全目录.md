@@ -501,7 +501,7 @@ pstack 技能原文要点：操作者总在为同样的错误纠正 Agent，那�
 - [[技能文档/2026-11-24-GrokBot自动化任何事物-土豆姐10个动作]] —— 本篇第一节第 2 条三条《Automate Anything》提示词的出处上下文与更完整的机器人工作流。
 - [[技能文档/2026-12-08-100倍Prompt-一句话让AI跳出局部最优]] —— 本篇第 6 条「痴人说梦」提示词的社区实测与原理拆解。
 - [[技能文档/2026-06-25-Matt-Pocock-loop-me-Skill-拷问27轮转自动化工作流]] —— 同属 Loop / Harness 工程方法论，拷问式需求澄清的另一条路径。
-- [[技能文档/Matt Pocock Teach Skill学Loop Engineering-学习方法论]] —— 同属 Claude Code / Skill 工作流方法论，可对照阅读。
+- [[技能文档/2026-06-28-Matt Pocock Teach Skill学Loop Engineering-学习方法论]] —— 同属 Claude Code / Skill 工作流方法论，可对照阅读。
 
 ## 归档日志
 

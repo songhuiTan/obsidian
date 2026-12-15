@@ -9,6 +9,7 @@ tags:
   - Prompt
   - 技能
 source: "本文档综合了 Anthropic 官方文档、社区最佳实践、Discord/Reddit/X/Substack 等平台的实战经验编写而成。来源链接附于文末。"
+date: "2026-03-07"
 ---
 # Claude Code 最小闭环核心文档：必知必会操作指南
 

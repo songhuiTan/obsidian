@@ -6,7 +6,7 @@ type: concept
 tags: [agent-framework, orchestration, harness, methodology]
 sources:
   - "技能文档/2026-07-07-深入理解Deep-Agents-Subagents子代理编排机制.md"
-  - "技能文档/主流Agent-Harness实现对比-SubAgent与MultiAgent.md"
+  - "技能文档/2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent.md"
   - "技能文档/2026-07-18-DeepAgents深度源码解析与工程实践.md"
   - "技能文档/2026-07-06-实测17种Agentic-Loop-Engineering技术.md"
   - "技能文档/2026-06-09-你还在一句句指挥-AI，Anthropic-已经让它自己派一群分身去干活了.md"

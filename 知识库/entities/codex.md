@@ -10,9 +10,9 @@ sources:
   - 技能文档/2026-06-22-Prompt-Canvas-Codex无限画布-图片迭代.md
   - 技能文档/2026-07-09-免费开源-烧了1亿Token原型Skill.md
   - 技能文档/2026-06-08-人类对Codex的开发不足1%：干货长文汇总Codex最新玩法、技巧和解答！.md
-  - 技能文档/CodeX 进阶教程 模型变强后开发流程重做.md
+  - 技能文档/2026-06-11-CodeX 进阶教程 模型变强后开发流程重做.md
   - 技能文档/2026-06-17-Fable5下架-但工作流被Codex继承.md
-  - 技能文档/Visual IP Illustrations-文章配图写成Codex-Skill.md
+  - 技能文档/2026-07-05-Visual IP Illustrations-文章配图写成Codex-Skill.md
 confidence: medium
 ---
 

@@ -5,16 +5,16 @@ updated: 2026-07-21
 type: entity
 tags: [agent-framework, harness, tool, skill-system, orchestration, aigc, evaluation]
 sources:
-  - 技能文档/OpenClaw-ClaudeCode全栈开发完整指南.md
-  - 技能文档/OpenClaw爆文分析与养虾实战-2026-03-11.md
-  - 技能文档/OpenClaw对普通人工作的帮助-2026-03-11.md
+  - 技能文档/2026-03-11-OpenClaw-ClaudeCode全栈开发完整指南.md
+  - 技能文档/2026-03-11-OpenClaw爆文分析与养虾实战.md
+  - 技能文档/2026-03-11-OpenClaw对普通人工作的帮助.md
   - 技能文档/2026-03-20-OpenClaw本地可视化看板-Control-Center.md
   - 技能文档/2026-03-16-刚刚，清华团队养出了一只龙虾老师！教育版OpenClaw震撼开源.md
   - 技能文档/2026-06-04-用扣子搭建Agent团队【数字游牧人懒人包】.md
-  - 技能文档/DeerFlow 2.0 - 字节Super Agent Harness-2026-03-27.md
-  - 技能文档/OpenDeepCrew - AI Agent团队编排服务器-2026-03-27.md
+  - 技能文档/2026-03-27-DeerFlow 2.0 - 字节Super Agent Harness.md
+  - 技能文档/2026-03-27-OpenDeepCrew - AI Agent团队编排服务器.md
   - 技能文档/2026-03-18-OpenClaw实战：公众号配图全自动化.md
-  - 技能文档/Obsidian Direct 技能安装.md
+  - 技能文档/2026-03-09-Obsidian Direct 技能安装.md
   - 技能文档/2026-03-17-一天94次提交！我用OpenClaw指挥Claude Code，3天搭出一套AI开发团队.md
   - 技能文档/2026-03-16-这两个开源利器，OpenCLI和BB-Browser，让你的OpenClaw瞬间拥有全互联网能力.md
 confidence: medium
@@ -60,7 +60,7 @@ OpenClaw 作为"项目经理"角色，负责需求理解、任务拆解、进度
 - [[OpenSpace]] —— Skill 进化框架，可增强 OpenClaw 技能市场
 - [[PilotDeck]] —— 清华同体系的多 Agent 操作系统
 - [[WorkBuddy]] —— 生产级 Agent 方法论参考
-- [[技能文档/DeerFlow 2.0 - 字节Super Agent Harness-2026-03-27]] —— 字节开源集成的工作流引擎
+- [[技能文档/2026-03-27-DeerFlow 2.0 - 字节Super Agent Harness]] —— 字节开源集成的工作流引擎
 - [[Hermes Agent]] —— 同为 Agent 框架，不同设计路径
 
 ## 与其他实体的关系
@@ -69,8 +69,8 @@ OpenClaw 是清华大学 Agent 生态的核心平台之一，与 [[Trellis]]（�
 
 ## 来源引用
 
-- 技能文档/OpenClaw-ClaudeCode全栈开发完整指南.md
+- 技能文档/2026-03-11-OpenClaw-ClaudeCode全栈开发完整指南.md
 - 技能文档/2026-03-16-刚刚，清华团队养出了一只龙虾老师！教育版OpenClaw震撼开源.md
 - 技能文档/2026-03-20-OpenClaw本地可视化看板-Control-Center.md
-- 技能文档/DeerFlow 2.0 - 字节Super Agent Harness-2026-03-27.md
-- 技能文档/OpenDeepCrew - AI Agent团队编排服务器-2026-03-27.md
+- 技能文档/2026-03-27-DeerFlow 2.0 - 字节Super Agent Harness.md
+- 技能文档/2026-03-27-OpenDeepCrew - AI Agent团队编排服务器.md

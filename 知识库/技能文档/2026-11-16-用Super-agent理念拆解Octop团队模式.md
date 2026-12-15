@@ -34,7 +34,7 @@ DeepSeek 发布长文系统阐述 Super-Agent 设计理念——打破 AI「单�
 
 ---
 
-> 相关归档：[[技能文档/2026-10-15-自托管AI-Agent开源项目-腾讯Octop|Octop 项目介绍与实测（10,294⭐）]]（项目概况、安装与本机运行）｜[[技能文档/DeerFlow 2.0 - 字节Super Agent Harness-2026-03-27|DeerFlow 2.0：字节 Super Agent Harness]]
+> 相关归档：[[技能文档/2026-10-15-自托管AI-Agent开源项目-腾讯Octop|Octop 项目介绍与实测（10,294⭐）]]（项目概况、安装与本机运行）｜[[技能文档/2026-03-27-DeerFlow 2.0 - 字节Super Agent Harness|DeerFlow 2.0：字节 Super Agent Harness]]
 
 ---
 

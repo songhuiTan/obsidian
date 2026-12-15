@@ -5,8 +5,8 @@ updated: 2026-07-21
 type: comparison
 tags: [comparison, agent-framework, orchestration, harness]
 sources:
-  - 技能文档/LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解.md
-  - 技能文档/LangGraph讲透系列01-为什么需要LangGraph.md
+  - 技能文档/2026-06-24-LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解.md
+  - 技能文档/2026-07-07-LangGraph讲透系列01-为什么需要LangGraph.md
   - 技能文档/2026-07-18-DeepAgents深度源码解析与工程实践.md
   - 技能文档/2026-07-17-Hermes五角色模型3.0-一人公司OPC架构设计.md
   - 技能文档/2026-07-02-为什么选择LangGraph.md

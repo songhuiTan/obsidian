@@ -5,8 +5,8 @@ updated: 2026-07-21
 type: entity
 tags: [agent-framework, skill-system, methodology, harness]
 sources:
-  - 技能文档/OpenSpace-Skill进化-HKUDS-6600Star.md
-  - 技能文档/OpenSpace核心机制分析与MyHarness优化方案-2026-04-06.md
+  - 技能文档/2026-07-09-OpenSpace-Skill进化-HKUDS-6600Star.md
+  - 技能文档/2026-04-06-OpenSpace核心机制分析与MyHarness优化方案.md
 confidence: medium
 ---
 
@@ -58,5 +58,5 @@ OpenSpace 关注的是 [[Trellis]] 和 [[OpenClaw]] 都未深度处理的技能�
 
 ## 来源引用
 
-- 技能文档/OpenSpace-Skill进化-HKUDS-6600Star.md
-- 技能文档/OpenSpace核心机制分析与MyHarness优化方案-2026-04-06.md
+- 技能文档/2026-07-09-OpenSpace-Skill进化-HKUDS-6600Star.md
+- 技能文档/2026-04-06-OpenSpace核心机制分析与MyHarness优化方案.md

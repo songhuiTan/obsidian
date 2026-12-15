@@ -97,7 +97,7 @@ source_url: "https://mp.weixin.qq.com/s/F_nKFylvJiVVcNnQodLgoQ"
 
 - [[2026-06-28-Function-Call-MCP-工具治理]] — Function Call/MCP/工具治理体系
 - [[2026-06-13-Loop Engineering：当你不应该再手动写 prompt，而是设计让 AI 运行 AI 的系统]] — 从 Prompt 工程到设计 AI 运行 AI 的系统
-- [[技能文档/kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）]] — 知识库搭建
+- [[技能文档/2026-06-20-kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）]] — 知识库搭建
 
 ---
 

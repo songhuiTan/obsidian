@@ -5,7 +5,7 @@ updated: 2026-07-21
 type: entity
 tags: [tool, harness, skill-system, claude-code]
 sources:
-  - 技能文档/OpenDev-Rust开源终端Agent-论文架构全拆解.md
+  - 技能文档/2026-06-23-OpenDev-Rust开源终端Agent-论文架构全拆解.md
 confidence: medium
 ---
 
@@ -77,4 +77,4 @@ OpenDev 是 [[Claude Code]] 生态中重要的开源替代和架构参考。与 
 
 ## 来源引用
 
-- 技能文档/OpenDev-Rust开源终端Agent-论文架构全拆解.md
+- 技能文档/2026-06-23-OpenDev-Rust开源终端Agent-论文架构全拆解.md

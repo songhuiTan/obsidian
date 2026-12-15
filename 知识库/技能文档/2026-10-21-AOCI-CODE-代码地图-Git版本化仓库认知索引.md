@@ -173,7 +173,7 @@ Agent 读项目规则 → 当前 Guide → 完整 Whole-Index，然后才去看�
 - [[2026-08-07-给ClaudeCode装代码图谱-工具调用降47-Token降32]] — sense/codegraph/CodeGraph 三工具与量化基准（同主线：认知前置）
 - [[2026-08-16-archify-代码库生成可交互架构图-极客之家]] — 读代码库出可交互架构图，模型出 JSON、程序渲染
 - [[2026-06-16-9张AI生成的图吃透任何一个前端项目]] — 九段提示词批量产出代码地图（零安装路线）
-- [[OpenWiki-Agent时代代码库文档基础设施]] — 代码库→面向 agent 的文档，`openwiki --init/--update`
+- [[技能文档/2026-07-08-OpenWiki-Agent时代代码库文档基础设施]] — 代码库→面向 agent 的文档，`openwiki --init/--update`
 - [[2026-06-05-OpenViking给Agent建可检索会生长的上下文数据库]] — L0/L1/L2 三层上下文分层架构
 
 ## 归档日志

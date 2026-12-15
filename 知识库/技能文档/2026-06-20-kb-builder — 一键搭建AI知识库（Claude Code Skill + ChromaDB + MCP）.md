@@ -147,5 +147,5 @@ kb-builder 可以作为一个**独立的 Hermes skill** 接入现有体系：
 
 ## 相关文档
 
-- 技能文档/Claude Prime 一键告别重复 Prompt 工程.md（三层架构理念相通）
+- 技能文档/2026-06-18-Claude Prime 一键告别重复 Prompt 工程.md（三层架构理念相通）
 - 技能文档/Claude-Code-必备-skill-10分钟做出专业PPT、Excel分析和Word报告.md（同为 Claude Code Skill）

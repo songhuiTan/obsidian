@@ -131,5 +131,5 @@ Hermes 已有完整的 skills 系统（`skill_manage`、`skill_view`、`skills_l
 
 - [[技能文档/2026-06-11-ANYTHING2SKILL：从知识编译技能，帮Agent把知识变成能力]]
 - [[技能文档/2026-06-01-AI-Agent-Skill-工程化-01：写-Skill-不是写-Prompt，构建可迭代的工程体系]]
-- [[技能文档/Claude Prime 一键告别重复 Prompt 工程]]
+- [[技能文档/2026-06-18-Claude Prime 一键告别重复 Prompt 工程]]
 - [[技能文档/2026-06-04-SkillDAG把孤立技能变成会进化的关系图]]

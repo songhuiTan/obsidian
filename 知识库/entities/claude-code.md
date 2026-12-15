@@ -5,18 +5,18 @@ updated: 2026-07-21
 type: entity
 tags: [claude-code, tool, harness, skill-system]
 sources:
-  - 技能文档/Claude Code官方Loop Engineering教程.md
+  - 技能文档/2026-07-06-Claude Code官方Loop Engineering教程.md
   - 技能文档/2026-06-22-Claude-Code-loop循环-自动化开发工作流（抖音视频）.md
   - 技能文档/2026-06-08-Claude-Code-必备-skill-10分钟做出专业PPT、Excel分析和Word报告.md
   - 技能文档/2026-07-02-CoreCoder-Claude-Code底层开源复刻.md
-  - 技能文档/ai-job-search-17.7KStar-Claude-Code-AI求职框架.md
+  - 技能文档/2026-07-09-ai-job-search-17.7KStar-Claude-Code-AI求职框架.md
   - 技能文档/2026-07-21-claude-video-Codex浏览视频的神级Skill.md
-  - 技能文档/Claude Prime 一键告别重复 Prompt 工程.md
+  - 技能文档/2026-06-18-Claude Prime 一键告别重复 Prompt 工程.md
   - 技能文档/2026-06-10-从 Claude Code 动态工作流看 Agent Harness 设计.md
   - 技能文档/2026-06-05-基于顶级Agent（Claude Code）的Harness工程搭建式业务Agent评测方案.md
-  - 技能文档/Claude Code源码泄露分析-2026-03-31.md
-  - 技能文档/Claude Code 开源编译版 free-code.md
-  - 技能文档/Claude Code + Stitch 2.0 无限生成网站终极指南.md
+  - 技能文档/2026-03-31-Claude Code源码泄露分析.md
+  - 技能文档/2026-04-02-Claude Code 开源编译版 free-code.md
+  - 技能文档/2026-03-23-Claude Code + Stitch 2.0 无限生成网站终极指南.md
   - 技能文档/2026-04-27-魔改源码｜ClaudeCode-桌面端功能直接拉满.md
 confidence: medium
 ---

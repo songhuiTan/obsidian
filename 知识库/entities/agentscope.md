@@ -5,9 +5,9 @@ updated: 2026-07-21
 type: entity
 tags: [agent-framework, enterprise, orchestration]
 sources:
-  - 技能文档/AgentScope 2.0深度解读-阿里达摩院生产级多智能体框架.md
-  - 技能文档/AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地.md
-  - 技能文档/AgentScope-Java-2.0-无状态引擎和AgentState详解.md
+  - 技能文档/2026-06-09-AgentScope 2.0深度解读-阿里达摩院生产级多智能体框架.md
+  - 技能文档/2026-06-24-AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地.md
+  - 技能文档/2026-06-23-AgentScope-Java-2.0-无状态引擎和AgentState详解.md
   - 技能文档/2026-06-04-AgentScope-Java-2.0-打造分布式企业级智能体底座.md
 confidence: medium
 ---

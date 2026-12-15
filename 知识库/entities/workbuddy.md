@@ -7,7 +7,7 @@ tags: [methodology, enterprise, production, orchestration, harness]
 sources:
   - 技能文档/2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态.md
   - 技能文档/2026-07-12-生产级Agent全景-架构Harness工程组织与人才-叶小钗.md
-  - 技能文档/WorkBuddy绩效自评8个Prompt模板.md
+  - 技能文档/2026-06-01-WorkBuddy绩效自评8个Prompt模板.md
 confidence: medium
 ---
 
@@ -77,4 +77,4 @@ WorkBuddy 是一套评价和指导所有 Agent 平台/框架的方法论。[[Tre
 
 - 技能文档/2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态.md
 - 技能文档/2026-07-12-生产级Agent全景-架构Harness工程组织与人才-叶小钗.md
-- 技能文档/WorkBuddy绩效自评8个Prompt模板.md
+- 技能文档/2026-06-01-WorkBuddy绩效自评8个Prompt模板.md

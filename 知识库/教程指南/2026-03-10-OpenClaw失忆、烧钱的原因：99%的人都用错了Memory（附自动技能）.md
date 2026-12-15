@@ -3,6 +3,7 @@ title: OpenClaw失忆、烧钱的原因：99%的人都用错了Memory（附自�
 author: MarkWave
 source: https://mp.weixin.qq.com/s/h-mivAS0azlkkkVi4HmzYA
 tags: [OpenClaw, Memory, AI, 技术文章]
+date: "2026-03-10"
 ---
 
 90%的玩家使用OpenClaw，都面临这样的问题：

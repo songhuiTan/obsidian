@@ -19,7 +19,7 @@ tags:
   - MIT
 related:
   - '[[2026-06-26-momo-code-自进化自微调Code-Agent]]'
-  - '[[主流Agent-Harness实现对比-SubAgent与MultiAgent]]'
+  - '[[技能文档/2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent]]'
   - '[[2026-09-16-阿里OpenCodeReview-AI代码审查工具开源]]'
   - '[[2026-11-26-OpenCoDesign-AI直接出可点原型-本地优先开源设计工具]]'
 ---
@@ -128,7 +128,7 @@ mise use -g opencode                               # mise ≥ 2026.10.9
 ## 与库内内容的关联
 
 - [[2026-06-26-momo-code-自进化自微调Code-Agent]] —— momo Code **基于 OpenCode 框架衍生**；本篇是上游框架本体，momo 在其上加了双速自进化（快环 `/evolve` + 慢环 `/fine-tune`）。
-- [[主流Agent-Harness实现对比-SubAgent与MultiAgent]] —— OpenCode 在该篇中作为被对比的 Harness 出现；本篇补它的服务端架构与双 Agent 设计。
+- [[技能文档/2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent]] —— OpenCode 在该篇中作为被对比的 Harness 出现；本篇补它的服务端架构与双 Agent 设计。
 - 易混项目消歧：[[2026-09-16-阿里OpenCodeReview-AI代码审查工具开源]] 是阿里的 AI 代码审查工具，[[2026-11-26-OpenCoDesign-AI直接出可点原型-本地优先开源设计工具]] 是本地优先的原型设计工具，二者与 OpenCode 无关，不是同一项目。
 
 ## 待核实与风险

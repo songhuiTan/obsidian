@@ -6,19 +6,19 @@ type: entity
 tags: [agent-framework, orchestration, harness]
 sources:
   - 技能文档/2026-07-02-为什么选择LangGraph.md
-  - 技能文档/LangGraph讲透系列01-为什么需要LangGraph.md
-  - 技能文档/LangGraph讲透系列02-项目总览-monorepo核心库和依赖关系.md
-  - 技能文档/LangGraph讲透系列03-从最小例子开始-StateGraph是怎么建图的.md
-  - 技能文档/LangGraph讲透系列04-状态合并-Annotated与reducer.md
+  - 技能文档/2026-07-07-LangGraph讲透系列01-为什么需要LangGraph.md
+  - 技能文档/2026-07-08-LangGraph讲透系列02-项目总览-monorepo核心库和依赖关系.md
+  - 技能文档/2026-07-09-LangGraph讲透系列03-从最小例子开始-StateGraph是怎么建图的.md
+  - 技能文档/2026-07-10-LangGraph讲透系列04-状态合并-Annotated与reducer.md
   - 技能文档/2026-07-12-LangGraph讲透系列06-并行分支fan-out与join.md
   - 技能文档/2026-07-14-LangGraph讲透系列08-Checkpoint状态如何持久化与恢复.md
-  - 技能文档/LangChain源码解析02-Runnable把一切串起来.md
+  - 技能文档/2026-07-08-LangChain源码解析02-Runnable把一切串起来.md
   - 技能文档/2026-07-12-LangChain源码解析05-Tool如何从函数变成契约.md
   - 技能文档/2026-07-12-LangChain源码解析06-Prompt和Parser守住两端.md
   - 技能文档/2026-07-13-LangChain源码解析07-BaseChatModel如何统一模型调用.md
   - 技能文档/2026-07-15-LangChain源码解析09-create_agent如何编译Agent运行图.md
   - 技能文档/2026-06-04-LangGraph-RAG-Memory-MCP企业级AI助手架构.md
-  - 技能文档/主流Agent-Harness实现对比-SubAgent与MultiAgent.md
+  - 技能文档/2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent.md
   - 技能文档/2026-06-16-Agent面试拷打全链路模拟面试.md
   - 技能文档/2026-07-15-LangGraph-OpenAI-SDK-Skills-MCP都不是企业Agent最终答案.md
 confidence: medium

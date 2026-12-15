@@ -5,9 +5,9 @@ updated: 2026-07-21
 type: comparison
 tags: [comparison, harness, agent-framework, orchestration, skill-system]
 sources:
-  - 技能文档/主流Agent-Harness实现对比-SubAgent与MultiAgent.md
-  - 技能文档/Trellis-团队级Agent-Harness框架-拆解vs-Superpowers.md
-  - 技能文档/OpenSpace-Skill进化-HKUDS-6600Star.md
+  - 技能文档/2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent.md
+  - 技能文档/2026-07-07-Trellis-团队级Agent-Harness框架-拆解vs-Superpowers.md
+  - 技能文档/2026-07-09-OpenSpace-Skill进化-HKUDS-6600Star.md
   - 技能文档/2026-07-15-拆完WorkBuddy-我看到了生产级Agent的完整形态.md
   - 技能文档/2026-06-15-小米HarnessX-Agent-Harness进化-弱模型最高+44%.md
   - 技能文档/2026-07-06-从Vibe-Coding到Harness-腾讯大仓AI工程化实战.md

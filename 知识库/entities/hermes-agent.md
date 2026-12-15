@@ -8,11 +8,11 @@ sources:
   - 技能文档/2026-07-17-Hermes五角色模型3.0-一人公司OPC架构设计.md
   - 技能文档/2026-06-22-Hermes-多角色架构OPC模式-一人公司（抖音视频）.md
   - 技能文档/2026-06-06-autoresearch到auto-alpha-Agent自主研究范式实战.md
-  - 技能文档/LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解.md
+  - 技能文档/2026-06-24-LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解.md
   - 技能文档/2026-06-17-1次安装5大Agent入驻-OhMyHermes.md
   - 技能文档/hermes-llm-wiki实战/2026-05-05-Hermes满配指南-7步.md
   - 技能文档/hermes-llm-wiki实战/2026-05-05-Hermes资源库-飞书归档.md
-  - 技能文档/hermes-llm-wiki实战/Hermes 这个技能我一直没碰，跑完一遍后悔没早试.md
+  - 技能文档/2026-04-17-Hermes 这个技能我一直没碰，跑完一遍后悔没早试.md
 confidence: medium
 ---
 

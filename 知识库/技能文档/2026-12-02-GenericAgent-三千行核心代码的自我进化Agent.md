@@ -162,7 +162,7 @@ GenericAgent 和你手上这套栈是**同一条技术路线的两个实现**—
 ## 关联阅读
 
 - [[2026-08-27-Prime-Agent-自进化Harness框架]] — 同是自进化路线（RLM + 运行时 /refine），但走 harness 层进化，且发布次日遭实名打假；GenericAgent 走的是"技能落盘"的实证路线，争议小得多
-- [[自我进化的Harness_AI-Agent自动发现Bug自动提修复PR]] — Harness 自我修复闭环，可与 GenericAgent 的技能固化做对比：一个修的是框架代码，一个修的是技能库
+- [[技能文档/2026-07-12-自我进化的Harness_AI-Agent自动发现Bug自动提修复PR]] — Harness 自我修复闭环，可与 GenericAgent 的技能固化做对比：一个修的是框架代码，一个修的是技能库
 - [[2026-11-17-LoopForge-腾讯云端自进化研发平台]] — 云端自进化研发平台，与本地个人自动化的定位差异
 - [[2026-06-11-OpenSquilla：Agent Skill 开始自进化了]] — 技能自进化这一机制的早期观察
 

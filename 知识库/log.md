@@ -517,3 +517,14 @@
 - 互链：旧篇 10-30 career-ops、ai-job-search、resume-template、FDE 作战手册均补 frontmatter related 与文末「相关归档」回链，旧文正文未动
 - 导航：`快速导航.md`「🤖 Claude Code & Codex」置顶新增一行；README 与导航计数 464→**465/465**
 - 约束：库根未新建文件；无半成品标记
+
+## [2026-12-15] rename | 无日期前缀文件全量补日期前缀（91 篇）
+- 触发：小谭「知识库中有很多文章没有日期前缀，按最新 llm-wiki 规则重整」；规则依据 SCHEMA.md「文件名 = YYYY-MM-DD-标题.md，日期用归档日」
+- 备份：`~/.hermes/cache/scratch/kb-reorg-backup-20261215-144655/`（515 篇 md，9.8M；含改前完整目录树）
+- 改名 91 篇（git mv 保留历史）：技能文档 84 / 教程指南 5 / 复盘日记 2 / InStreet经验 3 / ClawBot技能学习 1 / OpenClaw系统 1（去重 91）；另 22 篇去掉文件名尾部重复日期（如 `-2026-04-06.md`）
+- 日期来源：82 篇取 frontmatter 已有 date/archived/publish_time；9 篇由正文线索倒推（Apify 2026-03-01 / Claude code to openclaw 2026-03-07 / Agent Reach·飞书API 2026-03-09 / OpenClaw 新手必装 2026-03-09 / OpenClaw失忆 2026-03-10 取 git 首提日 / 幕僚长工作流 2026-06-04 / 复盘日记 03-09、03-11）；小谭确认「按你推断吧」
+- frontmatter 补 date 4 篇（Agent Reach / 飞书API / Claude code to openclaw / OpenClaw失忆）
+- 同步引用：`快速导航.md` 18 行链接 + 17 处 `—` 日期列按文件名回填；`entities/` 11 / `concepts/` 2 / `comparisons/` 5 / `SCHEMA.md` sources 路径；16 篇文章正文裸 stem wikilink 补 `技能文档/` 前缀
+- 未动：`log.md` 历史条目；未保留 `索引目录/OpenClaw 学习索引.md` 原名（索引文档非文章，不擅加日期）
+- 计数不变：465/465（README 与快速导航 header、磁盘 find 三处一致；改名非新增）
+- 自检：无日期前缀仅剩 `索引目录/OpenClaw 学习索引.md` 1 个；快速导航失链 1 处（`slug`，历史遗留示例，与本次无关）；旧 stem 死链 0

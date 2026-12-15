@@ -228,7 +228,7 @@ README 自述成绩：作者 **@santifer**（Santiago Fernández de Valderrama A
 
 读者（小谭）的现状：**Hermes Agent + Obsidian 知识库（本篇归档后 465 篇）+ qoder 派活桥 + Claude Code / Codex 等 AI CLI**。需要说实话：**小谭目前工作稳定，不在求职周期，这个项目对他不是「马上能用」的工具**。但从「结构样本」角度看，仍有几条可迁移的价值。
 
-1. **同赛道已有条目，必须消歧**：库内已有 [[技能文档/ai-job-search-17.7KStar-Claude-Code-AI求职框架]]，那是 **MadsLorentzen/ai-job-search**（另一个仓库）；本篇是 **career-ops-hq/career-ops**。两者都是「Claude Code 求职框架」，但 career-ops 规模更大（88,571⭐ vs 17.7K⭐）、有 web 版 waitlist、**180+ 公司预配置**、以及 **永不自动投递的 HITL 保证**。另外库内 2026-10-30 还归档过同一仓库的旧篇（冰河技术体验视角，见「相关归档」）——**同一仓库不同来源/不同时间点的两次归档，保留两篇并双向互链，不合并**。
+1. **同赛道已有条目，必须消歧**：库内已有 [[技能文档/2026-07-09-ai-job-search-17.7KStar-Claude-Code-AI求职框架]]，那是 **MadsLorentzen/ai-job-search**（另一个仓库）；本篇是 **career-ops-hq/career-ops**。两者都是「Claude Code 求职框架」，但 career-ops 规模更大（88,571⭐ vs 17.7K⭐）、有 web 版 waitlist、**180+ 公司预配置**、以及 **永不自动投递的 HITL 保证**。另外库内 2026-10-30 还归档过同一仓库的旧篇（冰河技术体验视角，见「相关归档」）——**同一仓库不同来源/不同时间点的两次归档，保留两篇并双向互链，不合并**。
 
 2. **对他个人的实用价值：看 Skill 形态的分层设计**。他不用求职，但这个项目的组织方式值得对照：它把各个能力做成 `modes/*.md`，所有 CLI 共享一个 `SKILL.md` 路由，一份配置支持 6 种以上 CLI，首次启动用聊天完成档案建档。这跟他「宁建新不改旧」和 Hermes 多 skill 结构可以互相参照——尤其是「路由文件薄、模式文件按需加载」的拆分方式。
 
@@ -245,7 +245,7 @@ README 自述成绩：作者 **@santifer**（Santiago Fernández de Valderrama A
 ## 相关归档
 
 - [[技能文档/2026-10-30-career-ops-开源AI求职Agent]]：**同一仓库的上一版归档**（公众号「冰河技术」，2026-10-30，当时实测 78,721⭐ / 14,532 fork）。那篇是作者体验视角 + README 实证；本篇是 2026-12-15「开源github甄选」原文 + 最新实测数据（88,571⭐ / 680 open issues / v1.41.0）。两篇互补，保留不合并。
-- [[技能文档/ai-job-search-17.7KStar-Claude-Code-AI求职框架]]：**另一个仓库** MadsLorentzen/ai-job-search（17.7K⭐，Claude Code 求职框架，`/setup → /scrape → /apply`）。与 career-ops 同赛道但不是同一项目，两篇都保留。
+- [[技能文档/2026-07-09-ai-job-search-17.7KStar-Claude-Code-AI求职框架]]：**另一个仓库** MadsLorentzen/ai-job-search（17.7K⭐，Claude Code 求职框架，`/setup → /scrape → /apply`）。与 career-ops 同赛道但不是同一项目，两篇都保留。
 - [[技能文档/2026-06-22-resume-template-LaTeX简历PDF]]：LaTeX 简历模板，career-ops 的 `latex` / `latex-tex` 模式可导出 LaTeX/Overleaf，两者在「简历输出」上互补。
 - [[技能文档/2026-11-29-程序员转FDE作战手册-从做完需求到对结果负责]]：职业方向主题（程序员转 FDE 的能力模型与求职清单），与求职类工具同版块可交叉参考。
 

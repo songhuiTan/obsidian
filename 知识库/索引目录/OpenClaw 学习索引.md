@@ -8,14 +8,14 @@
 - [[OpenClaw 学习索引]]（当前文档）- 知识库总索引
 
 ### 📖 教程指南
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程]] - 完整的 10 大技能教程
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程]] - 完整的 10 大技能教程
 
 ### 📚 技能文档
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程]] - 10 个必装技能快速参考
-- [[../技能文档/Obsidian Direct 技能安装]] - Obsidian 技能详细说明
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程]] - 10 个必装技能快速参考
+- [[../技能文档/2026-03-09-Obsidian Direct 技能安装]] - Obsidian 技能详细说明
 
 ### 📝 复盘日记
-- [[../复盘日记/2026-03-09 OpenClaw 技能学习与网页抓取复盘]] - 2026年3月9日学习复盘
+- [[../复盘日记/2026-03-09-OpenClaw 技能学习与网页抓取复盘]] - 2026年3月9日学习复盘
 
 ## 🎯 学习路线
 
@@ -38,26 +38,26 @@
 ## 🔍 按技能分类
 
 ### 安全与审计
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#skill-vetting]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#skill-vetting]]
 
 ### 知识管理
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Obsidian Direct]]
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Self-Improving Agent]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Obsidian Direct]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Self-Improving Agent]]
 
 ### 网页抓取
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Playwright Scraper]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Playwright Scraper]]
 
 ### 自动化
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Git 组合包]]
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Take the Wheel]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Git 组合包]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Take the Wheel]]
 
 ### 集成与协同
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#AgentMail Integration]]
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Notion / 飞书插件]]
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Mac Native Suite]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#AgentMail Integration]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Notion / 飞书插件]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Mac Native Suite]]
 
 ### 备份与容灾
-- [[../教程指南/OpenClaw 新手必装 10 Skills 完整教程#Cron Backup]]
+- [[../教程指南/2026-03-09-OpenClaw 新手必装 10 Skills 完整教程#Cron Backup]]
 
 ## 📊 学习进度统计
 
@@ -120,7 +120,7 @@
 ## 📌 快速链接
 
 ### 按日期
-- [[../复盘日记/2026-03-09 OpenClaw 技能学习与网页抓取复盘]]
+- [[../复盘日记/2026-03-09-OpenClaw 技能学习与网页抓取复盘]]
 
 ### 按主题
 - #OpenClaw

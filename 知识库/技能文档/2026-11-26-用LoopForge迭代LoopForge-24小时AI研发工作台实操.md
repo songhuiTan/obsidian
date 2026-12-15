@@ -413,7 +413,7 @@ LoopForge 的定位很克制：**不重造编程工具**，底层仍然是 CodeB
 - [[技能文档/2026-11-17-Agent评测白皮书-业务实践篇-商家AI助手评测与优化闭环|美团 Agent 评测白皮书]]（客观门禁与质量兜底的另一条路径）
 - [[技能文档/2026-11-16-Anthropic-Always-on-Agents-常驻智能体落地框架|Anthropic Always-on Agents]]（常驻 Agent 的组件视角，定时任务的理论底）
 - [[技能文档/2026-11-16-用Super-agent理念拆解Octop团队模式|用 Super-agent 理念拆解 Octop 团队模式]]（同源：DeepSeek《Super-agent 设计探索》）
-- [[技能文档/自我进化的Harness_AI-Agent自动发现Bug自动提修复PR|自我进化的 Harness]]（更早期的"自动发现 Bug 自动提 PR"实验）
+- [[技能文档/2026-07-12-自我进化的Harness_AI-Agent自动发现Bug自动提修复PR|自我进化的 Harness]]（更早期的"自动发现 Bug 自动提 PR"实验）
 
 ---
 

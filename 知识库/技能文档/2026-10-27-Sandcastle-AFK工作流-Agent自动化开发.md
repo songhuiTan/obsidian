@@ -161,7 +161,7 @@ npm run sandcastle
 ## 关联阅读
 
 - [[技能文档/2026-06-25-Matt-Pocock-loop-me-Skill-拷问27轮转自动化工作流]] — **≠ 本篇**：loop-me 是把工作流程逼成 spec 的盘问方法，本篇是把 spec 跑起来的执行框架
-- [[技能文档/Matt Pocock Teach Skill学Loop Engineering-学习方法论]] — **≠ 本篇**：同作者的 Loop Engineering 学习方法论，本篇是可运行代码
+- [[技能文档/2026-06-28-Matt Pocock Teach Skill学Loop Engineering-学习方法论]] — **≠ 本篇**：同作者的 Loop Engineering 学习方法论，本篇是可运行代码
 - [[技能文档/2026-11-12-Modern-Web-Guidance-给AI装现代Web知识大脑]] — 同期另一条路线：Sandcastle 给 agent 加执行力，Modern Web Guidance 给 agent 加判断力
 - [[技能文档/2026-07-15-Loop-Engineering-AI编程智能体生产级代码生成闭环-银河技术]] — 生产级 Loop 的四平面架构与五层失效模式，可用来评估 Sandcastle 的工程完整度
 

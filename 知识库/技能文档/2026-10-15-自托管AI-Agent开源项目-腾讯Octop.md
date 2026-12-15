@@ -328,7 +328,7 @@ https://github.com/TencentCloud/Octop
 - [[技能文档/2026-09-03-CubePlex-企业级Agent平台正式开源]] — 同赛道：Harness + MCP + Skills + Memory 的企业级 Agent 平台
 - [[技能文档/2026-09-16-MOVO-基于DeepSeek-Harness的企业Agent平台]] — 同赛道：把 DeepSeek Harness 当引擎补治理层，Docker Compose 12 服务
 - [[技能文档/2026-06-16-Agent-Harness-Engineering生产级拆解]] — Octop 的 harness-agent / harness-gateway / harness-memory / harness-browser 正是这套工程实践的产物
-- [[技能文档/LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解]] — 与 Hermes 的框架级对照
+- [[技能文档/2026-06-24-LangGraph-vs-DeepAgents-vs-Hermes-三大Agent框架源码拆解]] — 与 Hermes 的框架级对照
 
 ## 归档日志
 

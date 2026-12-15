@@ -143,7 +143,7 @@ RAG 已不再是简单的"检索+生成"管道，而是融合向量、图谱、A
 
 ## 相关文档
 
-- [[技能文档/kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）]]
+- [[技能文档/2026-06-20-kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）]]
 - [[技能文档/2026-06-14-干掉NotebookLM-Trove-AI开源项目+Obsidian-本地AI知识库]]
 - [[技能文档/2026-06-13-百亿级知识检索的私有化RAG系统-从微服务设计到云原生弹性伸缩]]
-- [[教程指南/AI落地的6个生死关 陪跑复盘]]
+- [[教程指南/2026-06-19-AI落地的6个生死关 陪跑复盘]]

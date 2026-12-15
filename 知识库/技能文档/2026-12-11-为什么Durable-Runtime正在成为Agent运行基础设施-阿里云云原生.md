@@ -20,10 +20,10 @@ tags:
   - 企业级
 related:
   - "[[2026-06-04-AgentScope-Java-2.0-打造分布式企业级智能体底座]]"
-  - "[[AgentScope-Java-2.0-无状态引擎和AgentState详解]]"
+  - "[[技能文档/2026-06-23-AgentScope-Java-2.0-无状态引擎和AgentState详解]]"
   - "[[2026-11-16-MOVO多用户Runtime架构-几百人同时使用]]"
   - "[[2026-07-14-LangGraph讲透系列08-Checkpoint状态如何持久化与恢复]]"
-  - "[[AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地]]"
+  - "[[技能文档/2026-06-24-AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地]]"
   - "[[2026-12-12-阿里云AI-Agent-Handbook-30章踩坑记录-何码先生]]"
 ---
 
@@ -460,10 +460,10 @@ AgentCore 管理身份、凭据、沙箱和弹性资源，Harness 负责推理�
 ## 相关归档
 
 - [[2026-06-04-AgentScope-Java-2.0-打造分布式企业级智能体底座]] — 同一产品线的分布式底座：分布式 Session、沙箱快照、多租户隔离；本篇的 Durable Runtime 补的是它之上的「任务级持久执行」。
-- [[AgentScope-Java-2.0-无状态引擎和AgentState详解]] — AgentState、故障转移与 per-session 中断的底层细节，可对照本篇的 Checkpoint / ThreadState / Interaction。
+- [[技能文档/2026-06-23-AgentScope-Java-2.0-无状态引擎和AgentState详解]] — AgentState、故障转移与 per-session 中断的底层细节，可对照本篇的 Checkpoint / ThreadState / Interaction。
 - [[2026-11-16-MOVO多用户Runtime架构-几百人同时使用]] — 另一条多用户 Runtime 路线：容器生命周期与数据持久化解耦，可对照本篇的 Turn 级调度与恢复。
 - [[2026-07-14-LangGraph讲透系列08-Checkpoint状态如何持久化与恢复]] — 另一框架的 Checkpoint 恢复实现，与本篇的 Commit / Step 恢复边界互为参照。
-- [[AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地]] — AgentScope 框架总览，帮助定位 Durable 在整体架构中的位置。
+- [[技能文档/2026-06-24-AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地]] — AgentScope 框架总览，帮助定位 Durable 在整体架构中的位置。
 - [[2026-12-12-阿里云AI-Agent-Handbook-30章踩坑记录-何码先生]] — 从选型与踩坑视角看同一问题：那篇的重复提交实验量化了「结果未知时先核对业务状态」的代价，本篇给出持久执行层怎么支撑这种恢复。
 
 ---

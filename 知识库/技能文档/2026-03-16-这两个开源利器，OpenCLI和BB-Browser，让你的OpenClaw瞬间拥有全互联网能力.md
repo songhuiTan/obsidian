@@ -235,4 +235,4 @@ OpenCLI和BB-Browser真正把“浏览器即API”从概念变成了可落地的
 
 ---
 
-> 📌 2026-12 更新：OpenCLI 现状（32,979⭐ / 170+ 站点适配器 / 确定性 JSON + Agent Skills 生态 / 与 browser-use、Playwright MCP 对比）已并入 [[OpenCLI - 浏览器桥接多平台命令行工具-2026-03-27]]。
+> 📌 2026-12 更新：OpenCLI 现状（32,979⭐ / 170+ 站点适配器 / 确定性 JSON + Agent Skills 生态 / 与 browser-use、Playwright MCP 对比）已并入 [[技能文档/2026-03-27-OpenCLI - 浏览器桥接多平台命令行工具]]。

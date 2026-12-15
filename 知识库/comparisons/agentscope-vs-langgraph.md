@@ -5,11 +5,11 @@ updated: 2026-07-21
 type: comparison
 tags: [comparison, agent-framework, orchestration, enterprise]
 sources:
-  - 技能文档/AgentScope 2.0深度解读-阿里达摩院生产级多智能体框架.md
-  - 技能文档/AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地.md
-  - 技能文档/AgentScope-Java-2.0-无状态引擎和AgentState详解.md
-  - 技能文档/LangGraph讲透系列01-为什么需要LangGraph.md
-  - 技能文档/LangGraph讲透系列03-从最小例子开始-StateGraph是怎么建图的.md
+  - 技能文档/2026-06-09-AgentScope 2.0深度解读-阿里达摩院生产级多智能体框架.md
+  - 技能文档/2026-06-24-AgentScope框架浅析与最佳实践-从框架内核到生产级多智能体落地.md
+  - 技能文档/2026-06-23-AgentScope-Java-2.0-无状态引擎和AgentState详解.md
+  - 技能文档/2026-07-07-LangGraph讲透系列01-为什么需要LangGraph.md
+  - 技能文档/2026-07-09-LangGraph讲透系列03-从最小例子开始-StateGraph是怎么建图的.md
   - 技能文档/2026-07-14-LangGraph讲透系列08-Checkpoint状态如何持久化与恢复.md
 confidence: medium
 ---

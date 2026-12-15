@@ -6,10 +6,10 @@ type: comparison
 tags: [comparison, rag, knowledge-base, methodology]
 sources:
   - 技能文档/2026-06-20-从原始到Agentic——8种RAG架构深度解析与生产实践指南.md
-  - 技能文档/结构树检索RAG_不用向量数据库不做Chunk的RAG方案.md
-  - 技能文档/千万文档级RAG逼近零幻觉-10M向量18ms-CRAG四层防线.md
+  - 技能文档/2026-07-12-结构树检索RAG_不用向量数据库不做Chunk的RAG方案.md
+  - 技能文档/2026-07-12-千万文档级RAG逼近零幻觉-10M向量18ms-CRAG四层防线.md
   - 技能文档/2026-06-30-SAG-LLM-Wiki-最强知识库方法论.md
-  - 技能文档/Google OKF 企业 AI 上下文架构解析.md
+  - 技能文档/2026-07-13-Google OKF 企业 AI 上下文架构解析.md
   - 技能文档/2026-06-04-LangGraph-RAG-Memory-MCP企业级AI助手架构.md
 confidence: medium
 ---

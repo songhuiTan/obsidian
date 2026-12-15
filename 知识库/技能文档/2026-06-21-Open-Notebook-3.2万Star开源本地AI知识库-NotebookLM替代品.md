@@ -131,5 +131,5 @@ Open Notebook 与 kb-builder 在**功能上高度重叠**，但定位不同：
 ## 相关文档
 
 - [[技能文档/2026-06-14-干掉NotebookLM-Trove-AI开源项目+Obsidian-本地AI知识库]]
-- [[技能文档/kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）]]
+- [[技能文档/2026-06-20-kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）]]
 - [[技能文档/2026-06-20-从原始到Agentic——8种RAG架构深度解析与生产实践指南]]

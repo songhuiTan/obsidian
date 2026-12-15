@@ -37,7 +37,7 @@ Wiki 页通过 `sources:` frontmatter 引用用户内容，例如：
 ```yaml
 sources:
   - 技能文档/2026-06-20-从原始到Agentic-8种RAG架构深度解析与生产实践指南.md
-  - 技能文档/kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）.md
+  - 技能文档/2026-06-20-kb-builder — 一键搭建AI知识库（Claude Code Skill + ChromaDB + MCP）.md
 ```
 
 ## Conventions

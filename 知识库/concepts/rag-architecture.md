@@ -6,14 +6,14 @@ type: concept
 tags: [rag, knowledge-base, methodology, comparison]
 sources:
   - "技能文档/2026-06-20-从原始到Agentic——8种RAG架构深度解析与生产实践指南.md"
-  - "技能文档/结构树检索RAG_不用向量数据库不做Chunk的RAG方案.md"
-  - "技能文档/千万文档级RAG逼近零幻觉-10M向量18ms-CRAG四层防线.md"
+  - "技能文档/2026-07-12-结构树检索RAG_不用向量数据库不做Chunk的RAG方案.md"
+  - "技能文档/2026-07-12-千万文档级RAG逼近零幻觉-10M向量18ms-CRAG四层防线.md"
   - "技能文档/2026-06-13-百亿级知识检索的私有化RAG系统-从微服务设计到云原生弹性伸缩.md"
   - "技能文档/2026-06-30-SAG-LLM-Wiki-最强知识库方法论.md"
   - "技能文档/2026-06-04-Blockify-IdeaBlock-RAG前置预处理引擎.md"
   - "技能文档/2026-06-05-OpenViking给Agent建可检索会生长的上下文数据库.md"
   - "技能文档/2026-07-18-DeepAgents深度源码解析与工程实践.md"
-  - "技能文档/Google OKF 企业 AI 上下文架构解析.md"
+  - "技能文档/2026-07-13-Google OKF 企业 AI 上下文架构解析.md"
   - "技能文档/2026-06-04-LangGraph-RAG-Memory-MCP企业级AI助手架构.md"
 confidence: medium
 ---

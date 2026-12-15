@@ -154,7 +154,7 @@ Agent 层 = `AGENTS.md` + 各 CLI 包装文件 + `.agents/skills/career-ops/SKIL
 
 | 归档 | 定位 | 与 career-ops 的差异 |
 |------|------|---------------------|
-| [[技能文档/ai-job-search-17.7KStar-Claude-Code-AI求职框架]]（07-09，17.7K⭐） | 同为 Claude Code 系 AI 求职框架，`/setup → /scrape → /apply` | 同为"评估→定制→申请"三段式，但 career-ops 在**边界约束**、Portal 覆盖（100+ 公司 / 55+ 供应商）、追踪闭环（follower/reply-watch/outcome/calibrate）上明显更成熟；ai-job-search 三个月前 17.7K，career-ops 四月底建库、半年 78.7K，社区热度差一个量级 |
+| [[技能文档/2026-07-09-ai-job-search-17.7KStar-Claude-Code-AI求职框架]]（07-09，17.7K⭐） | 同为 Claude Code 系 AI 求职框架，`/setup → /scrape → /apply` | 同为"评估→定制→申请"三段式，但 career-ops 在**边界约束**、Portal 覆盖（100+ 公司 / 55+ 供应商）、追踪闭环（follower/reply-watch/outcome/calibrate）上明显更成熟；ai-job-search 三个月前 17.7K，career-ops 四月底建库、半年 78.7K，社区热度差一个量级 |
 | [[技能文档/2026-06-22-resume-template-LaTeX简历PDF]] | LaTeX 简历模板 + AI 编辑 | 模板是**原材料**，career-ops 的 `latex` / `latex-tex` 模式可以直接吃这套模板做按 JD 定制输出，两者互补而非替代 |
 | [[技能文档/2026-06-07-自研AI简历修改工具汇总]] | 自研改简历工具盘点 | 那些是"改句子"级别的工具；career-ops 是"投不投 + 投给谁 + 投完怎么跟"的全流程 |
 
@@ -176,7 +176,7 @@ Agent 层 = `AGENTS.md` + 各 CLI 包装文件 + `.agents/skills/career-ops/SKIL
 
 - 2026-10-30 归档（微信文章经浏览器提取正文 + og 元数据；README 与 GitHub API 实证补充仓库能力与硬边界；封面图 1 张已下载，文章本身无内嵌正文配图）
 - 仓库数据归档日实测：78,721 ⭐ / 14,532 fork / MIT / 建库 2026-04-04 / 最后推送 2026-10-30
-- 关联归档：[[技能文档/ai-job-search-17.7KStar-Claude-Code-AI求职框架]]、[[技能文档/2026-06-22-resume-template-LaTeX简历PDF]]、[[技能文档/2026-06-07-自研AI简历修改工具汇总]]
+- 关联归档：[[技能文档/2026-07-09-ai-job-search-17.7KStar-Claude-Code-AI求职框架]]、[[技能文档/2026-06-22-resume-template-LaTeX简历PDF]]、[[技能文档/2026-06-07-自研AI简历修改工具汇总]]
 
 ## 相关归档
 

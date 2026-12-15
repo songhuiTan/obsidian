@@ -19,7 +19,7 @@ tags:
 
 > LangGraph 1.2.8 monorepo 结构解析 + 源码阅读路线图
 >
-> 上一篇：[[LangGraph讲透系列01-为什么需要LangGraph]]
+> 上一篇：[[技能文档/2026-07-07-LangGraph讲透系列01-为什么需要LangGraph]]
 
 ## 一、monorepo 结构总览
 

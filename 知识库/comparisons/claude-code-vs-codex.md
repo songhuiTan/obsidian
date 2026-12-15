@@ -6,7 +6,7 @@ type: comparison
 tags: [comparison, claude-code, codex, tool, harness]
 sources:
   - 技能文档/2026-06-15-Codex桌面端教程-30分钟从入门到精通零基础保姆级教程.md
-  - 技能文档/Claude Code官方Loop Engineering教程.md
+  - 技能文档/2026-07-06-Claude Code官方Loop Engineering教程.md
   - 技能文档/2026-06-10-从 Claude Code 动态工作流看 Agent Harness 设计.md
   - 技能文档/2026-06-08-人类对Codex的开发不足1%：干货长文汇总Codex最新玩法、技巧和解答.md
   - 技能文档/2026-07-02-CoreCoder-Claude-Code底层开源复刻.md

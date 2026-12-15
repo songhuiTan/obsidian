@@ -89,7 +89,7 @@ source_url: "https://mp.weixin.qq.com/s/IvND7bIKFiL1EZO-snsDrQ"
 
 ## 关联阅读
 
-- [[Visual IP Illustrations-文章配图写成Codex-Skill]] — 同领域的先导项目 (yangchuansheng/visual-ip-illustrations)，多角色路由 + QA gate，更偏 Codex 生态；本项目的 Shot Config + 双参考体系更体系化
+- [[技能文档/2026-07-05-Visual IP Illustrations-文章配图写成Codex-Skill]] — 同领域的先导项目 (yangchuansheng/visual-ip-illustrations)，多角色路由 + QA gate，更偏 Codex 生态；本项目的 Shot Config + 双参考体系更体系化
 
 ## 战略分析
 

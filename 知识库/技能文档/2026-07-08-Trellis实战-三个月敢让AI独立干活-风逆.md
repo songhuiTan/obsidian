@@ -148,7 +148,7 @@ SessionStart hook 崩溃 bug（子进程用系统 Python 3.9 vs 用户 3.11）�
 
 ## 关联阅读
 
-- [[Trellis-团队级Agent-Harness框架-拆解vs-Superpowers]] — Trellis 技术架构拆解 + vs Superpowers 四维对比（AI海森）
+- [[技能文档/2026-07-07-Trellis-团队级Agent-Harness框架-拆解vs-Superpowers]] — Trellis 技术架构拆解 + vs Superpowers 四维对比（AI海森）
 - [[2026-07-03-Harness-Engineering-AI-Agent从Demo走向生产级可靠性]] — Harness Engineering 方法论
 - [[2026-07-14-Trellis定制工作流-trellis-meta大项目五层防御]] — Trellis 进阶：trellis-meta 定制 workflow + 五层防御
 

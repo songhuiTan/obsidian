@@ -115,7 +115,7 @@ RedFox 是一个新媒体数据接口平台，收集全网（抖音、小红书�
 ## 关联阅读
 
 - [[2026-06-16-流量焦虑被两个开源Skill解决了]] — 另一套自媒体创作 Skill（viral-topic / viral-title），与 Inspiria 的选题功能互补
-- [[MediaCrawler-55K-Star多平台数据采集开源工具]] — 自建爬虫采集方案（Playwright 模拟登录），与 RedFox 的 API 方案对比
+- [[技能文档/2026-07-06-MediaCrawler-55K-Star多平台数据采集开源工具]] — 自建爬虫采集方案（Playwright 模拟登录），与 RedFox 的 API 方案对比
 
 ## 归档日志
 

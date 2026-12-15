@@ -77,8 +77,8 @@ ontology_retract  撤回，带依赖保护
 |---|---|---|---|
 | 宿主 | DeepSeek Harness 插件 | [[技能文档/2026-09-02-DeepSeek-Harness缓存优化-源码拆解]] | 同一生态的缓存与语义两篇 |
 | 企业定位 | DSH 平台 + 本体治理 | [[技能文档/2026-09-16-MOVO-基于DeepSeek-Harness的企业Agent平台]] | MOVO 是平台化路线，这是插件路线 |
-| "拦住坏写入" | functional 冲突拒绝 | [[技能文档/Skill Quality Gate体系-别让不稳定的AI能力进入团队复用]] | 一个守技能质量，一个守数据事实 |
-| 图谱记忆 | TBox+ABox 三元组 | [[技能文档/cross-tool-chat-indexer-AI-Agent共享上下文]] | indexer 管共享上下文，ontology 管事实约束 |
+| "拦住坏写入" | functional 冲突拒绝 | [[技能文档/2026-07-02-Skill Quality Gate体系-别让不稳定的AI能力进入团队复用]] | 一个守技能质量，一个守数据事实 |
+| 图谱记忆 | TBox+ABox 三元组 | [[技能文档/2026-07-10-cross-tool-chat-indexer-AI-Agent共享上下文]] | indexer 管共享上下文，ontology 管事实约束 |
 
 ### 值得借鉴的点
 

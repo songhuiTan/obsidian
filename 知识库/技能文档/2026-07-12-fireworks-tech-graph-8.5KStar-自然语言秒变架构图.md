@@ -112,4 +112,4 @@ npx skills add yizhiyanhua-ai/fireworks-tech-graph --force -g -y
 
 ---
 
-**对比已有归档：** 知识库已有 [[Archify Skill-Agent直接出架构图]]（07-11归档），两者定位不同——Archify 侧重 UML/流程图/时序图，fireworks-tech-graph 侧重 AI/Agent 领域架构图 + 8种风格系统 + 语义形状体系。
+**对比已有归档：** 知识库已有 [[技能文档/2026-07-11-Archify Skill-Agent直接出架构图]]（07-11归档），两者定位不同——Archify 侧重 UML/流程图/时序图，fireworks-tech-graph 侧重 AI/Agent 领域架构图 + 8种风格系统 + 语义形状体系。
