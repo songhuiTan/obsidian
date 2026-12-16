@@ -11,6 +11,8 @@ tags:
   - DeepAgents
 source: "AnthroTech AI（微信公众号）"
 source_url: "https://mp.weixin.qq.com/s/1192zHlUT68ayKgMnOzN7Q"
+related:
+  - 技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md
 ---
 # 深入理解 LangChain / Deep Agents 的 Subagents（子代理）编排机制
 
@@ -102,3 +104,7 @@ result = await agent.invoke(
 | 子代理不被调用 | description 更具体 + 主提示中明确指示用 task() 委派 |
 | 上下文仍在膨胀 | 限字数+子代理写原始数据到文件系统，只返回分析摘要 |
 | 选错子代理 | description 清晰区分，如 quick-researcher vs deep-researcher |
+
+## 相关归档
+
+- [[技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路]] —— Subagents（委托-返回）机制专题；本篇给出其语义定义（Agent-as-Tool）与失败模式边界，可作理论底座。

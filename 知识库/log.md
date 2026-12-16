@@ -611,3 +611,13 @@
 - 互链：6 篇旧文（2026-06-10 Agent Insight、2026-12-16 Lauren Tan、2026-12-16 MaxKB V3、2026-12-15 Archify 与 icm-architect、2026-07-03 Harness Engineering 生产可靠性、2026-12-13 Cognee）补 frontmatter `related` + `## 相关归档` 回链（正文未动）
 - 导航：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加行；README 与快速导航计数 474 → **475/475**
 - 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | Handoff还是Agent-as-Tool？多Agent编排的控制权交接，90%的人选错了
+- 新增：`技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md`（公众号「因吹斯听-路路」·因吹斯听-路路，publish_time 2026-12-16 15:51，原文 10,034 字符 / 3,711 汉字 / 3 张图 / 3 个代码块；按原文 5 节逻辑完整还原：一句话说清 / 核心论点三句话 / 01 两个原语 / 02 三大框架交接语义（含 6×3 对比表）/ 03 实现细节与代码分析（3 段代码 + 四件套）/ 04 应用场景·实战数据·选型指南（含性能对比表 + 5 条踩坑清单）/ 总结 / 这篇对你的价值（5 组对照 + 3 条建议）/ 相关归档 / 归档日志）
+- 图片：3 张直链本地化至 `assets/2026-12-16-Handoff与AgentAsTool/img-1.jpg`~`img-3.jpg`（均 900×500 JPEG，实际落盘 **3/3**）
+- 代码块：**3 代码块已保留**（LangGraph `Command` / OpenAI Agents SDK TypeScript / Vercel AI SDK Orchestrator-Worker），仅清 `\xa0` 为普通空格，代码内容一字未改
+- 数据：所有带来源数字按原文保留并带来源（Tacavar 2026 / Aerospike / agent-harness.ai / BFCL arXiv:2605.24660v2 / Anthropic 15 倍 / langgraph #9072 / adk-python discussion #3330、#5581）；原文「第三方基准口径不一，数字仅供相对参考」声明原样保留；SEO 20 关键词原样保留于归档日志
+- 查重：`Handoff` 库内 9 篇均为顺带提及（06-10 篇仅 4 行、12-03 篇仅归档日志 1 次，其余 7 篇为别话题单词）；`Agent-as-Tool` 仅 06-10 篇 1 命中；`transfer_to_agent` / `input_filter` / `Context Bleed` / `Orchestrator-Worker` / `langgraph-swarm` / `Command(goto` / `Don't Build Multi-Agents` 全 0 命中；`A2A` 7 篇均为别话题顺带提及 → 不合并、新增
+- 互链：7 篇旧文（06-10 SubAgent 与 MultiAgent 对比 / 12-03 多 Agent 编排架构 / 12-15 Harness 五框架横评 / 07-07 DeepAgents Subagents / 12-16 Skydive / 12-16 MaxKB V3 / 12-16 组织智能 CMWE）补 frontmatter `related` + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 475 → **476/476**
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记
