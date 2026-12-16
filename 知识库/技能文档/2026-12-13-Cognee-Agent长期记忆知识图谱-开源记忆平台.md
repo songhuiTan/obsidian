@@ -24,6 +24,7 @@ tags:
   - MCP
 related:
   - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
+  - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
 ---
 
 # Cognee：给 Agent 装上长期记忆的知识图谱
@@ -295,6 +296,8 @@ Cognee 的 `recall` 按问题类型自动选检索策略；现有知识库检索
 - [[2026-06-16-AgentMemory共享工程记忆层]] —— 面向**企业 AI Coding 的共享工程记忆层**（Hooks + MCP + REST），偏团队协作场景；Cognee 面更宽（文档/代码/对话/数据库记录），且强调图结构。注意该文已声明它**不是**腾讯 TencentDB Agent Memory，本篇也不涉及腾讯那个项目。
 - [[2026-06-14-干掉NotebookLM-Trove-AI开源项目+Obsidian-本地AI知识库]] —— `simonlin000/trove-ai`：面向**个人知识管理/稍后阅读**的 Obsidian 本地知识库，不是 Agent 运行时记忆；Cognee 是给 Agent 用的记忆层。
 - [[concepts/memory-systems|Agent 记忆系统（概念页）]] —— 记忆分层、checkpoint、共享工程记忆的概念梳理，可作为理解 Cognee 四操作与四步流程的背景页。
+
+- [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 知识图谱是综述 M 节「显式建模」的代表路线；Cognee 把记忆做成图谱，可对照论文提醒的「显式组织表示并不总能优于其他上下文利用方式」。
 
 ## 归档日志
 

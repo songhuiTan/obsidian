@@ -23,6 +23,7 @@ tags:
   - Cursor
 related:
   - 技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google
+  - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
 ---
 
 # 从单 Agent 盯梢到月合千 PR：如何建立对 Coding Agent 的系统级信任
@@ -265,6 +266,8 @@ Agent 天性喜欢**抄袭代码库里现有的模式**、喜欢**走最短捷�
 - [[技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness]] —— 桌面 Agent 课程中的 `stale_read` 与验收器；与本文的 Verification 硬闭环、防 Agent 盲改的思路相通。
 - [[技能文档/2026-12-14-Agent创建PR超时重试会不会创建第二个-可恢复动态DAG-银河技术]] —— 大量 Agent 自动提 PR 之后的外部写入幂等（operation_id / 超时先查远端）；本篇阶段 4「Agent 自动合并 PR」可作其业务语境的上游。
 - [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]] —— **同一思路的仓库样本**：Cloudflare 安全审计 skill「一组找漏洞、另一组反驳发现」的对抗式验证，以及 Google Elephant-Goldfish「全新会话挑设计文档缺陷」——可对照本篇的 Evals 异构裁判与 verification 框架。
+
+- [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 同讲 Evals / 验证闭环；本篇评测节从综述角度给出「单次任务成功率不够、需要跨任务跨时间系统级评估」的学术论证，可与你那篇的 Evals 实践互为印证。
 
 ## 归档日志
 

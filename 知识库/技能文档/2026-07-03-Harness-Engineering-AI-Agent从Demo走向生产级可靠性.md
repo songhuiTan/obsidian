@@ -5,6 +5,8 @@ author: "AI研究生 / AI大模型观察站"
 date: "2026-07-03"
 source: "https://mp.weixin.qq.com/s/jtuykooSPtcH9KLWmV96Dw"
 tags: [Harness, Agent架构, 生产级可靠性, 工程化, 状态管理, 评估, 编排]
+related:
+  - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
 ---
 
 # Harness Engineering：让 AI Agent 从 Demo 走向生产级可靠性的关键
@@ -95,3 +97,7 @@ Evaluator 不只是读代码，而是与**渲染后的真实输出**交互（点
 > Foundation model 的智能定义了它在 benchmark leaderboard 上的理论上限。**Harness Engineering 的鲁棒性决定了这种智能是否真的能在混乱的真实世界中生存、恢复并交付价值。**
 
 70% 成功率与 95% 成功率之间的差距——demo 与 product 之间的差距——完全存在于 Harness 之中。
+
+## 相关归档
+
+- [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— Harness 从 Demo 到生产可靠性的一线拆解，可对照综述 W 节「规划—工具调用—反馈」循环 + 状态转换验证、以及 Harness Engineering 视角下的业务状态管理与审计追踪。

@@ -601,3 +601,13 @@
 - 互链：7 篇旧文（MaxKB V3、Archify 与 icm-architect、DSH 0.3、NorthCUA、桌面自动化探究、GUI-Agent 全景、BrowserAct Skills）补 frontmatter related + `## 相关归档` 回链（正文未动）
 - 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 473 → **474/474**
 - 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | 浙大&阿里最新综述：企业级Agent正在走向组织智能
+- 新增：`技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md`（公众号「小智」·小智，publish_time 2026-12-16 16:14，原文 6,633 字符 / 4,906 汉字 / 8 张图 / 0 代码块；素材为**公众号论文解读**，按原文 14 节完整还原：一句话 / 论文实测核实 / 关键数字速览 / 开篇 / CMWE 框架 / C-M-W-E 四节 / 评测 / 结语 / 这篇对你的价值 / 相关归档 / 归档日志）
+- 论文核实：**Crossref 实测（2026-12-16）**——《From Organizational Context to Reliable Work: A Survey on Organizational Intelligence of LLM》，标题与原文一致；DOI `10.20944/preprints202612.0462.v1`；类型 posted-content（预印本）；publisher **MDPI AG**；作者 **27 位**（前 6：Xuekun Zhang, Yu Mi, Yan Wang, Yuzhou Chen, Yifan Zhu, Zhixuan Chu）；created **2026-12-07**（原文称 2026-12-04，差 3 天，两说并存并用 `> 归档按：` 注明）；Crossref 无 affiliation，「浙大+阿里联合北大、上交、中科大等机构」按原文称保留、未独立验证
+- 硬数字全保留：截至 2026-11-23，182 篇论文 / 42 核心 / 31 综述 / 30 个评测基准；17 涉组织工作模式（56.7%）/ 14 涉组织上下文（46.7%）/ 8 涉组织建模（26.7%）/ 0 个明确评估持续性组织进化；13 涉规范性 / 9 涉鲁棒性 / 0 全面评估可扩展性 / 2 个部分规模指标；基准 WorkArena++、TheAgentCompany、EnterpriseOps-Gym、CorporateBench、EntLORE、EnterpriseWorldShift
+- 图片：8 张直链本地化至 `assets/2026-12-16-组织智能CMWE/img-1.png`~`img-8.png`（实际落盘 **8/8**，7 张 1080×720，img-7 为 1080×535）
+- 查重：组织智能/Organizational Intelligence/CMWE/WorkArena/EnterpriseOps/CorporateBench/EntLORE/EnterpriseWorldShift/preprints202612 全库 0 命中；TheAgentCompany 在 2026-06-10 Agent Insight 旧文有 1 次顺带提及（非同主题）→ 全新主题，不合并、新增
+- 互链：6 篇旧文（2026-06-10 Agent Insight、2026-12-16 Lauren Tan、2026-12-16 MaxKB V3、2026-12-15 Archify 与 icm-architect、2026-07-03 Harness Engineering 生产可靠性、2026-12-13 Cognee）补 frontmatter `related` + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加行；README 与快速导航计数 474 → **475/475**
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记

@@ -5,6 +5,8 @@ author: Agentic AI研习社
 source_url: "https://mp.weixin.qq.com/s/QlWqu0Gao-0QM1Dk7HdwpA"
 date: "2026-06-10"
 tags: [Agent Insight, Skill Insight, Harness, AI可观测性, Agent评估, Agentic AI]
+related:
+  - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
 ---
 
 # 从Skill Insight到Agent Insight：一次以Harness为中心的演进
@@ -126,3 +128,7 @@ Agent普遍"能演示、难运作"，行业数据已经把这个结论砸实了�
 [15] Huang, K.-H., Prabhakar, A. et al. (Salesforce AI Research). "CRMArena-Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions". arXiv:2505.18878. https://arxiv.org/abs/2505.18878 （访问于 2026-05-29）
 
 [16] Confident AI. "Top 7 LLM Observability Tools" (生产轨迹评测、质量漂移告警与反馈闭环). https://www.confident-ai.com/knowledge-base/compare/top-7-llm-observability-tools （访问于 2026-05-29）
+
+## 相关归档
+
+- [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 共同提及 **TheAgentCompany** 评测基准；那篇从 Skill Insight 讲到 Agent Insight（Harness 可靠性瓶颈），本篇把 Harness Engineering 纳入组织智能的 W 维度（业务状态管理 / 权限检查 / 执行验证 / 异常恢复 / 审计追踪）。
