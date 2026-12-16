@@ -24,6 +24,7 @@ tags:
 related:
   - 技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google
   - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
+  - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
 ---
 
 # 从单 Agent 盯梢到月合千 PR：如何建立对 Coding Agent 的系统级信任
@@ -268,6 +269,7 @@ Agent 天性喜欢**抄袭代码库里现有的模式**、喜欢**走最短捷�
 - [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]] —— **同一思路的仓库样本**：Cloudflare 安全审计 skill「一组找漏洞、另一组反驳发现」的对抗式验证，以及 Google Elephant-Goldfish「全新会话挑设计文档缺陷」——可对照本篇的 Evals 异构裁判与 verification 框架。
 
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 同讲 Evals / 验证闭环；本篇评测节从综述角度给出「单次任务成功率不够、需要跨任务跨时间系统级评估」的学术论证，可与你那篇的 Evals 实践互为印证。
+- [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] —— 共享「可验证性 / 人类在环 / 硬约束 / Verification / Evals」：费用报销合规校验 + 12 条回放门禁（G05/G06/G07/G09/G10/G11 正落在这些能力上）+ 独立校验器一票否决。
 
 ## 归档日志
 

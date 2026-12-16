@@ -5,6 +5,8 @@ source: "叶小钗"
 source_url: "https://mp.weixin.qq.com/s/rqRdHJpcVIu7DP-pwjtkVw"
 date: "2026-07-15"
 tags: [Agent, 生产级, 架构, WorkBuddy, 工程实践]
+related:
+  - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
 ---
 
 > 为什么 90% 的 Agent，最终都进不了生产环境？
@@ -156,3 +158,4 @@ Workflow 和 Agent 不存在谁替代谁，核心是根据**步骤明确度与�
 ## 相关笔记
 
 - [[2026-12-10-MCP只是便桥-实施顾问如何把ERP+AI做成业务功能-老丁]] — 实施交付视角：WorkBuddy 形态之外，何时从 Agent 退出、把稳定能力固化成业务功能
+- [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] — WorkBuddy 上的可运行 FDE 教程：费用报销合规校验案例 + 3 段 Prompt / 6 个 Python 文件 / 12 条回放门禁 / 本机真实输出；「教程资产 vs 产品内置能力」分开写，可对照本篇的产品形态拆解。

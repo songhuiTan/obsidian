@@ -621,3 +621,13 @@
 - 互链：7 篇旧文（06-10 SubAgent 与 MultiAgent 对比 / 12-03 多 Agent 编排架构 / 12-15 Harness 五框架横评 / 07-07 DeepAgents Subagents / 12-16 Skydive / 12-16 MaxKB V3 / 12-16 组织智能 CMWE）补 frontmatter `related` + `## 相关归档` 回链（正文未动）
 - 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 475 → **476/476**
 - 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | FDE 案例：用 WorkBuddy 开发企业级 Agent（可验收工程方法论）
+- 新增：`技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md`（公众号「创社元AI」·创社元AI，publish_time 2026-11-22 06:00，原文 26,065 字符 / 33 张图；按原文 11 节 + 归档补充节完整还原：一句话说清 / 源码仓库（已找到） / 3 分钟速读版 / 口径纪律与三层证据边界 / 趋势判断 / 01–04 / 05–07 / 08–11 / 十个自检问题 / 关键配置与路径 / 运行上下文与主行动 / 参考资料 / 这篇对你的价值 / 相关归档 / 归档日志）
+- 硬数据全保留：185 条硬约束违反（A）、0 条（B）、2/5/5、12/12 PASS、37 步、G09=84 / G07=27 等门禁分布；C01—C12 逐张判定；12 张合成单据设计意图；S1—S9；WorkBuddy 能力地图与 MCP 配置路径冲突登记（`~/.workbuddy/mcp.json` vs `~/.codebuddy/.mcp.json` 待核实不写死）；企业智能体 Manifest 字段；三层证据边界与「模板·示意」「不写效率提升 X%」等免责原话全部保留
+- 源码仓库（用户额外要求）：**原文正文无任何 GitHub 链接**（HTML 142 URL 仅 2 个 github 为微信 core-js 许可证）；原文仅称「工具包已随本文放在同目录 fde_agent_kit/」；**作者本人未公开仓库**。已找到社区还原版 `https://github.com/xiaoxiaoshutong/fde-agent-kit`（⭐0 / fork 0 / issues 0 / 无 License / Python / 建库 2026-11-23T01:23:29Z 文章次日 / 132 文件含 6 个 Python 文件），**性质为社区 OCR 还原版、非作者官方**；还原版 README 自述「从公众号文章截图还原」，其自报 5 项验证数字与四条命令已分层标注为「社区还原版 README 说的」而非原文
+- 图片：33 张直链本地化至 `assets/2026-12-16-FDE-WorkBuddy企业级Agent/img-1.png`~`img-33.png`，**实际落盘 33/33**（img-1 头图，img-2~img-33 对应原文图 1~图 32；img-13、img-14 首次下载为占位小图，已用正确直链重下并核验）
+- 查重：`回放门禁` / `fde_agent_kit` / `xiaoxiaoshutong` 全库 0 命中；`FDE` 12 篇均为职业/方法论/其他案例，无费用报销合规校验教程；`WorkBuddy` 为同名产品多篇顺带提及 → 不合并、新增
+- 互链：6 篇旧文（12-16 组织智能 CMWE / 12-16 MaxKB V3 / 12-16 Lauren Tan / 12-16 多Agent编排 Handoff / 11-29 程序员转FDE作战手册 / 07-15 拆完WorkBuddy）补 frontmatter `related` + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加行；README 与快速导航计数 476 → **477/477**
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记

@@ -18,6 +18,8 @@ tags:
   - Orchestrator-Worker
   - A2A
   - 框架选型
+related:
+  - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
 ---
 
 # Handoff还是Agent-as-Tool？多Agent编排的控制权交接，90%的人选错了
@@ -353,6 +355,7 @@ Hermes 像父 Agent，**qodercli 是子 Agent**：`dispatch.py` 派任务、**�
 - [[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]] —— 同日的「成本视角」：Skydive 按分钟计价，与本篇「Token 成本约 15 倍」「框架税很小、大头是 LLM 调用」呼应。
 - [[技能文档/2026-12-16-MaxKB-V3开源企业级智能体平台-六大升级与搭AI客服实操-逛逛GitHub]] —— 同日 MaxKB 篇提到 Token 用量占 98%；可与本篇「成本大头永远是 LLM 调用和上下文搬运」并读。
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 组织智能综述的 W 维度（组织工作模式）；本篇是单个系统内的控制权交接语义，宏观-微观互补。
+- [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] —— 单 Agent 确定性流程 vs 多 Agent 控制权交接的对照面：那篇把类型化验收（12 条回放门禁 + 独立校验器）做成可运行工程，Manifest 里的 subagents 字段与子 Agent 边界可结合本篇理解。
 
 ## 归档日志
 
