@@ -591,3 +591,13 @@
 - 查重：库内已有 `2026-07-06-MaxKB-AI客服RAG平台分析与避坑.md`（V2 时代分析，V3 零命中），与新篇分工互补 → 不合并、新增；旧篇补 frontmatter related + `## 相关归档` 回链（正文未动）
 - 导航：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加行；README 与快速导航计数 472 → **473/473**
 - 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | Skydive 上线两天，全网把它玩成了贾维斯
+- 新增：`技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生.md`（公众号「何码先生」· 何码先生，publish_time 2026-12-16 13:31，原文 15,010 字符 / 7,590 汉字 / 11 张图 / 0 代码块，第一手深度报道；按原文 12 节完整还原，含官方口径表、摩擦表、作者本机两张实测表、额度表、「该不该用」表、36 条参考阅读、关联分析与归档日志）
+- 图片：11 张直链本地化至 `assets/2026-12-16-Skydive/img-1.gif`~`img-11.gif`（`img-6.jpg` 为 JPEG、`img-9.png` 为 PNG，实际落盘 11/11）
+- 数据：归档日实测 freefall（walidboulanouar/freefall）**10,134⭐** / 1,781 fork / MIT / Python / 建库 2026-12-15 / pushed 2026-12-16（原文 12-16 上午口径 7,305⭐ / 1,278 fork，+39%）；opensky（saadkamal/opensky）**1,238⭐** / 227 fork / MIT / JavaScript / 建库 2026-12-14 / pushed 2026-12-16（原文 926⭐，+34%）；文中用 `> 归档按：` 注明两口径
+- 保留：作者本机实测两表逐数字保留（Pillow 15 次均值 45.8ms / 最慢 58.0ms；JPEG60 128.7KB≈31.6Mbps、JPEG80 175.4KB≈43.1Mbps；变色检出 30/10/5/1 FPS 四组全列）；36 条参考阅读 **36/36 全保留**；三处原文诚实标注原话保留
+- 查重：`Skydive` / `Freefall` / `Opensky` / `Ari Weinstein` 全库 0 命中 → 全新主题，不合并、新增
+- 互链：7 篇旧文（MaxKB V3、Archify 与 icm-architect、DSH 0.3、NorthCUA、桌面自动化探究、GUI-Agent 全景、BrowserAct Skills）补 frontmatter related + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 473 → **474/474**
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记

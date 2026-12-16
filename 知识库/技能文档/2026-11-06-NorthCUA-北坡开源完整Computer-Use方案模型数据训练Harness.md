@@ -13,6 +13,7 @@ source: "公众号 · 刘聪NLP"
 source_url: "https://mp.weixin.qq.com/s/q0Xb1fuQHsFdr1lSuBDZjw"
 related:
   - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
+  - 2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生
 ---
 # NorthCUA — 北坡（奇迹之风）开源的完整 Computer Use 方案：模型 + 数据 + 训练 + Harness
 
@@ -251,3 +252,4 @@ uv run --no-sync northcua --help
 ## 相关归档
 
 - [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 更新分析，其中 cua-mcp 把电脑操作拔掉模型拆成标准服务，可与本篇 NorthCUA 的 Computer Use + Harness 方案对照。
+- [[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]] —— OpenAI Skydive 的两天全网实测汇总：第 09 节把「截屏循环 → 实时视频流」讲透并做了本机实测，可作本篇 Computer Use 架构在商用产品侧的对照样本。

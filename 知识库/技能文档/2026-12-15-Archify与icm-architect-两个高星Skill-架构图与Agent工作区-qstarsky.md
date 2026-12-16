@@ -31,6 +31,7 @@ related:
   - "[[技能文档/2026-12-12-不需要复杂的工作流平台-用文件夹给AI建立工作规则]]"
   - "[[技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱]]"
   - "[[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]]"
+  - "[[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]]"
 ---
 
 # 推荐2个GitHub高星Skill：一句话画出代码库架构图，一套目录给Agent搭好工作区
@@ -264,6 +265,7 @@ npx skills add tt-a1i/archify -g
 - [[技能文档/2026-12-15-career-ops-AI求职Agent-岗位打分与简历定制-开源github甄选]]：同日归档的 Agent Skill 形态项目，可作为「Skill 形态 + README 补充」写法的横向参考。
 - [[技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱]]：20 个开源仓库组成的 AI 游戏工作室清单；同属高星 Skill / 工具生态盘点与实测口径，可作写法参照。
 - [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]]：抖音图文盘点的 5 个高星 AI 配置/Agent Skills 仓库（归档日实测合计 647,893⭐，含 Matt Pocock、Obsidian CEO kepano 等）；同属高星 Skill 生态盘点与归档日实测口径。
+- [[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]]：同日归档的 OpenAI Skydive 两天全网实测汇总（含作者本机实测两张表 + 36 条参考阅读）；与 icm-architect 的「上一步没人确认，下一步不开工」对照 Skydive 实测里的「联系人重名停下来问，猜错一次比慢几十秒严重得多」。
 
 ## 归档日志
 

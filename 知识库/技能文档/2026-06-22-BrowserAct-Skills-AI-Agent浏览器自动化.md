@@ -11,6 +11,8 @@ tags:
   - CLI
 source: "公众号 · 小华同学ai"
 source_url: "https://mp.weixin.qq.com/s/MCVl9OO7mUglXYD_OvBz5w"
+related:
+  - 2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生
 ---
 # AI 自动化真牛X，开源 BrowserAct Skills 让我彻底解放
 
@@ -152,3 +154,7 @@ browser-act --session my-task click 3
 ## 归档日志
 
 - 2026-06-22 归档
+
+## 相关归档
+
+- [[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]] —— OpenAI Skydive 实测汇总：那篇第 05 节「登录态 / 字数限制 / 权限弹窗 / 联系人重名」四类人类世界摩擦，可与本篇的验证码处理、remote-assist 人机协作互相印证。
