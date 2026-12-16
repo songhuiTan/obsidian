@@ -22,6 +22,7 @@ related:
   - 技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱.md
   - 技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理.md
   - 技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md
+  - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
 ---
 
 # Agent Harness 五框架横评：Claude Code / Codex / DeepSeek Harness / Pi / OpenCode
@@ -773,6 +774,7 @@ Result Verify → Observability → Session Store
 - [[技能文档/2026-12-10-拆开桌面Agent黑盒-Astarx-Desktop-Harness专家团连接器与大肥鱼架构]] —— 桌面 Agent Harness 架构拆解；本篇覆盖 Coding Agent Harness 五框架。
 - [[技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱]] —— 20 个开源仓库组成的 AI 游戏工作室清单；其中 #01/#04/#06 等接入 Claude Code / Codex / OpenCode 等 Agent 工作台，可作本篇五框架的应用侧样本。
 - [[技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理]] —— Lauren Tan 的工程方法论全貌（信任曲线 / Verification / Evals / Dune 硬约束架构）；可对照本篇 Harness 七子系统中的权限·沙箱、执行与验证闭环。
+- [[技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州]] —— 第 1–2 章从零实现 Agent Loop 与 Agent Harness（容错恢复 + 本地工具 / MCP / Skills 按需加载），配可运行代码与云端镜像；是本篇五框架横评的教学配套路径。
 
 ---
 - [[技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路]] —— 编排层三框架（OpenAI Agents SDK / LangGraph / Google ADK）控制权交接语义对比 + 3 段代码 + 失败模式；本篇是 Harness 五框架横评，两篇层级不同可对照。

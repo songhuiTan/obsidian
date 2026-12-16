@@ -631,3 +631,13 @@
 - 互链：6 篇旧文（12-16 组织智能 CMWE / 12-16 MaxKB V3 / 12-16 Lauren Tan / 12-16 多Agent编排 Handoff / 11-29 程序员转FDE作战手册 / 07-15 拆完WorkBuddy）补 frontmatter `related` + `## 相关归档` 回链（正文未动）
 - 导航：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加行；README 与快速导航计数 476 → **477/477**
 - 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | 全网爆火的Hello-Agents出续作了！从零做出智能体！
+- 新增：`技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md`（公众号「Datawhale」·陈思州，publish_time 2026-12-06 22:00，原文 2,155 字符 / 1,313 汉字 / 14 图 / 0 代码块；结构：一句话说清 / 项目速览（实测） / 开源初心 / 项目简介 / 学习指南：上下两篇共 10 章（上篇 4 章表来自 README 并标注 + 下篇 6 专题表） / 下篇六个专题项目 / 特别感谢 / 三个前作的对照 / 这篇对你的价值（4 组对照 + 3 条建议） / 相关归档 / 归档日志）
+- 实测数据（2026-12-16 GitHub API）：how-agentic **1,822⭐** / 192 fork / 10 issues / 建库 2026-12-04 / 推送 2026-12-15 / Python / **NOASSERTION（非 MIT）** / size 65,537；Release **V1.0.0 2026-12-09T11:26:07Z**；1,199 文件，`code/chapter01~10` 全存在；在线阅读 https://datawhalechina.github.io/how-agentic/zh/；维护者 陈思州 @jjyaoao（与作者同一人）；贡献者人数不写。前作 hello-agents **90,050⭐**（「全网爆火」标题口径）/ 11,255 fork / 180 issues / 建库 2025-09-07 / NOASSERTION；Agent-Learning-Hub **10,114⭐** / 1,003 fork / 9 issues / 建库 2026-05-17 / 推送 2026-07-19 / HTML / MIT
+- 图片：14 张直链全部本地化至 `assets/2026-12-16-How-Agentic/`，**实际落盘 14/14**（img-1~img-14：前作对照 GitHub 页 / how-agentic 首页 / 10 章内容导航 / Feya ×2 / 咕铛的厨房 ×2 / 灯火小镇 / 电商售后助手 / 机器人装盘实测对比 / 机器人仿真场景 / Agent 工作台 / Datawhale 开源贡献者 / 公众号尾图；第 10/11 直链与图注顺序相反，已按内容归位 img-11 场景在前、img-10 对比在后）
+- source_fidelity：原文要点逐句保留；「接点审阅」原样保留；上篇 4 章表与下篇表来自 README/实测并标注；未编造贡献者人数；未写 MIT（NOASSERTION）；未新增原文没有的数字/章节/项目名；「这篇对你的价值」为归档分析；无占位符
+- 查重：`How-Agentic` / `how-agentic` / `Hello-Agents` / `Agent Learning Hub` / `Agent-Learning-Hub` / `灯火小镇` / `咕铛的厨房` / `Feya` / `GiGPO` / `VLA` 全库 0 命中；`Datawhale` 仅 09-23 FDE 案例库（另一项目）1 篇命中 → 不合并、新增
+- 互链：5 篇旧文（12-16 多Agent编排 Handoff / 12-16 Lauren Tan / 12-16 FDE WorkBuddy / 12-15 Harness 五框架横评 / 09-23 FDE 案例库）补 frontmatter `related` + `## 相关归档`（09-23 为其「九、相关文档」）回链（正文未动，先读后改）；另前向引用 07-27 自进化 Agent 全景调研
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 477 → **478/478**
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载原文图片直链）；库根未新建文件；无半成品标记
