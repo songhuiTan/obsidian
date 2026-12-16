@@ -15,6 +15,8 @@ tags:
   - Agentic Workflow
   - 零代码集成
 source_url: "https://mp.weixin.qq.com/s/E6UIaaLcfQpJuDXLgs94CQ"
+related:
+  - 技能文档/2026-12-16-MaxKB-V3开源企业级智能体平台-六大升级与搭AI客服实操-逛逛GitHub
 ---
 
 # 为什么你的AI客服总答非所问？
@@ -86,3 +88,8 @@ MaxKB 的 workflow 引擎带 function library 和 MCP tool-use 能力：
 - 检查返回结果是否包含来源 chunk、是否方便在业务系统里做权限过滤
 
 > 真正决定成败的，从来不是平台宣称了多少能力，而是**你自己的文档质量、切分策略和权限模型配得怎么样。**
+
+## 相关归档
+
+- [[技能文档/2026-12-16-MaxKB-V3开源企业级智能体平台-六大升级与搭AI客服实操-逛逛GitHub]] —— V3.0.0（2026-12-11 发布）的六大升级拆解与搭 AI 客服完整实操；本篇为 V2 时代的 RAG 分析与避坑，两者不重叠、互为补充。
+- [[技能文档/2026-06-17-RAGFlow深度解析-企业知识库与Agent搭建]] —— 同为企业级 RAG 知识库方案对比。

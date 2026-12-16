@@ -13,6 +13,7 @@ source: "公众号 · 观澜逸趣"
 source_url: "https://mp.weixin.qq.com/s/CLVRJlPWsGrVxFXt4k7LPQ"
 related:
   - 技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰
+  - 技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google
 ---
 # 我用 Matt Pocock 的 Teach Skill 学 Loop Engineering：一套任何人都能学会的学习方法论
 
@@ -205,3 +206,4 @@ Mission 像过滤器：所有内容都要回答"这对我达成目标有没有�
 ## 相关归档
 
 - [[技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰]] —— pstack 上手指南：与 Matt Pocock 按阶段接力（上游 `grill-me`/`to-spec`/`to-tickets` 拆需求，下游 `poteto-mode`/`correct` 做实测验收与防复发）。
+- [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]] —— **同仓库全景**：本篇讲 `teach` 这个 skill 的学习方法论；那篇是 `mattpocock/skills` 仓库全景（归档日实测 348,509⭐）及 5 个高星 AI 配置仓库横比。不重叠。

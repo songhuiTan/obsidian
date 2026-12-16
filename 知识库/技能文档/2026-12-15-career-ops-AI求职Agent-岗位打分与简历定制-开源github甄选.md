@@ -25,6 +25,8 @@ tags:
   - 面试准备
   - HumanInTheLoop
   - 招聘
+related:
+  - 技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness.md
 ---
 
 # career-ops — AI 求职 Agent：先给岗位打分再决定投不投
@@ -248,6 +250,7 @@ README 自述成绩：作者 **@santifer**（Santiago Fernández de Valderrama A
 - [[技能文档/2026-07-09-ai-job-search-17.7KStar-Claude-Code-AI求职框架]]：**另一个仓库** MadsLorentzen/ai-job-search（17.7K⭐，Claude Code 求职框架，`/setup → /scrape → /apply`）。与 career-ops 同赛道但不是同一项目，两篇都保留。
 - [[技能文档/2026-06-22-resume-template-LaTeX简历PDF]]：LaTeX 简历模板，career-ops 的 `latex` / `latex-tex` 模式可导出 LaTeX/Overleaf，两者在「简历输出」上互补。
 - [[技能文档/2026-11-29-程序员转FDE作战手册-从做完需求到对结果负责]]：职业方向主题（程序员转 FDE 的能力模型与求职清单），与求职类工具同版块可交叉参考。
+- [[技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness]]：同为开源项目研究结论归档但主题不同——那篇是桌面 Agent 教学仓库（自带验收器、源码指纹、6 态状态机），可对照其「脚本门禁 + 人工边界」的验收式设计。
 
 ---
 

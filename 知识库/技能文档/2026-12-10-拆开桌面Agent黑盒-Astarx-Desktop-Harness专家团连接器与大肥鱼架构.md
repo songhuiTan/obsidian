@@ -10,6 +10,8 @@ related:
   - '[[2026-11-25-深度解析DeepSeek-Super-agent-多端协同自主Agent设计]]'
   - '[[2026-12-07-Super-Agent到底超级在哪-腾讯技术工程五特性与四产品对比]]'
   - '[[2026-10-05-DSH桌面Agent苦苦菜-子Agent编排与worktree隔离]]'
+  - '[[2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]]'
+  - '[[2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness]]'
 archived: '2026-12-10T00:00:00.000Z'
 category: 技能文档
 source_url: 'https://mp.weixin.qq.com/s/kJm4Vw6DHamNp8of4aC6kQ'
@@ -388,3 +390,8 @@ tags:
 - 原文 22 张架构图，已保存 21 张至 `assets/2026-12-10-Astarx-Desktop-大肥鱼架构图/`（fig01–fig22，缺 fig13）
 - **fig13（`Run → Step` 观测台截图）图源返回 HTTP 400**，多种 URL 变体（`/0`、`/640`、png/jpg/jpeg）均失败，非抓取遗漏，是源站该图不可得
 - 原文标为「astarx实践」系列，同系列另有《社群问答机器人：从耦合脚本到受控流水线的实战复盘》《从 0 到 1 拆透 Agent 记忆（上）：第一性原理、演进脉络与分层边界》，均为同作者待补内容
+
+## 相关归档
+
+- [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架横评（Claude Code / Codex / DSH / Pi / OpenCode），本篇是桌面 Agent Harness（专家团 / 连接器 / 大肥鱼）架构拆解。
+- [[技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness]] —— **同名不同项目，重点消歧**：本篇是得闲发财自研的闭源 Astarx Desktop（五层结构 / 专家团 / 连接器 / 五层记忆 / 大肥鱼）；那篇是 MrLionLee 的开源教学课程 `astarx-desktop-course`（Electron + ACP + Python Harness `astarx_harness`、26 章闯关、Runner、`stale_read`、验收器）。仅名字都叫 Astarx，不合并。

@@ -7,6 +7,7 @@ date: "2026-06-15"
 tags: [AI, Agent, Memory, 记忆, 开源, AI Coding, MCP, 工程化]
 related:
   - "2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台"
+  - "2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校"
 ---
 
 # 深度体验 AgentMemory：给企业 AI Coding 装上共享工程记忆层
@@ -252,3 +253,4 @@ AgentMemory 未必能让 Coding Agent 立刻变得更聪明，但它可以降低
 ## 相关归档
 
 - [[2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台]] —— `topoteretes/cognee`（Apache-2.0，Python）：把文档/代码/对话/数据库记录统一成可自托管知识图谱，提供 remember/recall/improve/forget 四操作；AgentMemory 偏向企业 AI Coding 的共享工程记忆（Hooks + MCP + REST，团队协作视角），Cognee 覆盖更宽且强调图结构，两者对象与侧重不同。
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic 官方研究中文解读：在线记忆笔记 + 离线 Dreaming（纠错、编译 Wiki、精简顶层注入、避免多 Agent 写入冲突、修断链）；AgentMemory 是企业 AI Coding 的共享工程记忆层产品，那篇是通用 Agent 记忆机制与实验。

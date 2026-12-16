@@ -21,6 +21,8 @@ tags:
   - 故障恢复
 related:
   - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
+  - 技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness.md
+  - 技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理.md
 ---
 
 # Agent 创建 PR 超时重试会不会创建第二个？（可恢复动态 DAG 与外部写入去重）
@@ -172,6 +174,8 @@ related:
 - [[技能文档/2026-07-15-Loop-Engineering-AI编程智能体生产级代码生成闭环-银河技术]] — **同作者**。讲 Loop Engineering 的生成闭环与灰度回滚，侧重编程任务闭环；本篇侧重故障后的状态恢复与写入幂等。
 - [[技能文档/2026-12-10-Agent上生产还差哪几步-五层架构与开源学习路线-明队]] — 生产级 Agent 五层架构全景，本篇可作其中"基础设施/执行环境"层关于幂等与故障恢复的细化注脚。
 - [[技能文档/2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] — 幂等主题跨场景对照：DSH 在会话续跑后提示「重复调用之前，先检查上一次被中断的工具调用产生了什么结果」，与本文「超时先查远端结果」是同一问题的两个场景。
+- [[技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness]] — 桌面 Agent 课程版「防重复消费」：第 23 章后台报告先持久保存再通知、父会话锁内按编号认领、随后才标记已消费，与本文 operation_id 去重 / 超时先查远端同源但场景不同。
+- [[技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理]] — Lauren Tan 的工程方法论全貌（信任曲线 / Verification / Evals / Dune 硬约束架构）；其阶段 4「Agent 自动合并 PR」是本文外部写入幂等问题的上游业务语境。
 
 ## 归档日志
 

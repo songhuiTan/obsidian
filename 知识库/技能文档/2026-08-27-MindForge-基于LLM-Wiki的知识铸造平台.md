@@ -5,6 +5,8 @@ source: "是sudden哦（sudden的AI日常）"
 source_url: "https://mp.weixin.qq.com/s/tIZkeDPUx-pq7NCfKweJAg"
 date: "2026-08-26"
 tags: [MindForge, LLM-Wiki, 知识库, 知识图谱, HITL, Karpathy, 开源, RAG, 知识管理]
+related:
+  - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
 ---
 
 # MindForge：基于 Karpathy LLM-Wiki 的知识铸造平台
@@ -124,3 +126,7 @@ tags: [MindForge, LLM-Wiki, 知识库, 知识图谱, HITL, Karpathy, 开源, RAG
 ## 归档日志
 
 - 2026-08-27 归档（Firecrawl 空 markdown → 浏览器 fallback 成功；封面图已存 assets）
+
+## 相关归档
+
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic Agent Memory 中文解读：离线 Dreaming 把日志渐进编译成 Wiki（Stainless 128 会话实验）并修断链；MindForge 是基于 Karpathy LLM-Wiki 的面向人的知识铸造平台（探索→计划→人工审核→摄入→Wiki），那篇讲 Agent 自身的记忆闭环，不是知识生产平台。

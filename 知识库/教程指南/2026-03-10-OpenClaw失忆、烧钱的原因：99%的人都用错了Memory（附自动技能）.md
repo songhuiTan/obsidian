@@ -4,6 +4,8 @@ author: MarkWave
 source: https://mp.weixin.qq.com/s/h-mivAS0azlkkkVi4HmzYA
 tags: [OpenClaw, Memory, AI, 技术文章]
 date: "2026-03-10"
+related:
+  - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
 ---
 
 90%的玩家使用OpenClaw，都面临这样的问题：
@@ -305,4 +307,8 @@ D. 还没开始整理，这篇直接喂给OpenClaw让它自动学习整理！
 下一篇我们来聊聊OpenClaw的自动化神器有什么让你哇塞的玩法，欢迎关注更新！
 
 #OpenClaw#AIAgent#Token优化#AI自动化#AI效率工具#知识管理#AI架构
+
+## 相关归档
+
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic Agent Memory 中文解读（在线记忆笔记 + 离线 Dreaming 五能力 + 顶层注入只留索引）；本篇是 OpenClaw Memory 避坑与自动技能实战（Token 优化视角），那篇提供机制分层与实验证据，可作理论对照。
 

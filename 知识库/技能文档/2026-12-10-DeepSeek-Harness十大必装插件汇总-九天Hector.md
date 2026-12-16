@@ -18,6 +18,10 @@ stats:
 transcript_model: "faster-whisper small (cpu/int8, zh)"
 tags: [AI, Agent, DeepSeek-Harness, DSH, 插件, 多Agent, 视频归档]
 cover: "assets/2026-12-10-九天Hector-DeepSeek-Harness十大必装插件/cover.jpeg"
+related:
+  - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
+  - 技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness.md
+  - 技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱.md
 ---
 
 # 第10集 | DeepSeek Harness 十大必装插件汇总！
@@ -156,6 +160,9 @@ cover: "assets/2026-12-10-九天Hector-DeepSeek-Harness十大必装插件/cover.
 - [[技能文档/2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化]] — “把 Harness 拆成插件”的另一条路线
 - [[技能文档/2026-08-27-Archify-代码库可交互架构图-东哥评测]] — Archify 本体评测
 - [[技能文档/2026-06-05-OpenViking给Agent建可检索会生长的上下文数据库]] — OpenViking 本体
+- [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] — 五框架横评中的 DSH 插件化架构（Cordis / Profile），本篇是十大插件实操清单
+- [[技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness]] — 不依赖 DSH 的自研桌面 Agent 课程（Runner / stale_read / 自带验收器），可作「插件化 vs 自建 Runner」的路线对照
+- [[技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱]] — 20 个开源仓库组成的 AI 游戏工作室清单；其中 #06 DSH Game Studio 是 DSH 生态的垂直应用样本
 
 ## 完整转录
 

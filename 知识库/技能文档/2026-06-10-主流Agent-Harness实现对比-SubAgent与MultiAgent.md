@@ -17,6 +17,8 @@ tags:
   - OpenClaw
   - Hermes
   - Agent As Tool
+related:
+  - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
 ---
 
 # 主流Agent Harness实现对比——SubAgent与MultiAgent
@@ -116,3 +118,7 @@ tags:
 ---
 
 > 相关：被对比对象 OpenCode 的专篇（共享后台 server + build/plan 双 Agent）→ [[2026-12-10-OpenCode-232kstar开源编码Agent-共享后台Server与build-plan双Agent]]
+
+## 相关归档
+
+- [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架全景横评（Claude Code / Codex / DeepSeek Harness / Pi / OpenCode）：本篇是 SubAgent 与 MultiAgent 专题，那篇是五个框架的架构横向对比，两篇互补不合并。

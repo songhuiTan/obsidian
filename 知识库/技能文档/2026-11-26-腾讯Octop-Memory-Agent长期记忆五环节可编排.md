@@ -16,6 +16,8 @@ tags:
   - 主动召回
   - Hermes适配
   - MCP
+related:
+  - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
 ---
 
 # 如何让 Agent 记得住、查得准、改得对？腾讯 Octop Memory 实践
@@ -207,3 +209,7 @@ hermes octopmemory search "Python" -n 5 --corpus all
 - 事实核对：`octop-memory` 122⭐/51 forks/9 issues/MIT/v1.0.7 与 `octop` 12,549⭐/1,805 forks/640 issues 均为**归档日 GitHub API 实测**（非文章口径，文章未给任何数字）
 - 深度来源：除公众号正文外，另读仓库 README / `docs/integrations.md` / `docs/agent/PROJECT_MAP.md` / `docs/agent/KNOWN_RISKS.md` / `plugins/hermes/octopmemory/plugin.yaml`，补出文章未提的 Hermes 适配器细节与已知风险
 - 本机核对：Hermes v0.21.0（满足适配器 v0.10.0+ 要求），当前 `memory.provider=memory_tencentdb`，**未做任何安装或 provider 变更**（本文仅为归档，安装需另行确认）
+
+## 相关归档
+
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic Agent Memory 研究中文解读（在线记忆笔记 + 离线 Dreaming 五能力）；Octop Memory 是腾讯的工程治理方案（五环节可编排、候选审批、主动召回），侧重平台治理，那篇侧重模型自身的记忆机制与实验数据。

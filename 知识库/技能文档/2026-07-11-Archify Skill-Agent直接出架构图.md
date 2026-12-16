@@ -11,6 +11,8 @@ tags:
   - Claude
 source: "公众号 · 阿飞AI实操日记"
 source_url: "https://mp.weixin.qq.com/s/Mx7GN07Sos67xeN2dPcyRA"
+related:
+  - "[[技能文档/2026-12-15-Archify与icm-architect-两个高星Skill-架构图与Agent工作区-qstarsky]]"
 ---
 # Archify Skill：让 Agent 直接出架构图
 
@@ -80,3 +82,7 @@ GitHub：https://github.com/tt-a1i/archify
 - 复杂图需检查箭头方向、节点分组、中文标签换行
 
 > 工具负责生成图，我们负责判断这张图有没有把问题讲明白。
+
+## 相关归档
+
+- [[技能文档/2026-12-15-Archify与icm-architect-两个高星Skill-架构图与Agent工作区-qstarsky]] — 2026-12-15 公众号「qstarsky」实测：Express 5.3.0 源码级实测与四道检查、「已验证来源」面板、诚实保留（行号存在≠业务理解正确）；与本文（简明能力介绍）互补，保留不合并。

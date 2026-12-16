@@ -22,6 +22,8 @@ tags:
   - 上下文工程
   - Python
   - MCP
+related:
+  - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
 ---
 
 # Cognee：给 Agent 装上长期记忆的知识图谱
@@ -301,3 +303,4 @@ Cognee 的 `recall` 按问题类型自动选检索策略；现有知识库检索
 - **跑分**严格取 README 的 BEAM 表格原值（100K=0.79、10M=0.67），并保留其"不同对话/不同摄入模型/不同检索流程、比较前读 REPORT.md、分布式 10M 仍有复现差距"的限定，未做任何外推。
 - **图片**：README 中的 `assets/*.gif`、`*.svg` 未落盘，未作为本地图片引用，界面以文字描述。
 - **查重**：库内搜索 `cognee` / `topoteretes` **0 命中**，本篇为新增，不合并；与库内记忆类项目按"对象不同"各自保留并互链。
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic 官方研究《The components of agent memory》的中文解读：讲 Agent 记忆的边界、在线记忆笔记三发现与离线 Dreaming 五能力；Cognee 是开源自托管记忆平台，那篇是通用记忆机制与实验研究，对象不同。

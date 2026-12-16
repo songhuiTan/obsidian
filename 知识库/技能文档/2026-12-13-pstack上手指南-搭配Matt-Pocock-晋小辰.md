@@ -20,6 +20,8 @@ aliases:
 related:
   - 技能文档/2026-12-09-土豆姐提示词体系-鱼皮拆解四层与pstack开源
   - 技能文档/2026-12-14-土豆姐Lauren-Tan提示词合集-pstack全目录
+  - 技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理
+  - 技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google
 ---
 
 # pstack 上手指南：核心能力 + 搭配 Matt Pocock（从"AI 写完就翻车"到"跑完敢直接合"）
@@ -316,6 +318,8 @@ agent 能不能自己闭环，很大程度取决于你用的栈方不方便它�
 - [[技能文档/2026-06-25-Matt-Pocock-loop-me-Skill-拷问27轮转自动化工作流]] —— 本文 05 节「上游搭档」的另一半：Matt Pocock 的 loop-me 拷问式需求澄清。
 - [[技能文档/2026-06-28-Matt Pocock Teach Skill学Loop Engineering-学习方法论]] —— 同为 Claude Code / Skill 工作流方法论，视角不同，可对照阅读。
 - [[技能文档/2026-12-14-土豆姐Lauren-Tan提示词合集-pstack全目录]] —— 第三视角：**一手提示词合集**，英文原文逐字 + 中文翻译 + 36 技能 / 24 原则全目录。本篇（操作手册）负责「照着装」，该篇负责「拿去抄」。
+- [[技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理]] —— **工程方法论全貌**：信任曲线四阶段 / Verification / Skills + Evals / Dune 硬约束架构。本篇讲 pstack 安装与用法，该篇讲这些验证技能背后的信任演进框架与硬约束体系。
+- [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]] —— **Matt Pocock 仓库实测口径**：`mattpocock/skills` 归档日实测 348,509⭐ / MIT / Shell，描述为 "Straight from my .agents directory."；可与本篇的 Matt Pocock 工作流搭配参考。
 
 ## 归档日志
 

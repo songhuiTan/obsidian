@@ -7,6 +7,7 @@ date: "2026-06-30"
 tags: [SAG, LLM Wiki, 知识库, RAG, GraphRAG, 组织记忆, 企业知识管理, SQL-RAG, 多跳检索, Karpathy]
 related:
   - 技能文档/2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse.md
+  - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
 ---
 
 # SAG+LLM WIKI：我将称之为最强知识库！
@@ -124,3 +125,4 @@ Karpathy 于 2026-04-04 发布 LLM Wiki gist。核心想法：**不要只让大�
 ## 相关归档
 
 - [[2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse]]——回答"个人本地底座三层职责怎么分、怎么按阶段落地"；本篇回答"企业级检索能力如何从 RAG 进化到 GraphRAG / SAG"，二者分别对应下层本地架构与上层检索能力。
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic Agent Memory 中文解读：离线 Dreaming 把日志渐进编译成 Wiki（Stainless 128 会话实验）并修补断链，也提到 Karpathy LLM Wiki 思路；本篇 SAG+LLM Wiki 讲企业知识库检索架构（SQL-RAG），一个偏检索架构、一个偏 Agent 记忆的生成与维护机制。

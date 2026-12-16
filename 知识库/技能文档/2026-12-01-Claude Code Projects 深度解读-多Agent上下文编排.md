@@ -5,6 +5,9 @@ source: 字节笔记本
 source_url: https://mp.weixin.qq.com/s/O0sCZvF1F_tqUD5axGuMhA
 date: 2026-12-01
 tags: [Claude Code, Projects, 多Agent协作, 上下文工程, Context Orchestration, Coordinator, 上下文漂移, Agent架构]
+related:
+  - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
+  - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
 ---
 
 # AI Coding 新的里程碑！Claude Code Projects 深度解读
@@ -311,3 +314,8 @@ Claude Code Projects 目前提供了一套初步的项目级协调机制，仍�
 ---
 
 **归档说明**：原文含 12 张图片元素，其中 11 张为 1×1 计数/装饰 GIF，仅 1 张有效配图（五类上下文生命周期示意图）已保留。原文正文中的「信息流图」「协作关系图」「工作流图」为公众号内嵌图片，未成功提取，正文已用文字完整描述其内容。
+
+## 相关归档
+
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic Agent Memory 中文解读：其中「多 Agent 同写共享表 57→41 项（72%）vs 独立 Agent + 独立页面 100%」可与本篇多 Agent 上下文编排互参；本篇讲 Claude Code Projects 的上下文编排，那篇讲 Agent 记忆写入与离线 Dreaming，主题不同。
+- [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架横评中 Claude Code 的架构定位，本篇是 Claude Code Projects 的多 Agent 上下文编排专篇。

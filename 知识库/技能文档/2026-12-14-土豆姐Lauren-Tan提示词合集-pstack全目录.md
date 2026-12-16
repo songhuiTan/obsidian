@@ -20,6 +20,8 @@ tags:
   - 上下文工程
   - Cursor
   - Claude-Code
+related:
+  - 技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理
 ---
 
 # 土豆姐（Lauren Tan @poteto）提示词合集与 pstack 全目录
@@ -502,6 +504,7 @@ pstack 技能原文要点：操作者总在为同样的错误纠正 Agent，那�
 - [[技能文档/2026-12-08-100倍Prompt-一句话让AI跳出局部最优]] —— 本篇第 6 条「痴人说梦」提示词的社区实测与原理拆解。
 - [[技能文档/2026-06-25-Matt-Pocock-loop-me-Skill-拷问27轮转自动化工作流]] —— 同属 Loop / Harness 工程方法论，拷问式需求澄清的另一条路径。
 - [[技能文档/2026-06-28-Matt Pocock Teach Skill学Loop Engineering-学习方法论]] —— 同属 Claude Code / Skill 工作流方法论，可对照阅读。
+- [[技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理]] —— **工程方法论全貌**：信任曲线四阶段 / Verification（Glass、Feature Map）/ Skills + Evals（PStack、Benny）/ Dune 硬约束架构。本篇是她的提示词原文（拿去抄），该篇是这些实践的工程方法论背景（看懂怎么扩展信任）。
 
 ## 归档日志
 

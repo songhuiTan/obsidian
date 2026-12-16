@@ -13,6 +13,7 @@ source: "Seebin 公众号"
 source_url: "https://mp.weixin.qq.com/s/9iOh0gG0Vp_gXip3FP6Xwg"
 related:
   - 技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰
+  - 技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google
 ---
 # Matt Pocock 发了新 loop-me Skill：拷问 27 轮后，它把你的日常工作变成了自动流程
 
@@ -88,3 +89,4 @@ npx skills@latest add mattpocock/skills/in-progress/loop-me
 ## 相关归档
 
 - [[技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰]] —— pstack 上手指南：与 Matt Pocock 按阶段接力（上游 `grill-me`/`to-spec`/`to-tickets` 拆需求，下游 `poteto-mode`/`correct` 做实测验收与防复发）。
+- [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]] —— **同仓库全景**：本篇讲 `loop-me` 这单个 skill；那篇是 `mattpocock/skills` 仓库全景（归档日实测 348,509⭐）及 5 个高星 AI 配置仓库横比。不重叠。

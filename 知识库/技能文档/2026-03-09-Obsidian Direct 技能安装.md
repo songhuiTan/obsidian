@@ -10,6 +10,8 @@ tags:
   - 知识库
   - 搜索
 source_url: "https://skills.sh/kepano/obsidian-skills/obsidian-cli"
+related:
+  - 技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google
 ---
 # Obsidian Direct 技能安装
 
@@ -65,3 +67,7 @@ Obsidian Direct 是一个把过程和结果沉淀到 Obsidian 的技能链路，
 ## 📂 分类
 
 - #工具 #Obsidian #AI #知识管理 #技能安装
+
+## 相关归档
+
+- [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]] —— **同仓库全景**：本篇安装的是 `kepano/obsidian-skills` 里的 `obsidian-cli` 单个 skill；那篇是该仓库 58,959⭐ 的全景（列为 5 个高星开源仓库之一），并介绍它与 Obsidian 知识库写作规范的关系。不重叠。

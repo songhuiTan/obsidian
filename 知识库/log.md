@@ -528,3 +528,66 @@
 - 未动：`log.md` 历史条目；未保留 `索引目录/OpenClaw 学习索引.md` 原名（索引文档非文章，不擅加日期）
 - 计数不变：465/465（README 与快速导航 header、磁盘 find 三处一致；改名非新增）
 - 自检：无日期前缀仅剩 `索引目录/OpenClaw 学习索引.md` 1 个；快速导航失链 1 处（`slug`，历史遗留示例，与本次无关）；旧 stem 死链 0
+
+## [2026-12-15] archive | Anthropic Agent Memory 三组件与 Dreaming 机制（南七技校·中文解读）
+- 新增：`技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md`（公众号「南七技校」2026-12-15 21:15，原文 4,488 字符）；标注为 Anthropic 官方研究中文解读，非原文，正文保留作者第一人称与全部数字
+- 图片：7 张（原文 7 个 [IMAGE] 位，任务简述写 6 张）本地化至 `assets/2026-12-15-Anthropic-Agent-Memory/img-1.png`~`img-7.png` 并按序配图注
+- 查重：搜 `Dreaming` / `CL-Bench` / `Stainless` / `components-of-agent-memory` 0 命中，本篇新增不合并；同主题 20+ 篇写互链消歧
+- 互链：Cognee、Octop Memory、AgentMemory、SAG-LLM-Wiki、MindForge、OpenClaw失忆教程、Claude Code Loop Engineering、Claude Code Projects 共 8 篇旧文补 frontmatter related + 文末 `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 465→**466/466**
+- 约束：库根未新建文件；无半成品标记；未联网抓取正文
+
+## [2026-12-15] archive | Agent Harness 五框架横评（智能体AI）
+- 新增：`技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md`（公众号「智能体AI」2026-12-07 08:00，原文 16,524 字符，3 张图、无代码块）；按原文九章保留全部概念表、模块表、对比表、架构示意与金句，另附 5 组小谭技术栈对照 + 3 条建议
+- 图片：3 张本地化至 `assets/2026-12-15-Agent-Harness五框架横评/img-1.png`~`img-3.png`，按原文顺序配图注
+- 查重：库内 33 篇 Harness 相关，149 句实质句重合 0.0%；`Everything is a Plugin` / `Cordis` / `App Server` / `pi-ai` / `pi-agent-core` / `pi-coding-agent` 库内空白；唯一同主题近邻 `2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent` 为 SubAgent 专题，保留两篇、互链消歧
+- 互链：SubAgent 对比、DSH 0.3、Super-agent 原文、DSH 十大插件、Harness Engineering 从零搭建、Claude Code Loop Engineering、Claude Code Projects、Astarx 桌面 Harness 共 8 篇旧文补 frontmatter related + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 466→**467/467**
+- 约束：未联网重抓正文/未使用 WebFetch；未补写原文没有的 star 数、仓库链接或版本号（仅保留原文「2026 年 2 月」时间点）；库根未新建文件；无半成品标记
+
+## [2026-12-15] archive | Astarx Desktop Course（MrLionLee 开源课程，研究结论归档）
+- 新增：`技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness.md`（研究结论归档，来源 GitHub API 实查 + README + `docs/architecture-spine.md` + `docs/curriculum.md` + `scripts/course.py`，非公众号文章）；含 26 章路线图/四检查点、8 条核心机制、教学设计（三视图/四卡/course.py 6 态/源码指纹/SHA-256）、16 篇机制图解专栏、工程成熟度诚实评估（0⭐/0 fork/2 commit 同秒/零社区验证）、4 组小谭派活桥对照 + 3 条落地建议
+- 查重：库内 `astarx` 仅命中 `2026-12-10-拆开桌面Agent黑盒-Astarx-Desktop-Harness专家团连接器与大肥鱼架构.md`（得闲发财自研闭源 Astarx Desktop，0 次提 Electron/ACP/Python）——**同名不同项目**，两篇互链消歧、不合并、未删改旧篇正文
+- 互链：2026-12-10 Astarx Desktop、12-03 多Agent编排工具、12-14 可恢复动态DAG、12-15 DSH 0.3、12-15 career-ops、12-10 DSH 插件共 6 篇旧文补 frontmatter related + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 467→**468/468**
+- 约束：本篇无图片，未创建 assets 目录；未联网抓取额外页面；库根未新建文件；无半成品标记
+
+## [2026-12-15] archive | Archify 与 icm-architect 两个高星 Skill 实测（qstarsky）
+- 新增：`技能文档/2026-12-15-Archify与icm-architect-两个高星Skill-架构图与Agent工作区-qstarsky.md`（公众号「qstarsky」2026-12-15 18:00，原文 2,778 字符，3 张图，无代码块）；含 Express 5.3.0 完整实测（8 组件/8 关系/11 处引用）、点击节点「已验证来源」、icm-architect 图书馆比喻/走查测试/四阶段流水线与 check.md 未签停工、不适用场景、README 补充（含 Hermes Agent 官方支持）、6 组小谭栈对照与 3 条落地建议
+- 图片：3 张本地化至 `assets/2026-12-15-Archify与icm-architect/img-1.png`~`img-3.png`
+- 查重：库内 4 篇 Archify 旧文，实测 37 个实质句重合 0.0% → 保留不合并（含新篇共 5 篇），相关归档逐篇写清区别；icm-architect 库内已有 2 篇（12-09 原理、12-12 实例）→ 本篇为第三视角，互链消歧
+- 互链：4 篇旧 Archify 文补 frontmatter related + `## 相关归档` 回链（正文未动）；新篇亦链 12-09/12-12 两篇 icm-architect
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 468→**469/469**
+- 约束：库根未新建文件；未联网抓取正文/未使用 WebFetch；无未完成标记
+
+## [2026-12-16] archive | 20 个开源仓库，凑齐一套免费的 AI 游戏工作室（开源食谱）
+- 新增：`技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱.md`（公众号「开源食谱」·豆芽菜小萌，publish_time 2026-12-16 09:04，原文 6,514 字符，3 张图，无代码块）；按原文六节结构还原：PART 01–05 共 20 条仓库描述逐条保留，PART 06 四条路线 + 六条坑 + 清单 + 结语 + 三个入口；含 30 秒速查表（20 行实测星数）、星级校准、面向小谭栈的关联分析
+- 图片：3 张本地化至 `assets/2026-12-16-AI游戏工作室20仓库/img-1.jpg`~`img-3.jpg`（1080×262 / 1080×711 / 992×196）
+- 数据：20 个仓库星数/fork/license/语言用归档日（2026-12-16）GitHub API 实测值；⚠️ #16 arjun988/blender-skills 原文 6.5k→实测 8,138（偏约 25%）已用 `> 归档按：` 说明；#06 建库 2026-11-05/推送 2026-12-11、#17 建库 2026-10-30/推送 2026-11-13；20 个仓库均未 archived
+- 查重：20 个仓库中 19 个名称全库零命中；全库「游戏」仅 1 条无关条目《Strata》；「TRELLIS」命中 3 篇为另一项目（Trellis Agent Harness），已在文内标注勿混淆、不互链。本篇为新增、不合并
+- 互链：5 篇旧文（12-15 DSH 0.3、12-10 DSH 十大插件、12-15 Harness 五框架横评、12-15 Astarx Desktop Course、12-15 Archify 与 icm-architect）补 frontmatter related + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🛠️ 工具与实用技能」置顶加行；README 与快速导航计数 469 → **470/470**
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载原文 3 张图直链）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | 从单 Agent 盯梢到月合千 PR：如何建立对 Coding Agent 的系统级信任（Lauren Tan / Cursor）
+- 新增：`技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理.md`（素材为**用户提供的 PDF**，5 页 / 6,262 字符，整理自 X 视频逐字稿 Lauren Tan & Colin 分享 56m08s，**视频逐字稿二手整理稿**，PDF 生成日期 2026-12-15；非公众号抓取，全程未联网/未 WebFetch）；含 KPI 三卡（~1,000 PR/月、600+ PR 重构、硬约束>软约束）、信任曲线四阶段、Verification（Glass/control-glass/CDP/Trace/Heap、Feature Map 三项）、Skills+Evals（PStack、4 步 eval playbook、Benny）、Dune 硬约束架构与三条硬核禁令、Q&A（Token ROI/Grok 4.6/跨职能）、5 步实践清单、7 条术语表；附 6 组小谭 Hermes+dispatch.py 对照 + 土豆姐 5 篇分工 + 3 条落地建议
+- 查重：`信任曲线` / `Trust Curve` / `Dune` / `control-glass` / `Feature Map` / `Benny` / `PStack` / `60 FPS` 全库 0 命中；`GrokBot` 8 条命中均为其他主题顺带提及（11-24 篇内 `信任曲线|硬约束|Dune` 0 命中）→ 全新主题，不合并、新增
+- 互链：4 篇土豆姐旧文（11-24、12-09、12-13、12-14）+ 3 篇相关旧文（12-15 Harness 五框架、12-15 Astarx Desktop Course、12-14 可恢复动态 DAG）补 frontmatter related + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 470 → **471/471**
+- 约束：未创建 assets 目录（PDF 无图片素材）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | 五个工程大牛的 AI 配置开源仓库（抖音图文）
+- 新增：`技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google.md`（素材为**抖音图文**，作者「程序员」粉丝 375 / 获赞 1.3 万，publish_time 2026-12-16 09:56:02，互动 157 赞 / 0 评论 / 另有 87、17 两个未标注含义的数字；原文由协调者提供，全程未联网抓取、未使用 WebFetch）；含原文正文（开篇 + 5 条清单 + 结尾）、5 仓库实测总表（实测⭐/fork/license/语言/建库/推送 + 描述原文/topics）、星级校准、逐条解读、两个澄清、对 小谭 Hermes+Obsidian 栈的价值与 3 条落地建议
+- 数据：归档日（2026-12-16）GitHub API 实测——mattpocock/skills 348,509⭐、addyosmani/agent-skills 125,069⭐、cloudflare/security-audit-skill 88,050⭐、kepano/obsidian-skills 58,959⭐、google/elephant-goldfish-model 27,306⭐（Apache-2.0），合计 647,893（约 64.8 万）；原文 5 项（31.8 万 / 9.2 万 / 6.39 万 / 5.1 万 / 1.48 万）全线偏低（+10%/+36%/+38%/+16%/+84%），原文加总 539,700 与其「54 万」自洽；两条截断地址已修正为 `cloudflare/security-audit-skill` 与 `google/elephant-goldfish-model`；「5 位工程师」含 2 家公司 org 已澄清；「1800 万+ 次安装」标注「原文称，未核实」
+- 查重：`security-audit-skill`、`elephant-goldfish-model` 库内 0 命中；`obsidian-skills` 仅 1 篇（2026-03-09，讲单个 `obsidian-cli` skill）；`mattpocock/skills` 相关 2 篇（06-25 loop-me、06-28 teach，均为单个 skill）+ 12-13 pstack 提及；`addyosmani` 仅 3 处顺带提及；`agent-skills` 9 条均为通用词 → 不合并、新增
+- 互链：7 篇旧文（03-09 Obsidian Direct、06-25 loop-me、06-28 Teach Skill、12-13 pstack、12-16 Lauren Tan、12-15 Archify 与 icm-architect、12-16 20 个开源仓库）补 frontmatter related + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 471 → **472/472**
+- 约束：未创建 assets 目录（抖音图文无图片素材）；库根未新建文件；无半成品标记
+
+## [2026-12-16] archive | GitHub 上 2.3 万人 Star，这个开源的 AI 智能体更新了。（MaxKB V3 + 搭 AI 客服教程）
+- 新增：`技能文档/2026-12-16-MaxKB-V3开源企业级智能体平台-六大升级与搭AI客服实操-逛逛GitHub.md`（公众号「逛逛GitHub」·逛逛，publish_time 2026-12-16 13:19，原文约 5,271 字符 / 3,179 汉字 / 18 张图 / 2 个代码块）；按原文两大节（六大升级 + 实操 5 步）完整还原，含项目实测速览、六大升级、界面清单、价值分析（3 个触点 + 3 条建议）、文末四项链接
+- 图片：18 张本地化至 `assets/2026-12-16-MaxKB-V3/img-1.png`~`img-17.png` 与 `img-18.jpg`（实际落盘 18/18）
+- 数据：归档日 GitHub 实测 23,334⭐ / 3,257 fork / 21 issues / Python / GPL-3.0 / 建库 2023-09-14 / 推送 2026-12-16；原文「2.33 万 Star」吻合；v3.0.0 Release 2026-12-11T02:31:51Z；「150 万次安装」「1000 家付费企业」标注原文称未核实
+- 查重：库内已有 `2026-07-06-MaxKB-AI客服RAG平台分析与避坑.md`（V2 时代分析，V3 零命中），与新篇分工互补 → 不合并、新增；旧篇补 frontmatter related + `## 相关归档` 回链（正文未动）
+- 导航：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加行；README 与快速导航计数 472 → **473/473**
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载图片直链）；库根未新建文件；无半成品标记

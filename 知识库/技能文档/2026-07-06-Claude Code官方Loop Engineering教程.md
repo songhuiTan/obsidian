@@ -13,6 +13,9 @@ tags:
   - AI编程
   - Fable 5
 source_url: "https://mp.weixin.qq.com/s/GWuI99YhbU3yo4-EnpGrvw"
+related:
+  - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
+  - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
 ---
 
 # Claude Code官方Loop Engineering教程：基于Fable 5的实践示例
@@ -137,3 +140,8 @@ routine 批量活路由到更小更快的模型，最强模型留到关键决策
 ---
 
 > 全文基于 Fable 5 实测，作者鲁工，九年AI算法老兵，AI全栈开发者。
+
+## 相关归档
+
+- [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic Agent Memory 中文解读，同样涉及 Fable 5 与 Claude Code 生态（Fable 5 宝可梦记忆实验、Claude Code Auto Memory 只加载 MEMORY.md 前 200 行或 25 KB）；本篇是 Loop Engineering 实践教程，主题是循环工程而非记忆系统。
+- [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架横评中 Claude Code 的架构定位（上下文五件套 / Hooks / Subagents），本篇是 Claude Code 官方 Loop Engineering 实操教程。

@@ -9,6 +9,7 @@ type: concept
 tags: [Super-agent, DeepSeek Harness, Agent架构, 双层架构, 事件驱动, 存算分离, Watchdog, 全双工]
 related:
   - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
+  - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
 ---
 
 # Super-agent 设计探索：迈向更自主的 Agent 系统
@@ -364,3 +365,4 @@ Router 调真实模型、Worker 用 Mock 模型，Trigger 到达速率从约 1 �
 ## 相关归档
 
 - [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 更新分析：长任务动机部分引用了本文 Super-agent 的问题判断，可结合 0.3 的时间线/会话续跑能力一起看。
+- [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架横评里的 DSH 架构定位（Cordis / 插件化 / Profile），本篇是 Super-agent 团队原文。

@@ -11,6 +11,8 @@ tags:
   - 设计
 source: "DeepHub IMBA（微信公众号）"
 source_url: "https://mp.weixin.qq.com/s/zZSmkxfWYFijoGR8onbi-Q"
+related:
+  - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
 ---
 # 从零搭建 Harness Engineering 框架：Rule、Skill、Sub-Agent 等工程落地完整路径
 
@@ -143,3 +145,7 @@ source_url: "https://mp.weixin.qq.com/s/zZSmkxfWYFijoGR8onbi-Q"
 ## 示例代码仓库
 
 GitHub: https://github.com/RyoKusnadi/crypto-snapshot-cli
+
+## 相关归档
+
+- [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架横评（Claude Code / Codex / DSH / Pi / OpenCode），本篇是 Harness Engineering 从零搭建教程。
