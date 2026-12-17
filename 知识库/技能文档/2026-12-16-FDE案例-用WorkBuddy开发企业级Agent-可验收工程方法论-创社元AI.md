@@ -29,6 +29,7 @@ related:
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
+  - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
 ---
 
 ![[assets/2026-12-16-FDE-WorkBuddy企业级Agent/img-1.png]]
@@ -957,6 +958,7 @@ Docker 方式：`docker build -t fde-agent-kit .` 然后 `docker run --rm -v "$P
 ## 相关归档
 
 - [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 首版只读 / 具名批准 ↔ SayDo 三种确认模式（仅危险确认 / 步步确认 / 标注模式）与动作级确认。
+- [[技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine]] —— **12 条回放门禁 ↔ 轨迹断言**：本篇是可验收工程方法论（回放门禁 / 独立校验器 / 具名批准），那篇的 `check_trajectory` 与审批 CAS 语义是其最小可运行版本。
 
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 本篇的「12 条回放门禁 + 独立校验 + 状态流转」正是那篇 W 节「状态转换验证」与 C 节「可靠可追溯的证据」的工程化实例；一个是学术框架，一个是可运行教程。
 - [[技能文档/2026-12-16-MaxKB-V3开源企业级智能体平台-六大升级与搭AI客服实操-逛逛GitHub]] —— 同为「企业级平台 + 手把手实操」：MaxKB V3 偏开箱即用的知识库/工作流平台，本篇偏 WorkBuddy 上「代码可执行 + 门禁可复跑」的工程交付方法论。

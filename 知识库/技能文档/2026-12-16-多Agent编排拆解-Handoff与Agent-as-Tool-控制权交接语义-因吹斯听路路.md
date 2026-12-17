@@ -23,6 +23,7 @@ related:
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
+  - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
 ---
 
 # Handoff还是Agent-as-Tool？多Agent编排的控制权交接，90%的人选错了
@@ -352,6 +353,7 @@ Hermes 像父 Agent，**qodercli 是子 Agent**：`dispatch.py` 派任务、**�
 ## 相关归档
 
 - [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 控制权交接语义 ↔ Skydive「动一下鼠标就还控制权」、SayDo「薄荷色虚拟光标不挪系统鼠标」。
+- [[技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine]] —— 控制权归属：那篇 Q8「最好的编排范式是能可靠满足需求的最简单那一个 —— 说得出为什么不用多 agent 更值钱」与本篇的编排选型取向一致。
 
 - [[技能文档/2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent]] —— **与本篇的区别**：那篇是 Agent Harness 横评里关于 SubAgent/MultiAgent 的对比，讲 OpenAI Agents SDK 的 Handoff 只有 4 行（「直接替换当前 Agent 的 role/system prompt」「无法复用 KV Cache」），**没有框架对比/代码/失败模式**；本篇是「控制权交接语义」专题深挖（两个原语 + 三大框架语义 + 3 段代码 + 双对比表 + 失败模式 + 踩坑清单），两篇互补不合并。
 - [[技能文档/2026-12-03-从零设计多Agent编排工具-核心架构与工程取舍]] —— 多 Agent 编排的架构判据（Mailbox / Dispatch ID / Transactional Outbox / 上下文交接），本篇补上「交接时什么跟着走」的框架语义层（Handoff vs Agent-as-Tool、Context Bleed、共享黑板非事务）。

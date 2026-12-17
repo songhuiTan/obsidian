@@ -670,3 +670,12 @@
 - 查重：`SayDo` 0 / `itcharge` 0 / `FrameRing` 0 / `step_done` 0；`Skydive` 14 篇但仅 2 篇专篇（12-16 实测汇总 / 12-17 Freefall 深研）→ 三方对比科普 + 源码导读，角度不同，**不合并、新增**
 - 互链：8 篇旧文（12-16 Skydive / 12-17 Freefall / 12-16 FDE WorkBuddy / 12-16 多Agent编排 Handoff / 11-06 NorthCUA / 08-09 桌面自动化探究 / 07-03 GUI-Agent全景 / 12-16 Lauren Tan）补 frontmatter `related` + `## 相关归档` 回链（正文一字未动）
 - 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 480 → **481/481**；库根未新建文件；无占位符
+
+## [2026-12-17] archive | 企业 Agent 岗面试 30 道题，真正拉开差距的就这 6 道（Sunshine）
+- 新增：`技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md`（公众号原文未标注 · 作者 Sunshine，publish_time 2026-11-07 16:59，归档日 2026-12-17；原文 9,850 字符 / 5 图 / 2 段可运行 Python + 1 份 CI 配置；未联网抓取正文、未使用 WebFetch）
+- 图片：5 张直链经 curl 下载本地化至 `assets/2026-12-17-Agent面试6道题/img-1.png`~`img-5.png`，**实际落盘 5/5**；四层栈图（img-1）与 Cloud Run 维度对比表（img-5）仅放图引用、未转述未编造
+- **代码还原与实跑验证**：原文两段 Python 在微信被压成一行，仅恢复缩进与换行（逻辑/变量名/默认值/注释/字符串一字未改）。实际运行两段代码：`agent_guard.py` 输出 `[halt] REPEAT_CALL | steps=2 calls=1 cost=0.72分` / `[state] FAILED 合法终态=('COMPLETED', 'FAILED', 'CANCELLED', 'AWAITING_APPROVAL')` / `[idem] APPLIED ALREADY_APPLIED`（与原文逐行一致）；`test_trajectory.py` 输出 `[GOOD] violations=0`、`[BAD] violations=5`（5 条=缺 order_id + 早于 authenticate_user + 早于 verify_order_ownership + 缺 user_id + cancel_order 越权；「5 处违规」照原文写，原文列举 4 项照原样列出未改数字）
+- 口径：`TERMINALS` 与原方法归属 `Guard` 类体（依据 `Guard.TERMINALS` 引用与 `self` 用法，扁平化原文丢失缩进）；「Sanjay Kumar 整理的这套 30 道题」为原文说法（无链接）；未新增原文没有的数字/百分比
+- 查重：`agent_guard` / `test_trajectory` / `Sanjay Kumar` / `AWAITING_APPROVAL` / `REPEAT_CALL` / `四层栈` 全库 0 命中；`面试` 5 篇（06-16 为模拟面试实录，角度不同）、`护栏` 5 篇（07-16 为 Hook 护栏，不同角度）、`human-in-the-loop` 4 篇顺带、`轨迹正确性` 1 篇顺带 → 不合并、新增
+- 互链：7 篇旧文补 frontmatter `related` + `## 相关归档` 回链（06-16 面试拷打、07-16 Hook 原无则新建；12-16 Lauren Tan / 12-16 FDE WorkBuddy / 12-16 多Agent编排 / 12-17 ComputerUse / 12-16 组织智能 追加；正文一字未动，先读后改）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 481 → **482/482**；库根未新建文件；无占位符

@@ -28,6 +28,7 @@ related:
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
+  - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
 ---
 
 # 从单 Agent 盯梢到月合千 PR：如何建立对 Coding Agent 的系统级信任
@@ -257,6 +258,7 @@ Agent 天性喜欢**抄袭代码库里现有的模式**、喜欢**走最短捷�
 ## 相关归档
 
 - [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 验证 / Evals：本篇的「验证式完成」与「独立完成校验」是桌面场景的验证样本。
+- [[技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine]] —— Evals / 硬约束：那篇的轨迹断言 + release gate（`policy_violations == 0` 写死）与本篇「硬约束 > 软约束 / CI 红灯」互为印证。
 
 **土豆姐（Lauren Tan）系列 5 篇分工——同一套东西的 5 个切面：**
 
