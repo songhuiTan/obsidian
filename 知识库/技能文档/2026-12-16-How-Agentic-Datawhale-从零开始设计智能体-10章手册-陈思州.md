@@ -24,6 +24,8 @@ tags:
   - 具身智能
   - Agent-Infra
   - 开源手册
+related:
+  - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
 ---
 
 # 全网爆火的Hello-Agents出续作了！从零做出智能体！
@@ -230,6 +232,7 @@ Datawhale 在成立八周年当天（2026-12-06）发布 **How-Agentic：《从�
 - [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 第 1–2 章「Agent Loop / Agent Harness 与容错恢复」的横向对照：那篇是五框架 Harness 横评，本篇是配可运行代码的教学路径。
 - [[技能文档/2026-07-27-自进化Agent全景调研-三大路线14篇论文-腾讯]] —— 第 7 章「自进化智能体（灯火小镇）」的三大路线论文全景，可与本项目「有界编辑技能文档」实践对照。
 - [[技能文档/2026-09-23-FDE案例库-127条企业AI落地案例的可检索证据库]] —— 库内含 Datawhale《FDE 案例 100》24 条；与 How-Agentic 同属 Datawhale 生态但对象不同（企业落地案例库 vs 智能体设计教程），不合并。
+- [[技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar]] —— 第 10 章 Agent Infra 的「预算控制 / 断点恢复」的现成工程样例：Freefall 用六时钟 JSONL + `freefall replay` 给每个动作记 observation/transport/inference/dispatch/response/feedback 六段时长。
 
 ## 归档日志
 

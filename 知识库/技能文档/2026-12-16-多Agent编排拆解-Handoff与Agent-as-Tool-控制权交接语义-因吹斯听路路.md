@@ -21,6 +21,7 @@ tags:
 related:
   - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
+  - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
 ---
 
 # Handoff还是Agent-as-Tool？多Agent编排的控制权交接，90%的人选错了
@@ -358,6 +359,7 @@ Hermes 像父 Agent，**qodercli 是子 Agent**：`dispatch.py` 派任务、**�
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 组织智能综述的 W 维度（组织工作模式）；本篇是单个系统内的控制权交接语义，宏观-微观互补。
 - [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] —— 单 Agent 确定性流程 vs 多 Agent 控制权交接的对照面：那篇把类型化验收（12 条回放门禁 + 独立校验器）做成可运行工程，Manifest 里的 subagents 字段与子 Agent 边界可结合本篇理解。
 - [[技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州]] —— 第 6 章「咕铛的厨房」教学项目直观比较**委派、交接与团队**三类多智能体协作关系，正是本篇两个原语（Agent-as-Tool / Handoff）的动手实现；第 10 章 Agent Infra 的并发调度也呼应本篇「读多写少才值得并行」。
+- [[技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar]] —— 控制权交接的另一极端：Freefall 的「Your input wins / Esc 两下停一切」是「人随时收回控制权」的硬版本，可与本篇 Handoff 的「控制权转移」语义并读。
 
 ## 归档日志
 
