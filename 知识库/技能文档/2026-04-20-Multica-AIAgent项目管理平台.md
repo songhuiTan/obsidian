@@ -11,6 +11,8 @@ tags:
   - SQL
   - 后端
   - Next.js
+related:
+  - '技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术.md'
 ---
 
 # Multica：一周涨 12K Star，Go 如何把 AI Agent 变成你的「项目队友」
@@ -398,3 +400,7 @@ Bohan Jiang 是 Devv.AI（AI 开发者搜索引擎）的联合创始人。他把
 一周涨 12k Star 说明开发者对"Agent 即队友"的理念有强烈共鸣。如果你正在用多个 AI Agent 做开发，Multica 的自托管方案值得尝试——特别是它的 Skills 系统，能把团队的最佳实践沉淀为 Agent 可复用的技能。
 
 https://github.com/multica-ai/multica/
+
+## 相关归档
+
+- [[技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术]] — 本篇对比表里顺带提及 OpenHands（「仅 OpenHands」的 Agent 支持）；新篇是 OpenHands 的浅介绍，增量只有 `docker run` 启动命令 + 版本 1.51.0，架构深度看 05-18 与 06-30 两篇专篇

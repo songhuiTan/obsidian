@@ -5,6 +5,8 @@ author: "zhanglongyanmany (小张学AI Agent)"
 source_url: "https://mp.weixin.qq.com/s/2alDVCA3VVb5n3ghpfqwDw"
 date: "2026-06-30"
 tags: [OpenHands, 源码解析, Agent Canvas, 控制面, 数据面, Agent架构, ACP, MCP, 沙箱]
+related:
+  - '技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术.md'
 ---
 
 # OpenHands 源码解析（一）：那个最火的开源 AI 程序员，正在「拆掉」自己
@@ -136,3 +138,7 @@ OpenHands 已经不是"一个 AI 程序员"的单点故事。它更像一个**�
 ---
 
 *本系列后续12篇将依次拆解：对话生命周期 → 沙箱后端 → event sink → 安全边界 → 前端实时系统 → 企业版*
+
+## 相关归档
+
+- [[技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术]] — 浅介绍（公众号「冰河技术」）：只有 `docker run` 本地快速启动命令 + 版本 1.51.0（`ghcr.io/openhands/agent-canvas:1.51.0`），源码层远不及本篇

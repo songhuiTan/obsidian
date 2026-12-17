@@ -5,6 +5,8 @@ source: "半个硅基（抖音）"
 source_url: "https://v.douyin.com/vOxP1U-tLsk/"
 date: "2026-05-18"
 tags: [OpenHands, AI编程, Agent, 开源, 抖音视频, Devin替代]
+related:
+  - '技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术.md'
 ---
 
 # OpenHands 开源 AI 程序员 — 三层架构与真实工作流
@@ -117,3 +119,7 @@ tags: [OpenHands, AI编程, Agent, 开源, 抖音视频, Devin替代]
 ## 归档日志
 
 - 2026-09-19 归档（抖音章节要点轻路径提取；ASR 通道被抖音 403 风控拦截，未做语音转录；GitHub API 实证 star/架构/多仓库现状）
+
+## 相关归档
+
+- [[技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术]] — 浅介绍（公众号「冰河技术」）：增量只有一条 `docker run` 本地快速启动命令 + 版本 1.51.0；架构深度远不及本篇，定位为命令备忘

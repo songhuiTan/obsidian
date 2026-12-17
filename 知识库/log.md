@@ -641,3 +641,13 @@
 - 互链：5 篇旧文（12-16 多Agent编排 Handoff / 12-16 Lauren Tan / 12-16 FDE WorkBuddy / 12-15 Harness 五框架横评 / 09-23 FDE 案例库）补 frontmatter `related` + `## 相关归档`（09-23 为其「九、相关文档」）回链（正文未动，先读后改）；另前向引用 07-27 自进化 Agent 全景调研
 - 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 477 → **478/478**
 - 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载原文图片直链）；库根未新建文件；无半成品标记
+
+## [2026-12-17] archive | 这个GitHub上能让AI自己出方案，写代码，修Bug的开源项目火了，Star数已超过95.7K+！
+- 新增：`技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术.md`（公众号「冰河技术」·冰v河，publish_time 2026-12-17 07:45，原文 2,593 字符 / 1,277 汉字 / 2 图 / 3 代码块；结构：一句话说清 / 项目速览（实测） / 它到底能干哪些活（PART 01） / Docker 沙箱（PART 02） / 学习研究的价值（PART 03） / 本地跑起来只要几步（PART 04，3 个代码块） / 总结下 / 这篇对你的价值 / 相关归档 / 归档日志）
+- 实测数据（2026-12-17 GitHub API）：OpenHands/OpenHands **95,719⭐**（与原文「Star 数已超过 95.7K+」**完全吻合**）/ fork 12,861 / issues 1,439 / **MIT** / GitHub 主语言 TypeScript（原文技术栈口径 Python + TypeScript，两说不冲突）/ 建库 2024-03-13 / 最近推送 2026-12-17 / size 769,065 / 描述 `🙌 OpenHands: AI-Driven Development` / homepage https://openhands.dev；原文三地址：项目 github.com/OpenHands/OpenHands、官网 www.openhands.dev、文档 docs.openhands.dev
+- 图片：2 张直链全部本地化至 `assets/2026-12-17-OpenHands-AgentCanvas/`，**实际落盘 2/2**（img-1 GitHub 仓库页截图 / img-2 Agent Canvas Automations 界面截图）
+- source_fidelity：原文 4 个 PART + 总结要点与关键金句逐句保留；**3 个代码块原样保留**（`mkdir -p ~/projects` / `docker run` 完整命令含反斜杠续行与 `ghcr.io/openhands/agent-canvas:1.51.0` / `http://localhost:8000/canvas`）；原文安全提醒保留；未把 05-18 / 06-30 旧文内容写成本篇原文所说（引用处注明见旧篇）；未新增原文没有的数据/功能点/命令参数；未编造 Star 之外的数字；无占位符
+- 查重：**库里已有 2 篇 OpenHands 专篇**（`2026-05-18-OpenHands开源AI程序员三层架构-半个硅基视频.md` 7,885 字节；`2026-06-30-OpenHands源码解析一-控制面数据面拆分.md` 6,713 字节），**都比本篇深**（05-18 有三层架构/Agent Canvas 定位与对比表/npm 安装；06-30 有控制面数据面源码/三条回路/`agent-server:1.29.0-python`）；另有 2 篇顺带提及（12-10 明队 ×3、04-20 Multica ×2）；Agent Canvas 3 篇命中、agent-canvas 2 篇命中 → **同项目但本篇是浅介绍（互补而非重复），不合并、新增**，在「相关归档」写明本篇定位（深度看旧篇）。本篇增量全库 0 命中：`ghcr.io/openhands/agent-canvas:1.51.0`、`AGENT_CANVAS_ALLOW_LAN_SESSION_KEY`、`openhands-state:/home/openhands/.openhands`、`localhost:8000/canvas`、`1.51.0`
+- 互链：4 篇旧文（05-18 三层架构 / 06-30 源码解析 / 12-10 明队 / 04-20 Multica）补 frontmatter `related` + `## 相关归档` 回链（正文一字未动，先读后改）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 478 → **479/479**；README 与快速导航日期 2026-12-16 → 2026-12-17
+- 约束：未联网抓取正文/未使用 WebFetch（仅 curl 下载原文图片直链）；库根未新建文件；无半成品标记
