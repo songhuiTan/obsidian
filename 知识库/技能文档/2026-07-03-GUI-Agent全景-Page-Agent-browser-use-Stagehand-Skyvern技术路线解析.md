@@ -13,6 +13,7 @@ source: "最新AI知识宇宙（andrew003）"
 source_url: "https://mp.weixin.qq.com/s/T5vSdwGy1gTv0PdUaLj7OA"
 related:
   - 2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生
+  - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
 ---
 # 浏览器内 GUI Agent 全景：Page Agent、browser-use、Stagehand、Skyvern 技术路线解析
 
@@ -132,5 +133,7 @@ Page Agent 真正价值：把"给每个 Web 应用装 AI 副驾"的成本降到�
 `GUI Agent` `Page Agent` `browser-use` `Stagehand` `Skyvern` `OpenAI Operator` `Vercel agent-browser` `Playwright` `Puppeteer` `DOM 脱水` `FlatDomTree` `CDP` `浏览器自动化` `AI 副驾`
 
 ## 相关归档
+
+- [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— GUI Agent 技术路线全景，可与本篇桌面级三方案（Skydive / Freefall / SayDo）对照。
 
 - [[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]] —— OpenAI Skydive 实测汇总：本篇是浏览器内 GUI Agent 路线全景，那篇是桌面级实时视频流路线（OpenAI Skydive / Freefall / Opensky），可对照「截图循环 vs 实时流」的延迟与带宽代价。

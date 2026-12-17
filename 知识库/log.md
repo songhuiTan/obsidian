@@ -660,3 +660,13 @@
 - 查重：`freefall` 命中 2 篇——12-16 Skydive 篇（一段讲到 Freefall，含 7,305⭐→10,134⭐ 时间线）与 12-16 组织智能综述（无关）；`Skydive` 11 篇、`opensky` 2 篇；`Dexter-1` 0、`parakeet` 0 → **独立项目研究、不合并、新增**；与 `saadkamal/opensky`（另一个 Skydive 替代，926→1,238⭐ / MIT / JS）是不同对象已在正文消歧
 - 互链：6 篇旧文（12-16 Skydive / 12-16 FDE WorkBuddy / 12-16 多Agent编排 Handoff / 12-16 How-Agentic / 12-16 Lauren Tan / 12-15 DSH 0.3 CUA-MCP）补 frontmatter `related` + `## 相关归档` 回链（正文一字未动，先读后改）
 - 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 479 → **480/480**；未建 assets（无截图素材）；库根未新建文件
+
+## [2026-12-17] archive | Computer Use 科普综述 — Skydive / Freefall / SayDo 三方案对比（Datawhale · 杨世超）
+- 新增：`技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md`（公众号「Datawhale」，作者杨世超，publish_time 2026-12-16 23:49，归档日 2026-12-17；原文 10,151 字符 / 9 图；未联网抓取正文、未使用 WebFetch）
+- 图片：9 张经 curl 本地化至 `assets/2026-12-17-ComputerUse三方案对比/img-1.png`~`img-9.webp`（img-5.jpg、img-6.jpg 为 JPEG，img-9.webp 为 WebP），落盘 9/9
+- 实测（2026-12-17 GitHub API）：`itcharge/SayDo` **12⭐** / 0 fork / Apache-2.0 / Swift / 建库 2026-12-15 / 推送 2026-12-16（102 文件）；`walidboulanouar/freefall` **21,766⭐** / 3,921 fork / MIT / Python / 建库 2026-12-15 / 推送 2026-12-17
+- **路径核实**：原文 SayDo **9 条源码路径**（ScreenFrameSource.swift / AccessibilityElementCollector.swift / PromptBuilder.swift / Planner.swift / PlanDecoder.swift / PolicyEngine.swift / LoopEngine.swift / EventExecutor.swift / DiagnosticLog.swift）经 `gh api trees` **全部存在**；Freefall **4 条路径**（capture/gate.py / commands.py / safety/gate.py / brain/loop.py）**全部存在**
+- 口径：Freefall「12k+ star」为原文写作时（12-16 晚）口径，归档日实测 21,766；「第一个开源替代」为项目自称；SayDo ⭐12 为归档日实测（原文未给 star 数）；Skydive 17×/26×/OSWorld 2.1 11 分钟→2 分钟/整任务只快约 5 倍/厂商自测无第三方复现/细节外人无法验证整组保留；五节 2 张对比表格截图仅保留图引用未转述内容
+- 查重：`SayDo` 0 / `itcharge` 0 / `FrameRing` 0 / `step_done` 0；`Skydive` 14 篇但仅 2 篇专篇（12-16 实测汇总 / 12-17 Freefall 深研）→ 三方对比科普 + 源码导读，角度不同，**不合并、新增**
+- 互链：8 篇旧文（12-16 Skydive / 12-17 Freefall / 12-16 FDE WorkBuddy / 12-16 多Agent编排 Handoff / 11-06 NorthCUA / 08-09 桌面自动化探究 / 07-03 GUI-Agent全景 / 12-16 Lauren Tan）补 frontmatter `related` + `## 相关归档` 回链（正文一字未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 480 → **481/481**；库根未新建文件；无占位符

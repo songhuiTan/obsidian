@@ -22,6 +22,7 @@ related:
   - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
+  - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
 ---
 
 # Handoff还是Agent-as-Tool？多Agent编排的控制权交接，90%的人选错了
@@ -349,6 +350,8 @@ Hermes 像父 Agent，**qodercli 是子 Agent**：`dispatch.py` 派任务、**�
 3. **「权限/预算/trace 挂在每个能说话的 Agent 上」** → 他只有 Hermes 一个收口点，**保持这个结构**，别让 qoder 直接产出对外消息；一旦引入多轮对话式转接（Handoff），第一个要补的就是全链路 trace 与按 Agent 装的护栏。
 
 ## 相关归档
+
+- [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 控制权交接语义 ↔ Skydive「动一下鼠标就还控制权」、SayDo「薄荷色虚拟光标不挪系统鼠标」。
 
 - [[技能文档/2026-06-10-主流Agent-Harness实现对比-SubAgent与MultiAgent]] —— **与本篇的区别**：那篇是 Agent Harness 横评里关于 SubAgent/MultiAgent 的对比，讲 OpenAI Agents SDK 的 Handoff 只有 4 行（「直接替换当前 Agent 的 role/system prompt」「无法复用 KV Cache」），**没有框架对比/代码/失败模式**；本篇是「控制权交接语义」专题深挖（两个原语 + 三大框架语义 + 3 段代码 + 双对比表 + 失败模式 + 踩坑清单），两篇互补不合并。
 - [[技能文档/2026-12-03-从零设计多Agent编排工具-核心架构与工程取舍]] —— 多 Agent 编排的架构判据（Mailbox / Dispatch ID / Transactional Outbox / 上下文交接），本篇补上「交接时什么跟着走」的框架语义层（Handoff vs Agent-as-Tool、Context Bleed、共享黑板非事务）。

@@ -22,6 +22,8 @@ tags:
   - macOS
   - 安全门
   - 开源项目
+related:
+  - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
 ---
 
 # Freefall — 开源 Skydive 替代：语音 + 屏幕 Agent（任意模型，MIT）
@@ -759,6 +761,8 @@ BENCHMARKS.md 的所有数字（end-of-speech→首动作 p50 2058/2112/2460/875
 3. **抄「只拦不可逆」的安全分级**：把 `bypass_permissions` 改成「默认放行、不可逆动作（发送/删除/付款/凭证/外部写入）具名确认」，并学 Freefall 给 `--live` 加「听不到急停键就拒绝启动」的前置检查。
 
 ## 相关归档
+
+- [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 三方对比科普：本篇补上了 Freefall 专篇没有的 SayDo（专篇 0 命中）与 Freefall 源码级细节（96×60 灰度缩略图 / 阈值 1.5 / FrameRing 8 帧 / 每 2 秒强制一帧 / 1280px + JPEG 70 / 4 帧每秒 / 验证式完成 / inspect）。
 
 - [[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]] —— **必读对照**：那篇讲 OpenAI Skydive 本体（闭源、实时屏幕流、按分钟计价），本篇讲它的开源替代 Freefall（MIT、任意模型）；那篇只用一段提到 Freefall（当时 7,305⭐→10,134⭐），两篇合并构成「Skydive 产品侧 + 开源替代侧」的完整图景。
 - [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] —— 首版只读 / 具名批准 / 回滚 ↔ Freefall 四模式与「只拦不可逆」安全门：那篇是单 Agent 确定性流程的可验收工程，本篇是桌面 computer-use 的模式分级与安全门。

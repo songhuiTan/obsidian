@@ -14,6 +14,7 @@ source_url: "https://v.douyin.com/zN-9feQ2z3c/"
 related:
   - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
   - 2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生
+  - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
 ---
 # 桌面自动化探究：2026 桌面自动化最热方向 AI GUI Agent（Browser Use / UI-TARS Desktop / OmniParser / cua 对比）
 
@@ -92,6 +93,8 @@ AI 操作电脑不是单一模型，而是**分层架构**，视频拆解了大�
 - 2026-08-09 归档（视频页需登录，通过浏览器提取元数据 + 官方资料补充合成）
 
 ## 相关归档
+
+- [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 桌面自动化对比：截图 vs AX 清单两种读屏方式与三方案路线 vs 本篇原理可对照。
 
 - [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 的 cua-mcp 把电脑操作拆成独立服务，可作为本篇桌面自动化原理与项目对比的后续落地案例。
 - [[技能文档/2026-12-16-Skydive上线两天全网实测汇总-把截屏循环换成直播-何码先生]] —— OpenAI Skydive 实测汇总：本篇讲的截图式桌面自动化原理，在这篇第 09 节被量化成「截屏循环 vs 实时视频流」两张表（30 FPS 约 25ms 检出 / 1 FPS 约 0.44s）。

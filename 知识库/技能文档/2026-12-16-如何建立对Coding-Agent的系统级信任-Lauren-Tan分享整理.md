@@ -27,6 +27,7 @@ related:
   - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
+  - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
 ---
 
 # 从单 Agent 盯梢到月合千 PR：如何建立对 Coding Agent 的系统级信任
@@ -254,6 +255,8 @@ Agent 天性喜欢**抄袭代码库里现有的模式**、喜欢**走最短捷�
 3. **给核心 skill 加轻量 eval**：改 `kb-delegate-qoder` 后，派 2 个隔离 job 跑同一篇看一致性，再决定是否可用；用隔离目录名避免"应试"。
 
 ## 相关归档
+
+- [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 验证 / Evals：本篇的「验证式完成」与「独立完成校验」是桌面场景的验证样本。
 
 **土豆姐（Lauren Tan）系列 5 篇分工——同一套东西的 5 个切面：**
 
