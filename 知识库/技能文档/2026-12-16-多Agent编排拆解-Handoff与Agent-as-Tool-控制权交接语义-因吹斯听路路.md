@@ -24,6 +24,7 @@ related:
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
   - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
+  - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
 ---
 
 # Handoff还是Agent-as-Tool？多Agent编排的控制权交接，90%的人选错了
@@ -351,6 +352,8 @@ Hermes 像父 Agent，**qodercli 是子 Agent**：`dispatch.py` 派任务、**�
 3. **「权限/预算/trace 挂在每个能说话的 Agent 上」** → 他只有 Hermes 一个收口点，**保持这个结构**，别让 qoder 直接产出对外消息；一旦引入多轮对话式转接（Handoff），第一个要补的就是全链路 trace 与按 Agent 装的护栏。
 
 ## 相关归档
+
+- [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **multi-agent 失败模式 ↔ Handoff 可检查**：那篇的 `transfer_to` 会被像 tool call 一样记录，因此 routing 可像其他 tool call 一样检查；并给出 MAST 三大类十四种故障模式（kappa 0.88）。
 
 - [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 控制权交接语义 ↔ Skydive「动一下鼠标就还控制权」、SayDo「薄荷色虚拟光标不挪系统鼠标」。
 - [[技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine]] —— 控制权归属：那篇 Q8「最好的编排范式是能可靠满足需求的最简单那一个 —— 说得出为什么不用多 agent 更值钱」与本篇的编排选型取向一致。

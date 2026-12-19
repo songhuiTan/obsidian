@@ -29,6 +29,7 @@ related:
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
   - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
+  - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
 ---
 
 # 从单 Agent 盯梢到月合千 PR：如何建立对 Coding Agent 的系统级信任
@@ -256,6 +257,8 @@ Agent 天性喜欢**抄袭代码库里现有的模式**、喜欢**走最短捷�
 3. **给核心 skill 加轻量 eval**：改 `kb-delegate-qoder` 后，派 2 个隔离 job 跑同一篇看一致性，再决定是否可用；用隔离目录名避免"应试"。
 
 ## 相关归档
+
+- [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **Evals / 硬约束**：那篇「能用代码时就用代码，需要 judge 时再用 judge」「先写 rubric 并测一致性」与本篇「硬约束 > 软约束」「Evals 四步」互为印证。
 
 - [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 验证 / Evals：本篇的「验证式完成」与「独立完成校验」是桌面场景的验证样本。
 - [[技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine]] —— Evals / 硬约束：那篇的轨迹断言 + release gate（`policy_violations == 0` 写死）与本篇「硬约束 > 软约束 / CI 红灯」互为印证。

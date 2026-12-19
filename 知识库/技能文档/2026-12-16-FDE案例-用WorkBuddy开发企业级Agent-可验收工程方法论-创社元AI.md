@@ -30,6 +30,7 @@ related:
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
   - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
+  - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
 ---
 
 ![[assets/2026-12-16-FDE-WorkBuddy企业级Agent/img-1.png]]
@@ -956,6 +957,8 @@ Docker 方式：`docker build -t fde-agent-kit .` 然后 `docker run --rm -v "$P
 3. **模板化「回滚点」**：原文说「出错能退回哪一版？」→ 他的 git commit 是回滚点，可以做「归档一单 commit 一次」的约定（**现在已经是这样了**）；若要再靠近原文一点，可在每次归档 commit 里附一份机器可读的 `metrics` 快照（篇数/计数/图数），回滚时能直接比对数字而不是翻 diff。
 
 ## 相关归档
+
+- [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **12 条回放门禁 ↔ CI 阈值陷阱**：那篇的 CI 脚本整体通过率约 92%（超 90% 阈值）但四项检查有三项未过各自 gates →「任何重要项目都应拥有自己的 gate」，与本篇的可验收门禁同源。
 
 - [[技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超]] —— 首版只读 / 具名批准 ↔ SayDo 三种确认模式（仅危险确认 / 步步确认 / 标注模式）与动作级确认。
 - [[技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine]] —— **12 条回放门禁 ↔ 轨迹断言**：本篇是可验收工程方法论（回放门禁 / 独立校验器 / 具名批准），那篇的 `check_trajectory` 与审批 CAS 语义是其最小可运行版本。

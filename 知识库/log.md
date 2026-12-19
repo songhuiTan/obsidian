@@ -679,3 +679,12 @@
 - 查重：`agent_guard` / `test_trajectory` / `Sanjay Kumar` / `AWAITING_APPROVAL` / `REPEAT_CALL` / `四层栈` 全库 0 命中；`面试` 5 篇（06-16 为模拟面试实录，角度不同）、`护栏` 5 篇（07-16 为 Hook 护栏，不同角度）、`human-in-the-loop` 4 篇顺带、`轨迹正确性` 1 篇顺带 → 不合并、新增
 - 互链：7 篇旧文补 frontmatter `related` + `## 相关归档` 回链（06-16 面试拷打、07-16 Hook 原无则新建；12-16 Lauren Tan / 12-16 FDE WorkBuddy / 12-16 多Agent编排 / 12-17 ComputerUse / 12-16 组织智能 追加；正文一字未动，先读后改）
 - 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 481 → **482/482**；库根未新建文件；无占位符
+
+## [2026-12-19] archive | AI Evals 全流程实战：从错误分析到生产监控（AI研究生）
+- 新增：`技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md`（公众号原文未标注 · 作者 AI研究生，publish_time 2026-12-19 10:23，归档日 2026-12-19；原文 26,302 字符 / 7 图 / 0 代码块；翻译/改编自英文长文，未联网抓取正文、未使用 WebFetch）
+- **配套 repo 实测**（2026-12-19 GitHub API）：`MarinaWyss/evaluating-ai-systems` ⭐ **106** / 30 fork / issues 0 / **无 LICENSE** / Python / 建库 2026-09-24 / 最近推送 2026-11-21 / size 3,355；描述 `Code for the Evaluating AI Systems workshop: the BeefCake Fitness support bot and its evals.`（workshop 代码库）
+- 图片：7 张直链经 curl 下载本地化至 `assets/2026-12-19-AI-Evals全流程/img-1.png`~`img-7.png`，**实际落盘 7/7**；img-2~img-7 为表格/示意图，**仅放图引用、未转述未编造图中表格内容**
+- 查重：`evaluating-ai-systems` / `MarinaWyss` / `BeefCake` / `Wengrow` / `Cohen` / `McNemar` / `FaithBench` / `open coding` / `axial` 全库 0 命中；**库里已有 2 篇评测专篇**（07-13 Agent评测体系 8,990 字节 / 11-04 客服Agent评测 23,920 字节），角度不同（本篇为「全流程 + 错误分析 + judge 对齐」细节）→ 不合并、新增
+- 口径：所有百分比按原文写（百分之九十二 / 百分之九十 / 百分之八十二 / 0.62 / 0.88 / p-value 0.13 / FaithBench 65%→84%）；Wengrow 定律 / Chip Huyen《AI Engineering》/ Hamel Husain 顺序 / MAST / Thinking Machines 均写明出处；「AI研究生」为作者署名，公众号名原文未标注；未新增原文没有的数字
+- 互链：7 篇旧文（07-13 Agent评测体系、11-04 客服Agent评测、12-17 企业Agent面试、12-16 Lauren Tan、12-16 多Agent编排 Handoff、12-16 FDE WorkBuddy、12-17 ComputerUse）补 frontmatter `related` + `## 相关归档` 回链（07-13 / 11-04 / 12-17 面试 原无则新建；正文一字未动）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 482 → **483/483**；库根未新建文件；无占位符

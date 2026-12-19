@@ -11,6 +11,8 @@ tags:
   - pass^k
 source: "公众号 · 梦朝思夕技术与管理博客"
 source_url: "https://mp.weixin.qq.com/s/xRFKrQeyuW4-_CTeG-6S_Q"
+related:
+  - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
 ---
 # Agent 评测体系：从 demo 到生产的完整拆解
 
@@ -235,6 +237,10 @@ TTFT 经验：0.5s 开始打字 vs 3s 无反馈，体感天差地别。
 > **评测越早开始，修复成本越低。**
 
 ---
+
+## 相关归档
+
+- [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **同主题不同角度**：本篇讲四层对象 / 五维度 / 评分器选择 / 评测集构建 / Badcase 根因 5 步；那篇补的是本篇没有的「错误分析两轮编码（open / axial coding）/ kappa 一致性 / LLM judge 对齐 / groundedness / trajectory」。
 
 ## 归档信息
 
