@@ -25,6 +25,7 @@ related:
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
   - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
   - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
+  - 技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是.md
 ---
 
 # Handoff还是Agent-as-Tool？多Agent编排的控制权交接，90%的人选错了
@@ -368,6 +369,7 @@ Hermes 像父 Agent，**qodercli 是子 Agent**：`dispatch.py` 派任务、**�
 - [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] —— 单 Agent 确定性流程 vs 多 Agent 控制权交接的对照面：那篇把类型化验收（12 条回放门禁 + 独立校验器）做成可运行工程，Manifest 里的 subagents 字段与子 Agent 边界可结合本篇理解。
 - [[技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州]] —— 第 6 章「咕铛的厨房」教学项目直观比较**委派、交接与团队**三类多智能体协作关系，正是本篇两个原语（Agent-as-Tool / Handoff）的动手实现；第 10 章 Agent Infra 的并发调度也呼应本篇「读多写少才值得并行」。
 - [[技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar]] —— 控制权交接的另一极端：Freefall 的「Your input wins / Esc 两下停一切」是「人随时收回控制权」的硬版本，可与本篇 Handoff 的「控制权转移」语义并读。
+- [[技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是]] —— **委派语义的语音实例**：AmphionLive「模型不直接操作电脑，把用户原话作为指令用 `delegate` 工具交给宿主 Agent」正是 Agent-as-Tool 式委派；委派中的 `steer`（追加/修正要求）/ `interrupt`（打断当前步骤）/ `cancel`（停止整个任务）是交接期间的三种控制方式，可与本篇 Handoff 的「控制权转移」语义对照。
 
 ## 归档日志
 

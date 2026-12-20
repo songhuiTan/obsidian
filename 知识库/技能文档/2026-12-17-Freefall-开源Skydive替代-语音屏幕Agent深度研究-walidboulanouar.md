@@ -24,6 +24,7 @@ tags:
   - 开源项目
 related:
   - 技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md
+  - 技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是.md
 ---
 
 # Freefall — 开源 Skydive 替代：语音 + 屏幕 Agent（任意模型，MIT）
@@ -771,6 +772,7 @@ BENCHMARKS.md 的所有数字（end-of-speech→首动作 p50 2058/2112/2460/875
 - [[技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理]] —— 信任 / Verification / Evals：Freefall 的 `freefall doctor`、离线 benchmark、bench_report 从原始 JSON 渲染「每个数字可复算」是同源做法。
 - [[技能文档/2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— 同样把 computer-use 拆成独立 MCP 服务并讲安全边界；可对照 Freefall 的 `freefall mcp` 9 工具与 `freefall serve` 本地 WebSocket 大脑。
 - [[技能文档/2026-12-16-MaxKB-V3开源企业级智能体平台-六大升级与搭AI客服实操-逛逛GitHub]] —— 「计量」话题链条的一环（Token 用量占 98%），与 Freefall 六时钟互补。
+- [[技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是]] —— **同属 Skydive 开源替代生态**：Freefall 是桌面「语音+屏幕」Agent（语音指令 + 屏幕流 + 安全门），AmphionLive 是 SkyDive 全双工语音特性的研究预览（边听边说 + delegate 给编码 Agent），两条开源路线互补。
 
 ## 归档日志
 

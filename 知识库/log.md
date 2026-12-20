@@ -688,3 +688,14 @@
 - 口径：所有百分比按原文写（百分之九十二 / 百分之九十 / 百分之八十二 / 0.62 / 0.88 / p-value 0.13 / FaithBench 65%→84%）；Wengrow 定律 / Chip Huyen《AI Engineering》/ Hamel Husain 顺序 / MAST / Thinking Machines 均写明出处；「AI研究生」为作者署名，公众号名原文未标注；未新增原文没有的数字
 - 互链：7 篇旧文（07-13 Agent评测体系、11-04 客服Agent评测、12-17 企业Agent面试、12-16 Lauren Tan、12-16 多Agent编排 Handoff、12-16 FDE WorkBuddy、12-17 ComputerUse）补 frontmatter `related` + `## 相关归档` 回链（07-13 / 11-04 / 12-17 面试 原无则新建；正文一字未动）
 - 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 482 → **483/483**；库根未新建文件；无占位符
+
+## [2026-12-20] archive | 开源全双工语音助手实测：能边听边说、随时插话，还能把活交给编码 Agent（如此才是）
+- 新增：`技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是.md`（公众号原文未标注 · 作者 如此才是，publish_time 2026-12-20 09:53，归档日 2026-12-20；原文 4,309 字符 / 4 图 / 0 代码块；未联网抓取正文、未使用 WebFetch）
+- **项目实测**（2026-12-20 GitHub API，协调者核实后随素材提供）：`AmphionTeam/AmphionLive` ⭐ **413** / 30 fork / 3 issues / **Apache-2.0** / Python / 建库 2026-11-12 / 最近推送 2026-12-19 / size 39,998 / homepage https://amphionlive.github.io；仓库描述 `AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive.` → **是 SkyDive 全双工语音特性的研究预览，形态仍是研究预览**；全仓约 1,279 文件：harness 366 / model_serving 357 / demos 326 / tests 84 / docs 68 / mac 38 / scripts 14 / examples 7 / config 2；`mac/` 的 install.sh / live.py / run_wav.py / amphionlive_mlx/ 等均核实存在
+- **⚠️ 原文有专门一节讲 Hermes Agent**（「能当 Hermes Agent 的实时语音组件吗」），**原文全文一字未删保留**；已核实 `harness/hosts/` 实测列出的宿主目录为 **web / dsh / desktop / claude-code / codex-cli / pi**（素材写「5 个宿主目录」但实际列出了 6 个名字，本篇按列出的 6 个写并列入 notes 待协调者复核），**全仓 1,279 文件 `hermes` 0 命中** → 原文「没有 Hermes 适配器、宿主列表里也没有它」准确
+- 图片：4 张直链经 curl 下载本地化至 `assets/2026-12-20-AmphionLive全双工语音/img-1.png`~`img-4.png`，**实际落盘 4/4**（均为 PNG）；按正文顺序插入并带原文图注
+- 命令恢复：原文两段命令在微信正文被压成无换行单行文本，归档按命令边界恢复为多行代码块（三条原文注释保留），逻辑一字未改
+- 查重：`Amphion` 0 / `AmphionLive` 0 / `EmiliaDuplex` 0；`全双工` 4 篇均为 DeepSeek Super-agent 工作模式（非语音全双工）；`Kokoro` 1 篇（06-18 Abogen，同一 TTS 模型不同项目）→ 不合并、新增
+- 口径：原文「委派部分完成 / 改变任务未完成 / 语音控制 Chrome 未完成」分开保留未美化；「模型自称 Qwen-Omni，身份认知并不准确」保留；官方基准 1.00 秒 / 92.9% / pass@1 52 带原文警告「口径与本机实测不同，不能直接对比」；未新增原文没有的数字
+- 互链：6 篇旧文（12-17 ComputerUse、12-17 Freefall、12-16 Skydive、06-18 Abogen、12-16 多Agent编排 Handoff、12-19 AI-Evals）补 frontmatter `related` + `## 相关归档` 回链（Abogen 与 AI-Evals 原无则新建；正文一字未动，先读后改）
+- 导航：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 483 → **484/484**；库根未新建文件；无占位符

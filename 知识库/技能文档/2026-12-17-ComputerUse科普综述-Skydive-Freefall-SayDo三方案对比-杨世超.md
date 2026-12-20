@@ -22,6 +22,7 @@ tags:
 related:
   - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
   - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
+  - 技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是.md
 ---
 
 # 这是一篇把「Computer Use」讲明白的科普级综述！
@@ -456,6 +457,7 @@ Freefall 版：**一行写完就跑一行**；SayDo 版：**fail-closed**（「�
 - [[技能文档/2026-07-03-GUI-Agent全景-Page-Agent-browser-use-Stagehand-Skyvern技术路线解析]] —— GUI Agent 技术路线全景，可与本篇的桌面级三方案对照。
 - [[技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理]] —— 验证 / Evals：本篇「验证式完成」与「独立完成校验」是桌面场景的验证式完成样本。
 - [[技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine]] —— 「40 步」/「验证式完成」：SayDo 默认最多 40 步 + 验证式完成，是那篇 Q10 步数预算与「显式完成判据」的桌面 Agent 实例；那篇还给出预算/循环探测/幂等的最小护栏代码。
+- [[技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是]] —— **Skydive 生态的全双工语音方向**：AmphionLive 仓库描述写明是「full-duplex voice features in SkyDive」的研究预览，与 Skydive / Freefall / SayDo 同一条线；「模型不直接操作电脑，用 delegate 交给宿主 Agent」可与 SayDo 的「整份计划审过才动手」对照。
 
 ## 归档日志
 
