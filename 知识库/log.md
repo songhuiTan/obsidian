@@ -716,3 +716,13 @@
 - 图片：2 张本地化至旧目录 `assets/2026-10-21-context-mode上下文管理/img_005.png`、`img_006.png`（续号，原文图注保留）
 - 实测 2026-12-20：⭐42,941 / fork 2,830 / issues 35 / npm 累计下载 1,254,973 / pushed 2026-12-20
 - 未新建文件；README / 快速导航计数未改（485/485）；未改其他文件
+
+## [2026-12-20] archive | Chat Memo — 自动保存 AI 对话，让所有 AI 共享记忆（一泽Eze · 产品发布文）
+- 新增：`技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md`（公众号原文未标注 · 作者 **一泽Eze = Chat Memo 开发者本人**，publish_time **2026-12-17 09:46**，归档日 2026-12-20；原文 **6,579 字符 / 约 3,368 汉字 / 32 图（31 去重 URL，1 张重复引用）/ 0 代码块**；未联网抓取正文、未使用 WebFetch，仅 curl 下载原文图片直链）
+- **⚠️ 定性**：**产品发布文**（作者即开发者）→ **作者自报、自我宣传、非第三方评测**，开头与「实测」节双重标注
+- **实测（2026-12-20，协调者访问 https://chatmemo.ai，HTTP 200）**：页面自述 **4.9 / 5.0**、**Featured by Google Chrome Web Store**、**20,000+ AI power users**、**Connect 18+ leading AI tools in one click**、slogan「Auto-save every AI chat. Share memory across every AI」、下载入口 Chrome Web Store / Edge Store / Microsoft + Desktop app + Browser extension、页面语言 简体中文 / English / 日本語 / Español；演示文案「Chat Memo · Found 4 relevant excerpts」+ DeepSeek / Kimi / Claude / WorkBuddy 并行取料 → 「8-slide annual review deck」。**定价页客户端渲染抓不到** → 只照抄原文「备份永久免费、跨 AI 互通为 Pro」，**不编价格**。**无 GitHub 仓库（闭源/商业产品）** → frontmatter 不写 repo/stars
+- 图片：32 个 img 标签 / 31 个去重 URL，直链经 curl 下载本地化至 `assets/2026-12-20-ChatMemo跨AI记忆/img-1.gif` ~ `img-32.png`，**实际落盘 32/32**（5 GIF：img-1/4/11/17/22，其余 PNG；img-32 与 img-9 同一 URL，为副本），目录约 12 MB，按正文顺序插入，图注仅标「原文图 N」，未编造图内界面内容
+- 结构：11 个 `##` 节（一句话说清 + ⚠️ 产品发布文声明 / 实测：官网核对 / 开头三件烦心事 / 01 两个老问题 / 02 升级与跨 AI 互通 / 隐私与资源占用（按原文在 02 末尾位置单列，保图片顺序）/ 03 五个场景含两段提示词原文引用 / 定价与获取 / 这篇对你的价值 5 组对照 + 2 条 + 3 条建议 / 相关归档 / 归档日志）
+- 查重：`Chat Memo` 0 / `chatmemo` 0 / `一泽Eze` 0 / `跨AI记忆` 0 / `记忆中枢` 0；库内记忆专篇（12-15 Anthropic Agent Memory / 12-13 Cognee / 06-16 AgentMemory / 06-01 NexSandglass / 07-22 GBrain）全是开源或工程向 → 本篇为消费级跨 AI 产品，**不合并、新增**
+- 互链：8 篇旧文补 `related` + `## 相关归档` 回链（12-15 Anthropic / 12-13 Cognee / 06-16 AgentMemory / 06-01 NexSandglass / 07-22 GBrain（加在其「相关文档」）/ 04-06 Compound Engineering（新建相关归档节）/ 12-19 AI-Evals / 12-20 AmphionLive；正文一字未动）
+- 导航与计数：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数 **485 → 486/486**（磁盘 `find 技能文档 -name '*.md'` 重算 485 → 新增 1）；库根未新建文件；全文无半成品标记

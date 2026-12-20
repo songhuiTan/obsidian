@@ -11,6 +11,8 @@ tags:
   - 实测
 source: "公众号 · 探索与发现-Ultra"
 source_url: "https://x.com/xxxjzuo/status/2038086450013495554"
+related:
+  - 技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md
 ---
 # 为什么有人开始用 CE 替代 Superpowers？关键不只是流程，而是"记忆"
 
@@ -91,3 +93,7 @@ CE 在三个层面做得更深：
 ## 标签
 
 #ClaudeCode #Agent工作流 #CompoundEngineering #Superpowers #gstack #项目记忆
+
+## 相关归档
+
+- [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— 消费级**跨 AI 记忆产品**（闭源，一泽Eze 开发者的发布文）：本地保存各家网页 AI 与 Agent 客户端的原始对话，经 MCP 跨平台互通；CE 的 `/ce:compound` 是把本次学到的东西沉淀成项目记忆（管复用），Chat Memo 是原始对话的跨平台采集与查询（管保存与互通），两者互补。

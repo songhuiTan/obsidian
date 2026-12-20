@@ -7,6 +7,7 @@ date: "2026-06-01"
 tags: [NexSandglass, Agent 记忆, 本地优先, MCP, 记忆引擎, 开源]
 related:
   - "2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台"
+  - "2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze"
 ---
 
 **备份路径**：`知识库/assets/backup-github/NexSandglass-Agent-DedicatedMemory/`（完整 `--mirror` 克隆）
@@ -92,3 +93,4 @@ curl -sSL https://raw.githubusercontent.com/lovevin1314-tech/NexSandglass-Agent-
 ## 相关归档
 
 - [[2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台]] —— `topoteretes/cognee`：多存储（图/向量/关系，或单 Postgres demo）+ 四操作 API 的通用记忆平台，可接 LLM 或 CPU 小模型；NexSandglass 是纯 Python stdlib + SQLite 零依赖的本地优先沙漏结构，两者都自托管，但依赖体量与记忆组织方式不同。
+- [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— 消费级**跨 AI 记忆产品**（闭源，一泽Eze 开发者的发布文）：本地保存网页 AI 与 Agent 客户端的原始对话并经 MCP 跨平台互通；同为本地优先，但 NexSandglass 是开源、带偏移率/灵魂蒸馏/情绪感知的记忆引擎，Chat Memo 主打原始对话备份与跨 AI 共享。

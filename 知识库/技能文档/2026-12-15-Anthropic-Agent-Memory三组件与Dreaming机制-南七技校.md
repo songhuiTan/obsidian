@@ -19,6 +19,8 @@ tags:
   - Claude-Code
   - 记忆笔记
   - 知识管理
+related:
+  - 技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md
 ---
 
 # Anthropic Agent Memory 三组件与 Dreaming 机制
@@ -232,6 +234,7 @@ https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowle
 
 库内同主题已有 20+ 篇（记忆系统 / Agent Memory / LLM Wiki），**均为不同对象，不合并**，按差别逐一区分：
 
+- [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— 消费级**跨 AI 记忆产品**（闭源，作者一泽Eze 的发布文）：本地保存各家网页 AI 与 Agent 客户端的**原始对话**，再经 MCP 让所有接入 AI 互通回忆，**明确不主张任何预压缩**；本篇是 Anthropic 官方研究的机制解读（在线笔记 + 离线 Dreaming），一个是产品，一个是研究。
 - [[技能文档/2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台]] —— 开源记忆平台 `topoteretes/cognee`：把文档/代码/对话变成可自托管知识图谱（remember/recall/improve/forget）。本篇是 Anthropic 官方研究的中文解读，讲的是**记忆机制设计**（在线笔记 + 离线 Dreaming）与实验数据，不是某个开源产品。
 - [[技能文档/2026-11-26-腾讯Octop-Memory-Agent长期记忆五环节可编排]] —— 腾讯的工程治理方案：候选审批、主动召回、五环节可编排；侧重**记忆治理与平台化**，本篇侧重**模型自身如何学习、筛选与纠错**。
 - [[技能文档/2026-06-16-AgentMemory共享工程记忆层]] —— 面向企业 AI Coding 的共享工程记忆层（Hooks + MCP + REST），偏团队协作与代码上下文；本篇是通用 Agent 记忆的研究文章，且明确区分在线笔记与离线做梦。

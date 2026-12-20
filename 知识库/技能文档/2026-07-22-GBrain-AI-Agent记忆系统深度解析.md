@@ -5,6 +5,8 @@ source: "AI沐 (公众号 AI海森)"
 source_url: "https://mp.weixin.qq.com/s/dyrkzVzhMH2ybTrq6pJBMg"
 date: "2026-07-22"
 tags: [GBrain, Agent, 记忆系统, 知识图谱, LLM Wiki, RAG, Karpathy]
+related:
+  - 技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md
 ---
 
 # AI Agent的知识图谱，"活了"！深度解析这个能"自主生长—进化"的大脑
@@ -124,6 +126,7 @@ GBrain与当前知识管理+Agent记忆栈高度相关，有几个关键对照�
 - [[2026-06-05-OpenViking给Agent建可检索会生长的上下文数据库]]
 - [[2026-07-13-PilotDeck-清华开源多Agent操作系统]]（也有Dream模式自动整理记忆）
 - [[2026-06-16-AgentMemory共享工程记忆层]]
+- [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— 消费级**跨 AI 记忆产品**（闭源，一泽Eze 开发者的发布文）：本地保存网页 AI 与 Agent 客户端的原始对话并经 MCP 跨平台互通；GBrain 是把 Markdown 笔记编译成知识图谱的开源记忆系统（Postgres + pgvector），一个管组织与检索，一个管采集与分发。
 
 ## 归档日志
 

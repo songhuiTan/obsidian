@@ -25,6 +25,7 @@ related:
   - 技能文档/2026-06-18-Abogen 电子书转有声书同步字幕.md
   - 技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md
   - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
+  - 技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md
 ---
 
 # 开源全双工语音助手实测：能边听边说、随时插话，还能把活交给编码 Agent
@@ -266,6 +267,7 @@ Hermes Agent 是 Nous Research 的自托管通用 Agent，**语音模式在 Disc
 - [[技能文档/2026-06-18-Abogen 电子书转有声书同步字幕]] —— **Kokoro TTS 同一个模型**：AmphionLive 的语音合成用 Kokoro-82M（`mlx-community/Kokoro-82M-bf16`），Abogen 底层也是 Kokoro-82M，同一模型的不同项目应用。
 - [[技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路]] —— **delegate / 控制权交接**：AmphionLive 的「模型不直接操作电脑，把用户原话作为指令用 `delegate` 工具交给宿主 Agent」正是 Agent-as-Tool / 委派语义的语音场景实例，`steer` / `interrupt` / `cancel` 是交接期间的三种控制方式。
 - [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **只要看结果别看调用**：「发出了 `delegate` 调用但任务没真正执行」与「答案对但过程错」同族，验证要看最终状态。
+- [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— **MCP + 宿主 Agent**：同日归档。那篇是语音模型用 `delegate` 把长任务交给宿主编码 Agent；本篇是 Chat Memo 用 MCP 把跨 AI 记忆接入各家 Agent / 云端 PA（「无论是本机 Agent，还是云端 Personal Agent……或是另一台电脑上的 Agent，只要支持 MCP，均可接入」）——都是「Agent 之间靠接口协作」的实例。
 
 ## 归档日志
 
