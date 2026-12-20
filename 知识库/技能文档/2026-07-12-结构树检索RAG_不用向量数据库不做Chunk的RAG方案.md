@@ -11,6 +11,8 @@ source: 抖音@北山AI说 / zhuanlan.zhihu.com / 53ai.com
 date: 2026-07-12
 status: completed
 author: 听风吟者李狗嗨（知乎）
+related:
+  - 技能文档/2026-12-20-企业知识库RAG交付实录-从文档清洗到答得准-12000份文档到91分-创社元AI.md
 ---
 
 # 结构树检索RAG：不用向量数据库、不做Chunk的RAG方案
@@ -124,3 +126,7 @@ python3 run_pageindex.py --md_path /path/to/doc.md
 - 知乎：听风吟者李狗嗨《扔掉向量数据库，RAG还能跑吗？结构树检索深度综述》
 - 53AI：《不用向量数据库的RAG，居然跑得更准了？》
 - PageIndex GitHub: github.com/VectifyAI/PageIndex (31K★)
+
+## 相关归档
+
+- [[技能文档/2026-12-20-企业知识库RAG交付实录-从文档清洗到答得准-12000份文档到91分-创社元AI]] —— **结构树切块 ↔ 按条切块**：本篇的 PageIndex 结构树检索（不 Chunk、不用向量库）是另一种切分思路；那篇的「按章—条—款切 + 每块前缀【文件标题 > 章节路径】+ 按条 vs 固定 120 字对照」是条款级切分的生产做法，可对照两种「让块自足」的手段。
