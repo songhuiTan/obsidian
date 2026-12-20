@@ -3,6 +3,8 @@ type: tutorial
 title: OpenClaw + Claude Code 全栈开发完整指南
 tags: [OpenClaw, Claude-Code, AI开发, 全栈开发, 自动化, Skill文件]
 created: 2026-03-11
+related:
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 # OpenClaw + Claude Code 全栈开发完整指南
@@ -321,3 +323,9 @@ OpenClaw 会自己走完全部流程，你只需要确认 PRD 和看最终效果
 ## 📌 归档标签
 
 `#AI开发` `#OpenClaw` `#ClaudeCode` `#全栈开发` `#自动化` `#项目管理` `#Skill配置`
+
+---
+
+## 相关归档
+
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **OpenClaw 生态后续**：LobsterAI（网易有道，MIT，实测 6,798⭐）亮点写「基于 OpenClaw 生态覆盖 5000+ 技能」，并支持从旧版 OpenClaw 升级时自动迁移；本篇是 OpenClaw 的早年全栈指南，可作生态背景。

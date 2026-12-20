@@ -9,6 +9,8 @@ date: "2026-10-21"
 updated: "2026-12-20"
 repo: "https://github.com/mksglu/context-mode"
 tags: [上下文管理, MCP, Hook, context-mode, 工具输出沙箱, 会话连续性, Token优化, 微信文章, bench, Code Mode, npm, 上下文压缩]
+related:
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 # context-mode：把工具输出挡在上下文之外
@@ -313,3 +315,7 @@ topics：antigravity, claude, claude-code, claude-code-hooks, claude-code-plugin
 - 本机未安装 context-mode；`~/.hermes/config.yaml` 无该 MCP 配置。
 - 相关：[[技能文档/2026-10-20-ego-lite-Windows版上线-Agent专用浏览器]]（另一个"给 Agent 加能力层"的对照案例）
 - 2026-12-20 增量更新（开源食谱 · 豆芽菜小萌）。新增 11-01 bench 全表、工具集 11→9、装法与隐私、五个坑；实测 ⭐42,941 / issues 35 / npm 1,254,973。
+
+## 相关归档
+
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **上下文压缩的产品内置解 vs 插件解**：LobsterAI（网易有道，MIT，实测 6,798⭐）的 Cowork 会话内置「上下文自动压缩」与「会话分叉」，与 context-mode 的三层管道（工具输出沙箱 / 索引式原文 / 快照式状态）是同一问题的两种解法。

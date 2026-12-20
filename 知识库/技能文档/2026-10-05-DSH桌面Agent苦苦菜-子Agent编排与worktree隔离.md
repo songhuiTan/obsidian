@@ -5,6 +5,8 @@ source: "抖音 · 苦苦菜（Coding）"
 source_url: "https://www.douyin.com/video/7693193486291569956"
 date: "2026-10-05"
 tags: [AI, Agent, DSH, DeepSeek-Harness, 桌面端, 开源, 多智能体编排]
+related:
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 # Corum-Harness：把 DSH 改成自己的桌面 Agent（苦苦菜开源版）
@@ -96,3 +98,7 @@ README 里 Conductor Mode 的完整设计比视频更细：指挥者是"技术�
 ## 归档日志
 
 - 2026-10-06 归档（Firecrawl 抓取页面元数据+章节要点；douyin_tiktok_scraper 签名端点 403，改走浏览器 performance 资源记录提取音频直链 → faster-whisper tiny 转录 499 段 17.5 分钟；封面已存；作者签名经页面内 fetch aweme detail API 取得；仓库由小谭提供项目名 corum-harness 定位，gh api 拉取元数据+README 补全，视频口径与 README 逐条对上）
+
+## 相关归档
+
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— ⭐ **另一个 DSH 桌面 Agent（开源）**：本篇是个人作品 Corum-Harness（Apache-2.0，DSH 内核发行版）；那篇是网易有道出品的 LobsterAI（MIT，实测 6,798⭐），同为 DSH 桌面发行版、独立实现，可对照「轻量单人作品 vs 大厂开源产品」的编排与权限设计。

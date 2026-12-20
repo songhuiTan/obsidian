@@ -10,6 +10,7 @@ tags: [Super-agent, DeepSeek Harness, Agent架构, 双层架构, 事件驱动, �
 related:
   - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
   - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 # Super-agent 设计探索：迈向更自主的 Agent 系统
@@ -366,3 +367,4 @@ Router 调真实模型、Worker 用 Mock 模型，Trigger 到达速率从约 1 �
 
 - [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 更新分析：长任务动机部分引用了本文 Super-agent 的问题判断，可结合 0.3 的时间线/会话续跑能力一起看。
 - [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架横评里的 DSH 架构定位（Cordis / 插件化 / Profile），本篇是 Super-agent 团队原文。
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **DSH 生态的桌面 Agent 发行版**：LobsterAI（网易有道，MIT，实测 6,798⭐）内置长任务 Cowork 会话（会话分叉、上下文自动压缩），可与本篇 Super-agent 的长任务 / 双层架构设计对照。

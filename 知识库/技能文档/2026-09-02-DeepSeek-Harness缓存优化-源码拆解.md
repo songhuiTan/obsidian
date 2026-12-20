@@ -5,6 +5,8 @@ source: "叶小钗"
 source_url: "https://mp.weixin.qq.com/s/c_gGC9BJUhhEqIs0tybBfA"
 date: "2026-09-01"
 tags: [DeepSeek, Harness, 缓存, Prompt-Cache, Token成本, 源码拆解, Agent优化]
+related:
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 # DeepSeek Harness 缓存优化源码拆解：旧内容不改，新内容后加
@@ -103,3 +105,7 @@ DeepSeek 官方定价（元/百万 token）：
 ## 归档日志
 
 - 2026-09-02 归档（Firecrawl 成功；封面已存 assets）
+
+## 相关归档
+
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **DSH 底座之上的桌面 Agent 发行版**：LobsterAI（网易有道，MIT，实测 6,798⭐）基于 DeepSeek Harness 打造的桌面 Agent；本篇拆的 DSH 缓存与 token 成本机制是理解这类发行版底层开销的背景。

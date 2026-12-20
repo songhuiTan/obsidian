@@ -7,7 +7,7 @@ date: "2026-11-25"
 archive_date: "2026-11-25"
 type: tool
 tags: [DS-Bot, DeepSeek Harness, dsh插件, 多Bot团队, Chief, 群聊协作, Bot记忆, MCP能力共享, Apache-2.0, token用量]
-related: ["2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工", "2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞"]
+related: ["2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工", "2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞", "技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md"]
 ---
 
 # DS-Bot：在 DeepSeek Harness 里拉起一支有记忆、能群聊的 Bot 团队
@@ -191,3 +191,4 @@ npx @deepseek-ai/dsh@0.2.2-rc.1 web
 
 - [[2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工]] —— **层次不同**：本篇是寄生 dsh 的插件（Bot 团队/群聊协作），那篇是把多 Agent 协作收进平台能力的 DSH 上层平台。
 - [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 更新分析，其中飞书群聊机器人/连接器的双插件身份拆分可与本篇群聊协作对照。
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **DSH 生态的另一种宿主打包**：本篇是寄生 dsh 的 Bot 团队插件；那篇 LobsterAI 内置自研 Cordis Bundle（`lobsterai-host` / `lobsterai-channels`）做 IM 渠道驱动，可对照「插件 vs 宿主发行版」两种扩展路线。

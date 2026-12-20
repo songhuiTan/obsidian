@@ -24,6 +24,7 @@ tags:
 related:
   - 2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工
   - 2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 # DSH-projects — 管理多 Agent 是伪命题，真正要管的只有 Context
@@ -262,3 +263,4 @@ macOS 上按 `⌥⇧M` 框选屏幕局部，可在小窗结合二面题上下文
 
 - [[2026-12-12-Weftrix-基于DSH的智能体平台-接入真实业务系统-DevOps运维民工]] —— **层次不同**：本篇是 DSH 内的项目管理插件（宿主里塞项目经理），那篇是建在 DSH 之上的智能体平台（模型/Agent/工具/权限/知识库一体），可对照「插件 vs 平台」两条路线。
 - [[2026-12-15-DSH-0.3-Agent工作台-CUA-MCP与长任务兜底-架构师若飞]] —— DSH 0.3 版本更新分析：cua-mcp 独立服务、安全边界设计与长任务兜底，可与本篇的时间线/项目管理视角对照。
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **DSH 生态不同层**：本篇是塞进 DSH 的项目管理插件；那篇是网易有道开源的桌面 Agent 发行版 LobsterAI（MIT，实测 6,798⭐），其内置 SQLite 调度器 LobsterScheduler 与多 Agent 委派可对照。

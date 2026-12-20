@@ -32,6 +32,7 @@ related:
   - 技能文档/2026-12-17-企业Agent岗面试30道题-真正拉开差距的6道-四层栈与护栏代码-Sunshine.md
   - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
   - 技能文档/2026-12-20-企业知识库RAG交付实录-从文档清洗到答得准-12000份文档到91分-创社元AI.md
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 ![[assets/2026-12-16-FDE-WorkBuddy企业级Agent/img-1.png]]
@@ -974,6 +975,7 @@ Docker 方式：`docker build -t fde-agent-kit .` 然后 `docker run --rm -v "$P
 - [[技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar]] —— 首版只读 / 具名批准 / 回滚 ↔ Freefall 的 Dry-run / Background / Drive / Guide 四模式与「只拦不可逆」安全门：那篇是单 Agent 确定性流程的可验收工程，本篇是桌面 computer-use 的模式分级与安全门。
 
 - [[技能文档/2026-12-20-企业知识库RAG交付实录-从文档清洗到答得准-12000份文档到91分-创社元AI]] —— **同一作者（创社元AI）的交付实录系列**：本篇讲 FDE 交付一个可验收 Agent 项目（12 条回放门禁 / 独立校验 / 具名批准），那篇是 12 周知识库 RAG 交付实录（12,000→4,300 份文档、58→91 分、270 人日）；两篇都落在「可验收 = 可重复执行的检查」，且那篇结尾预告下一篇实录《Agent 项目里最贵的不是 token》。
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **同属 DSH 系桌面 Agent**：那篇是网易有道开源的 LobsterAI（基于 DeepSeek Harness，MIT，实测 6,798⭐），本篇的 WorkBuddy 开发案例可与其权限预设（read-only / workspace-write / 完全访问）+ 交互审批、定时任务等能力对照。
 
 ## 归档日志
 

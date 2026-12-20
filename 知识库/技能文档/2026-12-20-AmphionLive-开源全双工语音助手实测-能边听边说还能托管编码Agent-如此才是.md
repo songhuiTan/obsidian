@@ -26,6 +26,7 @@ related:
   - 技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md
   - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
   - 技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md
+  - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
 ---
 
 # 开源全双工语音助手实测：能边听边说、随时插话，还能把活交给编码 Agent
@@ -268,6 +269,7 @@ Hermes Agent 是 Nous Research 的自托管通用 Agent，**语音模式在 Disc
 - [[技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路]] —— **delegate / 控制权交接**：AmphionLive 的「模型不直接操作电脑，把用户原话作为指令用 `delegate` 工具交给宿主 Agent」正是 Agent-as-Tool / 委派语义的语音场景实例，`steer` / `interrupt` / `cancel` 是交接期间的三种控制方式。
 - [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **只要看结果别看调用**：「发出了 `delegate` 调用但任务没真正执行」与「答案对但过程错」同族，验证要看最终状态。
 - [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— **MCP + 宿主 Agent**：同日归档。那篇是语音模型用 `delegate` 把长任务交给宿主编码 Agent；本篇是 Chat Memo 用 MCP 把跨 AI 记忆接入各家 Agent / 云端 PA（「无论是本机 Agent，还是云端 Personal Agent……或是另一台电脑上的 Agent，只要支持 MCP，均可接入」）——都是「Agent 之间靠接口协作」的实例。
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **多宿主 × 桌面 Agent**：同日归档。LobsterAI（网易有道，MIT，实测 6,798⭐）自带桌面悬浮球与语音输入（ASR），且 AmphionLive 的宿主列表里也有 `dsh`——可对照「语音交互前端 × 桌面 Agent 宿主」这条线。
 
 ## 归档日志
 
