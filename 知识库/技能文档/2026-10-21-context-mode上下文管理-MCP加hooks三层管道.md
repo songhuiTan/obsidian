@@ -3,9 +3,12 @@ type: note
 title: "安利一个上下文管理工具，376KB 压到 16.5KB：31k Star 的 context-mode 是怎么挡住工具这么大的输出的"
 source: "老码小张（小张）"
 source_url: "https://mp.weixin.qq.com/s/1IUcpazcTnBK5scZczrrxA"
+source_url_2: "https://mp.weixin.qq.com/s/jWZfzmCtlJvPtK_BPYZ7Nw"
+source_2: "开源食谱 · 豆芽菜小萌"
 date: "2026-10-21"
+updated: "2026-12-20"
 repo: "https://github.com/mksglu/context-mode"
-tags: [上下文管理, MCP, Hook, context-mode, 工具输出沙箱, 会话连续性, Token优化, 微信文章]
+tags: [上下文管理, MCP, Hook, context-mode, 工具输出沙箱, 会话连续性, Token优化, 微信文章, bench, Code Mode, npm, 上下文压缩]
 ---
 
 # context-mode：把工具输出挡在上下文之外
@@ -36,6 +39,8 @@ tags: [上下文管理, MCP, Hook, context-mode, 工具输出沙箱, 会话连�
 - **工具面**：11 个 MCP 工具
   - 六个沙箱工具：`ctx_batch_execute`、`ctx_execute`、`ctx_execute_file`、`ctx_index`、`ctx_search`、`ctx_fetch_and_index`
   - 五个元工具：`ctx_stats`、`ctx_doctor`、`ctx_upgrade`、`ctx_purge`、`ctx_insight`
+
+> 归档按：2026-12-20 复查，工具集已从 11 个变为 9 个（ctx_batch_execute / ctx_execute_file / ctx_fetch_and_index / ctx_insight 已不存在，新增 ctx_resume），见本篇「2026-12-20 增量」。
 
 作者的评价很中肯：「热度很高，成熟度还在追赶。」
 
@@ -150,6 +155,102 @@ README 里"会话时间从 30 分钟拉到 3 小时"这句**没有第三方复�
 
 ---
 
+## 2026-12-20 增量（开源食谱 · 豆芽菜小萌）
+
+> **出处**：公众号「开源食谱」· 作者 豆芽菜小萌 · publish_time 2026-12-20 10:11
+> **原文链接**：https://mp.weixin.qq.com/s/jWZfzmCtlJvPtK_BPYZ7Nw
+> **性质**：同一项目（mksglu/context-mode）的第二篇，不新建文件，增量并入本篇
+
+![Context Mode 官方宣传图：99.4% 输出字节节省，一次完整调试会话从 7 万 token 压到 817](../assets/2026-10-21-context-mode上下文管理/img_005.png)
+
+### 新 benchmark（2026-11-01 新一轮 bench，2.0.0-next.23，commit 16a4bcc5，取 5 次中位数）
+
+用公开项目的真实工具输出跑的一轮测试（README 逐行核对一致）：
+
+| 场景 | 原始 | 进上下文 | 节省 |
+|---|---|---|---|
+| 读浏览器页面（Chrome DevTools MCP `take_snapshot`） | 136,514 B | 463 B | 99.7% |
+| 列 40 个 issue（`gh issue list --json`） | 182,943 B | 850 B | 99.5% |
+| 跑 1,106 个测试 | 62,909 B | 429 B | 99.3% |
+| lint 整个源码目录（Biome） | 288,523 B | 577 B | 99.8% |
+| 一整段调试会话（8 次输出 + 3 次搜索） | 281,261 B | 3,266 B（换成 token 约 7 万降到 817） | 原文未给百分比 |
+| 压缩后恢复（`ctx_resume`） | 442,893 B | 2,019 B（约 11 万 token 降到 505） | 原文未给百分比 |
+
+> 原文自带口径：「在 10KB 以上的 36 行测试里，节省字节数的中位数是 99.4%。**这个数有明确前提，换个场景数值会变。**」
+
+### 工具集变了：11 → 9
+
+2026-12-20 复查 README：`ctx_batch_execute`、`ctx_execute_file`、`ctx_fetch_and_index`、`ctx_insight` **全部 0 命中**（已合并/改名），**新增 `ctx_resume`**；README 原话「Runs in 10 coding agents with 9 MCP tools」。
+
+| 工具 | 职责（原文） |
+|---|---|
+| `ctx_execute` | 在沙盒里跑代码或命令，只返回打印内容 |
+| `ctx_batch` | 一次跑一堆命令，索引输出再搜索 |
+| `ctx_index` | 把文件、文本或网址存进本地库 |
+| `ctx_search` | 搜本地索引，返回匹配的片段 |
+| `ctx_resume` | 取回压缩后的状态块，或按编号读完整记录（新增） |
+| `ctx_stats` | 统计有多少输出被挡在上下文外面 |
+| `ctx_doctor` | 检查安装，每项给 PASS 或修复命令 |
+| `ctx_upgrade` | 安装、升级、卸载 |
+| `ctx_purge` | 按会话、来源或项目删掉索引数据 |
+
+**Code Mode 的另一个例子**：从 5,000 条 JSON 记录里找标题最长的那条、数含某个词的有几条——原始数据 1,039,898 字节，AI 拿到的答案只有 254 字节。
+
+**本篇才给的机制细节**（README 核对：`MAX_CHUNK_BYTES` 4,096 / `STATE_BUDGET` 2,048 / `RESUME_CAP` 2,048 / `REPLACE_TRIGGER_BYTES` 4,096）：
+
+- PreToolUse 钩子拦大文件读取 / `curl` / `WebFetch`，告诉 AI 改用对应的 `ctx` 工具
+- 原始输出按最多 **4096 字节**一块切，存进本地 SQLite；两种全文索引：Porter-stemmed 查单词 + trigram 查路径和名字的片段；两次检索合并排序，返回几百字节的片段
+- 压缩前钩子写一份最多 **2048 字节**的状态块，完整记录留在库里，需要时用指针（`ctx_resume` / `ctx_search`）调回
+
+### 装法与隐私
+
+- **门槛**：**Node 24.15.0 或更新版本**（硬要求）；**Windows 还要装 Git for Windows**，不然 shell 工具跑不起来
+- **各 Agent 装法**：Claude Code / Codex 走插件市场；Gemini CLI、Qwen Code 用各自的扩展命令；OpenCode、Copilot CLI 用 npm 装完再跑一次 `setup`
+- **离线**：装好之后完全离线可用，沙盒、索引、搜索全走本地 SQLite 和你自己的运行环境
+- **零遥测**：使用数据、事件、崩溃报告全留在本机；每个项目一个 `context.db`，放在 `~/.context-mode` 目录下
+- **联网只发生在四种情况**：抓取网页、检查版本、升级、你自己装的时候；抓网页还会拦掉内网地址，防止偷偷访问本地服务
+- **协议 ELv2**（source-available，能免费商用，与标准开源协议有区别）
+- ⚠️ 项目方单开了一个叫 **Gateway** 的托管服务，**订阅制、另外收费**；文章里说的免费本地插件和那个服务是两码事
+
+![Context Mode 工作流程：工具调用经 hook 拦截到 MCP 服务器，在沙盒运行，输出存入 SQLite 索引，压缩后带一小块状态块恢复](../assets/2026-10-21-context-mode上下文管理/img_006.png)
+
+### 五个坑
+
+1. 🕳 **沙盒只管输出，不管权限**：「这里的 sandbox 指的是输出留在沙盒、不进上下文。**脚本实际是以你的用户身份在本机跑，能碰你的文件和网络**。所以 **Agent 本身的权限确认别关**。」
+2. 🕳 **动态拼出来的命令管不住**：「Bash 黑名单规则能匹配你发出去的脚本文本，但**代码运行时靠拼接、解码造出来的命令，规则文本匹配不到**，最终能开什么文件**由操作系统说了算**。」
+3. 🕳 **Node 版本要够新**：24.15.0 是硬要求，版本太低装不上；Windows 还要额外装 Git for Windows
+4. 🕳 **省得多不等于随便造**：99.4% 是特定测试集的中位数，任务输出本来就短、或需要把大段内容原样留在上下文里时，收益没那么明显
+5. 🕳 **压缩状态块有上限**：恢复时带回的状态块最多 2048 字节，完整记录靠指针按需调，要用 `ctx_search` 或 `ctx_resume` 去取
+
+### 项目现状（实测 2026-12-20）
+
+| 项 | 实测 2026-12-20 | 原文 / 旧篇口径 |
+|---|---|---|
+| Star | **42,941** | 原文「3.9 万」；旧篇 2026-10-21 记 31,555 |
+| Fork | 2,830 | 2,178（旧篇） |
+| Open issues | **35** | 旧篇 356 ⚠️ 已大幅清理 |
+| npm 累计下载 | **1,254,973**（近 30 天 343,709） | 原文「110 万次」 |
+| License | NOASSERTION（README 标 ELv2） | ELv2（旧篇一致） |
+| 语言 | JavaScript | TypeScript（旧篇记） |
+| 建库 / 最近推送 | 2026-02-23 / **2026-12-20** | 2026-02-23 / 2026-10-21（旧篇） |
+| size / homepage | 73,337 / https://contextmode.ai/engine | — |
+| 项目热度（原文） | GitHub Trending 挂 14 天、上过 Hacker News 首页 | — |
+| 支持宿主（topics） | Claude Code / Codex / Copilot CLI / Cursor / Zed / Kiro / OpenCode / Pi / antigravity / openclaw | — |
+
+topics：antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins, claude-code-skill, codex, codex-cli, context-mode, copilot, cursor-plugin, kiro, mcp, mcp-server, mcp-tools, openclaw, opencode, pi-agent, skills, zed-extension。
+
+### 关联分析：对当前栈意味着什么
+
+- **「99.4% 是特定测试集中位数」+「换个场景数值会变」↔ qoder 自报靠不住**：原文自带口径提醒，和报告里「原文口径」「实测口径」双轨记录是同一套做法——bench 数字必须带前提。
+- **「沙盒只管输出，不管权限」↔ qoder 派活**：原文明确警告「Agent 本身的权限确认别关」；而 `dispatch.py` 的 `--permission-mode bypass_permissions` 正是这句话指向的位置——用上下文节省换来的便利，不能顺带把权限确认也关掉。
+- **「动态拼出来的命令管不住」↔ 写小脚本用 `write_file` 而不用 heredoc**：文本匹配拦得住发出的脚本文本，拦不住运行时拼接、解码造出来的命令（审批层此前拦过 heredoc 写法）。
+- **「1,106 个测试 → 429 B」↔ `validate.py`**：跑一遍库、只回一行结论，就是这个模式。
+- **「`ctx_stats` 统计有多少输出被挡在上下文外」**：目前没装，所以 Hermes 上下文仍被 qoder 全量输出直接灌入。
+
+**可落地建议（1 条）**：`dispatch.py` 已经是「全量日志落盘、只把摘要送进上下文」（`job.log` + `result.md`），缺的只是 **`ctx_search` 式的按关键词搜日志**——日志有了，索引还没有。
+
+---
+
 ## 战略分析
 
 ### 1. 先核实作者没说的三件事（我另行验证）
@@ -211,3 +312,4 @@ README 里"会话时间从 30 分钟拉到 3 小时"这句**没有第三方复�
 - 实测：31,555⭐ / 2,178 fork / 356 open issues / v1.0.169（release 2026-06-29，main 分支今日仍在提交）/ ELv2。
 - 本机未安装 context-mode；`~/.hermes/config.yaml` 无该 MCP 配置。
 - 相关：[[技能文档/2026-10-20-ego-lite-Windows版上线-Agent专用浏览器]]（另一个"给 Agent 加能力层"的对照案例）
+- 2026-12-20 增量更新（开源食谱 · 豆芽菜小萌）。新增 11-01 bench 全表、工具集 11→9、装法与隐私、五个坑；实测 ⭐42,941 / issues 35 / npm 1,254,973。
