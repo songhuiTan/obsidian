@@ -26,6 +26,7 @@ related:
   - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
   - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
   - 技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md
+  - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
 ---
 
 # Cognee：给 Agent 装上长期记忆的知识图谱
@@ -300,6 +301,8 @@ Cognee 的 `recall` 按问题类型自动选检索策略；现有知识库检索
 
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 知识图谱是综述 M 节「显式建模」的代表路线；Cognee 把记忆做成图谱，可对照论文提醒的「显式组织表示并不总能优于其他上下文利用方式」。
 - [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— 消费级**跨 AI 记忆产品**（闭源，作者即开发者）：本地无损保存各家网页 AI / Agent 客户端的**原始对话**、经 MCP 让接入 AI 跨平台回忆，主观上反对预压缩摘要；Cognee 是开源自托管的图谱记忆平台（remember/recall/improve/forget 四操作），一个走图结构 + 摘要，一个走原文存档 + MCP。
+
+- [[技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **记忆树 vs 知识图谱**：OpenHuman 的记忆树是「≤3k token Markdown 片段 → 层级摘要树 → 本机 SQLite → Obsidian 镜像（README 未见）」，Cognee 是多存储（图/向量/关系）的通用记忆平台——两种记忆组织方式。
 
 ## 归档日志
 

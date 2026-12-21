@@ -25,6 +25,7 @@ related:
   - 技能文档/2026-04-06-Compound Engineering替代Superpowers-项目记忆是关键.md
   - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
   - 技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是.md
+  - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
 ---
 
 # Chat Memo：自动保存 AI 对话，让所有 AI 共享记忆
@@ -511,6 +512,8 @@ Chat Memo 也很适合作为你 Personal Agent 的最佳伴侣。
 - [[技能文档/2026-04-06-Compound Engineering替代Superpowers-项目记忆是关键]] —— **项目记忆**：CE 的 `/ce:compound` 把本次学到的东西沉淀为下次可复用的项目记忆；本篇的「跨 AI 记忆中枢」是跨平台保存原始对话，一个管沉淀复用，一个管采集互通。
 - [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **原始 trace 要存**：那篇说「你需要保存所有这些信息，因为发现错误答案后，你会想知道它为什么出错」；本篇说「原始对话很有价值 / 过早预压缩的记忆摘要并不可靠」，同一条道理的两个领域版本。
 - [[技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是]] —— **MCP + 宿主 Agent**：同为 2026-12-20 归档，那篇讲语音模型把任务 `delegate` 给宿主编码 Agent，本篇讲用 MCP 把记忆接入各家 Agent / 云端 PA 对话；都是「Agent 之间靠接口协作」的思路。
+
+- [[技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **记忆路线对照**：ChatMemo 存原始 AI 对话（本地硬盘，MCP 跨平台共享），OpenHuman 的记忆树把内容压成 ≤3k token Markdown 片段折叠成层级摘要树、存本机 SQLite 再镜像成 Obsidian 仓库（README 未见）。
 
 ## 归档日志
 

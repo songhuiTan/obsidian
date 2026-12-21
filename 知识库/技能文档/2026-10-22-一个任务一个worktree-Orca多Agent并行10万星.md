@@ -5,6 +5,8 @@ source: "老码小张"
 source_url: "https://mp.weixin.qq.com/s/1SqAq7edhJW4YSn1TfmXGw"
 date: "2026-10-22"
 tags: [Orca, worktree, 多Agent并行, CLI-Agent, Electron, PTY, daemon, 编码Agent, 开源工具]
+related:
+  - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
 ---
 
 # 一个任务一个 worktree，多个 agent 同时跑 — 10 万 Star 的 Orca
@@ -231,6 +233,8 @@ relay 不要求手机和桌面互相暴露端口：两边都向 **relay cell** �
 ## 相关归档
 
 - [[2026-12-11-Orca保姆级实战手册-多Agent编排与Bot团队-大头兵]] —— 同对象的**操作手册**（飞书文档，抖音 AI大头兵）：5 种 `/orchestration` 编排模式完整指令库 + Bot 团队搭建提示词（程序员 3 Bot / 自媒体 3 Bot）+ 新手 6 步上手清单。本篇讲「它为什么这么设计」，那篇讲「怎么用它」。
+
+- [[2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **多 Agent 并行**：Orca 用「一任务一 worktree」隔离多个 agent 进程，OpenHuman 反过来用 Rust 单进程在进程内跑多个 agent——两条并行路线。
 
 ## 归档日志
 

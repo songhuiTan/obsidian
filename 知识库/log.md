@@ -740,3 +740,16 @@
 - **查重**：`LobsterAI` 0 / `lobsterai` 0 / `netease` 0 / `LobsterScheduler` 0；`有道` 2 篇不相关；`DSH` 39 / `DeepSeek Harness` 34 / `OpenClaw` 71 / `Cowork` 3；已有 DSH 桌面 Agent 专篇 10-05 苦苦菜（Corum-Harness）与 09-16 MOVO → 同生态不同项目，各自条目 + 互链，**不合并、新增**
 - **互链**：10 篇旧文补 frontmatter `related` + `## 相关归档` 回链（10-05 苦苦菜 / 09-16 MOVO / 11-25 DS-Bot / 09-02 DSH缓存 / 10-31 Super-agent / 12-16 WorkBuddy FDE / 12-09 DSH-projects / 12-20 AmphionLive / 10-21 context-mode / 03-11 OpenClaw 指南；正文一字未动，先读后改）
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **486 → 487/487**（磁盘 `find 技能文档 -name '*.md'` 重算 486 → 新增 1）；库根未新建文件；全文无占位符
+
+## 2026-12-21 归档：OpenHuman — Rust 单进程 Agent 框架（一台 10 美元 VPS 跑 500 个 Agent）
+
+- 新增：`技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md`（公众号「极客AI开源圈」· 作者 **Bite**，publish_time **2026-12-21 09:08**，归档日 2026-12-21；原文 **2,572 字符 / 约 1,339 汉字 / 6 图 / 0 代码块**；未联网抓取正文、未使用 WebFetch，仅 curl 下载原文图片直链）
+- **实测（2026-12-21，GitHub API，随素材提供）**：`tinyhumansai/openhuman` ⭐ **43,267** / fork **4,253** / issues **326** / **GPL-3.0** / **Rust** / 建库 **2026-02-18** / 最近推送 **2026-12-15** / size 457,499 / homepage **https://tinyhumans.ai/openhuman** / 仓库描述 `The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.` / topics 含 agent-orchestration, mcp, local-first, privacy, rust, second-brain, tauri
+- **release / contributors 核实**：最新 release **v0.64.15（2026-10-09）**，前两条 v0.64.14（10-08）/ v0.64.10（09-30）；contributors **senamakel 50,089** / M3gA-Mind 2,975 / YellowSnnowmann 1,533 / oxoxDev 1,008 / github-actions[bot] 698（总约 56,300，senamakel ≈ **89%**）；README 第 50 行「Early beta.」+ 第 9 行徽章 `status-early beta-orange`；benchmark 数字 `19.8` `46.5` `68` `523` `167` `435` `119`(×2) `26` `500`(×5) 全命中
+- **⚠️ README 未见（0 命中）**：`TokenJuice`、9 万多个 skills、记忆树每 20 分钟、Obsidian 镜像仓库、3k token 片段上限 → 均按原文口径保留并用 `> 归档按：` 标注「README 未见」，不写成已核实
+- **安装 URL 按原文**：`https://raw.githubusercontent.com/tinyhumansai/openhuman/main/scripts/install.sh`（+「脚本会校验 SHA-256」）
+- **图片**：6 张原文直链经 curl 下载本地化至 `assets/2026-12-21-OpenHuman单进程Agent/img-1.gif` ~ `img-6.svg`，**实际落盘 6/6**（img-1 GIF 800×594；img-2~5 JPEG；img-6 SVG 800×533.3）；按正文顺序插入为 `![[...]]` 引用，图注仅标「原文图 N」，未编造图内内容
+- **source_fidelity**：原文导语 / OpenHuman 是什么 / 三个亮点（含全部 benchmark 数字与「官方自测、样本只有 10 个任务、公开可复现但数字得自己跑一遍才算数」警告；记忆树「头几天无感」的坑；集成默认走托管后端代理）/ 存在的问题 5 条 / 安装与配置（含「一个真实的坑」）/ 个人观点逐段保留；未新增原文没有的数字；「实测：仓库核对」与「这篇对你的价值」为归档补充/分析
+- **查重**：`OpenHuman` 0 / `openhuman` 0 / `tinyhumans` 0 / `senamakel` 0 / `TokenJuice` 0；`记忆树` 2 篇不相关；`Composio` 2 篇不相关 → **全新主题，不合并、新增**
+- **互链**：9 篇旧文补 frontmatter `related` + `## 相关归档` 回链（12-20 LobsterAI / 12-20 AmphionLive / 12-20 ChatMemo / 10-21 context-mode / 12-19 AI-Evals / 12-13 Cognee / 06-01 NexSandglass / 12-16 组织智能 CMWE / 10-22 Orca；正文一字未动，先读后改）
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **487 → 488/488**（磁盘 `find 技能文档 -name '*.md'` 重算 487 → 新增 1）；库根未新建文件；全文无占位符

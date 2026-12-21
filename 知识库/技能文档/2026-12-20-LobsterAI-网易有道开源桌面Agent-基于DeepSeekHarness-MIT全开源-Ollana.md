@@ -30,6 +30,7 @@ related:
   - 技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是.md
   - 技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道.md
   - 技能文档/2026-03-11-OpenClaw-ClaudeCode全栈开发完整指南.md
+  - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
 ---
 
 # 推荐一个企业级 AI Agent 智能体开源项目
@@ -402,6 +403,8 @@ npm run build:skills  # 构建技能依赖（如 imap-smtp-email）
 - [[技能文档/2026-12-20-AmphionLive-开源全双工语音助手实测-能边听边说还能托管编码Agent-如此才是]] —— **多宿主 Agent**：同日归档。AmphionLive 把长任务 `delegate` 给宿主（含 DSH），LobsterAI 的桌面悬浮球与语音输入（ASR）是「语音 × 桌面 Agent」的另一端。
 - [[技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道]] —— **上下文压缩**：LobsterAI 的「上下文自动压缩」与 context-mode 的「工具输出沙箱 / 索引式原文 / 快照式状态」是同一问题的产品内置解 vs 插件解。
 - [[技能文档/2026-03-11-OpenClaw-ClaudeCode全栈开发完整指南]] —— **OpenClaw 生态**：LobsterAI 亮点 6 说「基于 OpenClaw 生态覆盖 5000+ 技能」、亮点 8 说「从旧版 OpenClaw 升级时自动迁移」——这篇是 OpenClaw 的早年指南，可作生态背景。
+
+- [[技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **另一个本机桌面 Agent**：OpenHuman（Rust 单进程，GPL-3.0，实测 43,267⭐，小服务器跑 500 agent 的集群底座）vs LobsterAI（网易有道，MIT，6,798⭐，桌面个人助理发行版）——定位互补、授权不同。
 
 ## 归档日志
 
