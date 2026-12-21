@@ -11,6 +11,8 @@ tags:
   - 工具调用
 source: "码哥｜码哥跳动"
 source_url: "https://mp.weixin.qq.com/s/s2fgHY8ndmgef3WljoWYpQ"
+related:
+  - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
 ---
 # 给 Claude Code 装代码图谱：工具调用降 47%、Token 降 32%，附 3 个开源工具对比
 
@@ -171,3 +173,7 @@ sense setup       # ✅ 验证：根目录出现 .mcp.json，CLAUDE.md 多了 se
 ## 归档日志
 
 - 2026-08-07 归档
+
+## 相关归档
+
+- [[技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **另一种图谱**：代码图谱把仓库结构做成可查询地图（降工具调用 / 降 Token），cn-math-taxonomy 把 K-12 知识点做成带 hard/soft 先修边的可遍历图（回溯诊断薄弱点）——同为「图优于列表」的落地，对象与用途不同。

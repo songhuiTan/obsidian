@@ -27,6 +27,7 @@ related:
   - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
   - 技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze.md
   - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
+  - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
 ---
 
 # Cognee：给 Agent 装上长期记忆的知识图谱
@@ -303,6 +304,7 @@ Cognee 的 `recall` 按问题类型自动选检索策略；现有知识库检索
 - [[技能文档/2026-12-20-ChatMemo-自动保存AI对话-让所有AI共享记忆-一泽Eze]] —— 消费级**跨 AI 记忆产品**（闭源，作者即开发者）：本地无损保存各家网页 AI / Agent 客户端的**原始对话**、经 MCP 让接入 AI 跨平台回忆，主观上反对预压缩摘要；Cognee 是开源自托管的图谱记忆平台（remember/recall/improve/forget 四操作），一个走图结构 + 摘要，一个走原文存档 + MCP。
 
 - [[技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **记忆树 vs 知识图谱**：OpenHuman 的记忆树是「≤3k token Markdown 片段 → 层级摘要树 → 本机 SQLite → Obsidian 镜像（README 未见）」，Cognee 是多存储（图/向量/关系）的通用记忆平台——两种记忆组织方式。
+- [[技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **另一个领域的知识图谱**：cn-math-taxonomy 把 K-12 知识点做成带 hard/soft 强度与中文 reason 的先修边图（实测 4,422 知识点 / 7,077 边 / 17,856 题，CC BY-NC 4.0）；Cognee 是给 Agent 用的通用记忆图谱平台（Apache-2.0）——同为知识图谱，一个服务教学诊断、一个服务 Agent 记忆。
 
 ## 归档日志
 

@@ -32,6 +32,7 @@ related:
   - 技能文档/2026-03-11-OpenClaw-ClaudeCode全栈开发完整指南.md
   - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
   - 技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md
+  - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
 ---
 
 # 推荐一个企业级 AI Agent 智能体开源项目
@@ -407,6 +408,7 @@ npm run build:skills  # 构建技能依赖（如 imap-smtp-email）
 
 - [[技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **另一个本机桌面 Agent**：OpenHuman（Rust 单进程，GPL-3.0，实测 43,267⭐，小服务器跑 500 agent 的集群底座）vs LobsterAI（网易有道，MIT，6,798⭐，桌面个人助理发行版）——定位互补、授权不同。
 - [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— **多 Agent / Bot 编排架构**：Orca 的 Bot 组织模式（Session / Bot / Bot Group）、权限三维度（Permission Approval / Decision Gate / Nested Worker Depth）可与 LobsterAI 的权限三档预设对照。
+- [[技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **同批归档的另一开源项目实测**：cn-math-taxonomy 是中文 K-12 知识图谱 + 先修边回溯诊断（实测 11,371⭐ / CC BY-NC 4.0），与 LobsterAI 同属开源项目类，可作同日归档横向参照。
 
 ## 归档日志
 

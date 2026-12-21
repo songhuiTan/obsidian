@@ -20,6 +20,8 @@ tags:
   - DAG
   - Git-Worktree
   - PM-Pod
+related:
+  - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
 ---
 
 # 从 Orca 看多智能体协作办公模式设计
@@ -383,6 +385,7 @@ Orca 将 **Task 和 Dispatch 分开管理，一个任务可以对应多次执行
 - [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— 对照本篇「执行完成 vs 质量验收 vs 目标达成」。
 - [[技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— 多 Agent 运行成本路线对照（单进程 vs worktree 隔离）。
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 多 Agent 组织视角的学术综述。
+- [[技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **图谱 / 编排的同日对照**：Orca 用 DAG + Coordinator 组织任务，cn-math-taxonomy 用 hard/soft 先修边 + reason 组织知识点——两者都是「图结构 + 沿边遍历」，一个管任务分派、一个管学习诊断。
 
 ## 归档日志
 

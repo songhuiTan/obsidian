@@ -763,3 +763,16 @@
 - **查重**：库里已有 2 篇 Orca 专篇（2026-10-22 worktree 实操 10,089 字符 / 2026-12-11 实战手册 12,195 字符），`Mailbox` / `dispatchId` / `Decision Gate` / `Nested Worker` / `v1.4` / `事件驱动` / `异步` / `Message` / `Coordinator` / `DAG` 在这两篇全 0 命中；`PM-Pod` / `PM Pod` / `诗与沅方` / `FloraCat` 全库 0 命中 → **同对象但内容为架构层增量，不合并、新增**
 - **互链**：9 篇旧文补 frontmatter `related` + `## 相关归档` 回链（10-22 Orca / 12-11 Orca 手册 / 12-16 Handoff / 10-05 DSH 苦苦菜 / 12-20 LobsterAI / 12-20 ChatMemo / 12-19 AI-Evals / 12-21 OpenHuman / 12-16 组织智能；正文一字未动，先读后改）
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **488 → 489/489**（磁盘 `find 技能文档 -name '*.md'` 重算 488 → 新增 1）；库根未新建文件；全文无占位符
+
+## 2026-12-21 归档：cn-math-taxonomy — 中小学知识图谱，先修边回溯诊断薄弱点
+
+- 新增：`技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md`（公众号（原文未标注）· 作者 **雪狼**，publish_time **2026-11-26 22:02**，归档日 2026-12-21；原文 **2,226 字符 / 约 1,223 汉字 / 1 图 / 0 代码块**；未联网抓取正文、未使用 WebFetch，仅 curl 下载原文图片直链）
+- **实测（2026-12-21，随素材提供）**：`xiaoyang111222/cn-math-taxonomy` ⭐ **11,371**（原文标题「8400 星」→ 已涨）/ fork **3,076** / issues **14** / license API NOASSERTION → README 写 **CC BY-NC 4.0** / **Python** / 建库 **2026-10-18** / 最近推送 **2026-12-21** / size **73,129** / homepage **https://math.pansgo.com/**（HTTP 200）
+- **数据实测（三份 data 逐条数）**：`topics.json` **4,422** / `dependencies.json` **7,077** / `questions.json` **17,856**，与 README 现数一致（原文 1644 / 2403 / 6723 为更早版本数字，已原样保留并紧接实测说明）；`strength` 分布 hard **3,811** / soft **3,266**；平均 **4.04 题/点**
+- **三处与原文不符**：① ⭐ 11,371（原文 8400）；② 数据实测 4,422 知识点 / 7,077 边 / 17,856 题（原文 1644/2403/6723 为旧版本）；③ 学科 **13**（原文 9，新增 思想政治 153 / 人工智能素养 36 / 编程 10）
+- **仓库已拆分**：README 写明「本仓从此只含数据与数据工具链」，网站侧测试随源码迁走（tag `pre-split-2026-11-25`）；根目录无 `index.html`，`tests/test_engine.js` 已不在，`scripts/validate.py` 与 `scripts/verify_questions.py` 仍在；`/diagnose/` `/explore/` 仅线上站点可用
+- **图片**：1 张原文直链经 `curl -A <iPhone UA> -e https://mp.weixin.qq.com/` 下载本地化至 `assets/2026-12-21-cn-math-taxonomy知识图谱/img-1.png`，实际落盘 1/1（PNG 1080×564）；图注据实描述为线上站点首页截图（图内统计 4,221/6,681/17,031/11 学科为更早快照），未编造图内内容
+- **source_fidelity**：原文开头 / 知识地图（1644/2403/6723 原样保留）/ 三类受众 / 三层数据 / 诊断与探索视图 / 打开即用（含三个校验命令）/ 边界三条 / 相关链接逐段保留；未新增原文没有的数字；「实测」与「这篇对你的价值」为归档补充/分析
+- **查重**：`cn-math-taxonomy` 0 / `Cytoscape` 0 / `K-12` 0 / `课标` 0 / `pansgo` 0；`知识图谱` 36 篇 / `先修` 3 篇不相关 → **全新主题，不合并、新增**
+- **互链**：8 篇旧文补 frontmatter `related` + `## 相关归档` 回链（12-13 Cognee / 12-19 AI-Evals / 08-07 ClaudeCode 代码图谱 / 06-30 SAG-LLM-Wiki / 12-12 AI 知识库三层架构 / 12-21 Orca / 12-21 OpenHuman / 12-20 LobsterAI；正文一字未动，先读后改）
+- **导航与计数**：`快速导航.md`「🛠️ 工具与实用技能」置顶加行；README 与快速导航计数同步 **489 → 490/490**（磁盘 `find 技能文档 -name '*.md'` 重算 489 → 新增 1 = 490）；库根未新建文件；全文无占位符

@@ -8,6 +8,7 @@ tags: [SAG, LLM Wiki, 知识库, RAG, GraphRAG, 组织记忆, 企业知识管理
 related:
   - 技能文档/2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse.md
   - 技能文档/2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校.md
+  - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
 ---
 
 # SAG+LLM WIKI：我将称之为最强知识库！
@@ -126,3 +127,4 @@ Karpathy 于 2026-04-04 发布 LLM Wiki gist。核心想法：**不要只让大�
 
 - [[2026-12-12-AI知识库三层架构-InfoFlow-知识层-ContextHub-Yanverse]]——回答"个人本地底座三层职责怎么分、怎么按阶段落地"；本篇回答"企业级检索能力如何从 RAG 进化到 GraphRAG / SAG"，二者分别对应下层本地架构与上层检索能力。
 - [[2026-12-15-Anthropic-Agent-Memory三组件与Dreaming机制-南七技校]] —— Anthropic Agent Memory 中文解读：离线 Dreaming 把日志渐进编译成 Wiki（Stainless 128 会话实验）并修补断链，也提到 Karpathy LLM Wiki 思路；本篇 SAG+LLM Wiki 讲企业知识库检索架构（SQL-RAG），一个偏检索架构、一个偏 Agent 记忆的生成与维护机制。
+- [[2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **「边怎么设计」的具体样本**：SAG / GraphRAG 讲实体扩展与多跳检索，cn-math-taxonomy 的 7,077 条先修边每条带 strength（hard / soft）和一句中文 reason，并做了传递约简避免冗余依赖——知识图谱里「边要有类型、有理由、要约简」的一手实例。

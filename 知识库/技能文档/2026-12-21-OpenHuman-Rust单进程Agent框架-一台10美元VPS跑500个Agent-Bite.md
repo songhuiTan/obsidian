@@ -31,6 +31,7 @@ related:
   - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
   - 技能文档/2026-10-22-一个任务一个worktree-Orca多Agent并行10万星.md
   - 技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md
+  - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
 ---
 
 # 连续九天登顶Github Trending，斩获4.3w Stars：把资源节省做到极致。
@@ -213,6 +214,7 @@ related:
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 多 Agent 组织：OpenHuman「一台 10 美元 VPS 跑 500 个 agent」的组织成本问题，正是 CMWE 框架讨论的企业级 Agent 组织议题。
 - [[技能文档/2026-10-22-一个任务一个worktree-Orca多Agent并行10万星]] —— 多 Agent 并行：Orca 用 git worktree 隔离多 agent，OpenHuman 用单进程内跑多 agent，两条并行路线。
 - [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— **多 Agent 并行架构层**：Orca 用 worktree 隔离 + Coordinator/Mailbox/DAG 组织团队，OpenHuman 用 Rust 单进程在成本侧做文章，两条路线可对照。
+- [[技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **同日归档的另一个开源项目实测**：cn-math-taxonomy 是中文 K-12 知识图谱数据集（实测 11,371⭐ / CC BY-NC 4.0 / 4,422 知识点 / 7,077 条先修边 / 17,856 题），与 OpenHuman 的 Agent 底座方向不同，可作同批归档横向参照。
 
 ## 归档日志
 
