@@ -11,6 +11,8 @@ tags:
   - 工作流
 source: "公众号 · AI海森"
 source_url: "https://mp.weixin.qq.com/s/qG7SYIc2IQ2UbhUub2Hwcg"
+related:
+  - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
 ---
 # 还只用 Superpowers 吗？别错过这个黑马项目！Trellis 团队级 Agent Harness 框架拆解
 
@@ -131,3 +133,7 @@ Trellis 想解决的不是"让 AI 更聪明"，而是**让 AI 记得住、守得
 
 **官方文档：** https://docs.trytrellis.app/zh/
 **GitHub：** https://github.com/mindfold-ai/Trellis
+
+## 相关归档
+
+- [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— Harness 综述长文 3.2 的 12 框架横评提到 Trellis（4.7 分 / CLI 生成器 / AGPL 传染性），可对照本篇 Trellis 拆解。

@@ -7,6 +7,7 @@ source: "https://mp.weixin.qq.com/s/jtuykooSPtcH9KLWmV96Dw"
 tags: [Harness, Agent架构, 生产级可靠性, 工程化, 状态管理, 评估, 编排]
 related:
   - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
+  - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
 ---
 
 # Harness Engineering：让 AI Agent 从 Demo 走向生产级可靠性的关键
@@ -101,3 +102,4 @@ Evaluator 不只是读代码，而是与**渲染后的真实输出**交互（点
 ## 相关归档
 
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— Harness 从 Demo 到生产可靠性的一线拆解，可对照综述 W 节「规划—工具调用—反馈」循环 + 状态转换验证、以及 Harness Engineering 视角下的业务状态管理与审计追踪。
+- [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— Harness 综述长文：Plan–Execute–Verify 控制环、「验证是栈」与 oracle adequacy，与本篇「Demo 与 product 的差距在 Harness 之中」互为印证。

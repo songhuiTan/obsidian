@@ -23,6 +23,7 @@ related:
   - 技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理.md
   - 技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
+  - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
 ---
 
 # Agent Harness 五框架横评：Claude Code / Codex / DeepSeek Harness / Pi / OpenCode
@@ -778,6 +779,7 @@ Result Verify → Observability → Session Store
 
 ---
 - [[技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路]] —— 编排层三框架（OpenAI Agents SDK / LangGraph / Google ADK）控制权交接语义对比 + 3 段代码 + 失败模式；本篇是 Harness 五框架横评，两篇层级不同可对照。
+- [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— ⭐ **同主题综述**：Harness 原理（Plan–Execute–Verify / oracle adequacy / 优化对象升级链）+ AHE 自动演化 + Eval Harness + 12 框架横评；本篇是 Claude Code / Codex / DSH / Pi / OpenCode 五框架的具体横评，互补。
 
 ## 归档日志
 

@@ -13,6 +13,7 @@ source: "DeepHub IMBA（微信公众号）"
 source_url: "https://mp.weixin.qq.com/s/zZSmkxfWYFijoGR8onbi-Q"
 related:
   - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
+  - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
 ---
 # 从零搭建 Harness Engineering 框架：Rule、Skill、Sub-Agent 等工程落地完整路径
 
@@ -149,3 +150,4 @@ GitHub: https://github.com/RyoKusnadi/crypto-snapshot-cli
 ## 相关归档
 
 - [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架横评（Claude Code / Codex / DSH / Pi / OpenCode），本篇是 Harness Engineering 从零搭建教程。
+- [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— Harness 综述长文：Harness 定义 / 三大设计模式 / 可演化组件与 AHE，可作本篇从零搭建路径的理论底座。

@@ -5,6 +5,8 @@ author: 七牛开发者
 source_url: "https://mp.weixin.qq.com/s/p0GGbPMoLAvktx0p4U2xqw"
 date: "2026-06-10"
 tags: [Claude Code, Agent Harness, 动态工作流, AI Agent, 系统设计]
+related:
+  - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
 ---
 
 # 从 Claude Code 动态工作流看 Agent Harness 设计
@@ -258,3 +260,7 @@ Claude 原文最后给了一些使用建议。
 这些设计放在 Claude Code 里，是 Dynamic Workflows；放到更大的 Agent 系统里，其实就是 Agent Harness 要解决的问题。
 
 所以，理解 Dynamic Workflows 的价值，不只是看它能不能多开几个 Agent，而是看它如何把复杂任务组织成一套更稳定的执行流程。这也是这篇文章里，Agent Harness 最值得被单独拿出来讨论的原因。
+
+## 相关归档
+
+- [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— Harness 综述长文（定义 + Plan–Execute–Verify + 12 框架横评）：本篇讲 Claude Code Dynamic Workflows 这一具体能力，那篇是学科全景，互为「具体能力 vs 理论底座」。

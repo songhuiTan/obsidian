@@ -5,6 +5,8 @@ source: "银河技术 / Ray的银河技术"
 source_url: "https://mp.weixin.qq.com/s/fG-jjoZv3gHmAAY8JkQm_g"
 date: "2026-06-16"
 tags: [AI, Agent, Harness, 工程化, 生产系统, 架构, 分布式]
+related:
+  - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
 ---
 
 # 从 REPL 到生产系统：AI Agent Harness Engineering 深度拆解与工程落地
@@ -498,3 +500,7 @@ Harness Engineering 的本质：**把"模型能力"变成"可运营能力"**。
 > ├── agent-worker           # 异步执行 worker
 > └── agent-console          # 运维与治理后台
 > ```
+
+## 相关归档
+
+- [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— ⭐ **同主题综述长文**：Harness 是模型之上的系统层（Plan–Execute–Verify / oracle adequacy / 优化对象升级链）+ AHE 可观测性驱动自动演化 + 12 框架横评，可作本篇生产级 Harness Runtime 的上游原理。

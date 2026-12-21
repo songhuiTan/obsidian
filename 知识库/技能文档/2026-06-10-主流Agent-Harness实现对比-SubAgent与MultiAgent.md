@@ -20,6 +20,7 @@ tags:
 related:
   - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
   - 技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md
+  - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
 ---
 
 # 主流Agent Harness实现对比——SubAgent与MultiAgent
@@ -124,3 +125,4 @@ related:
 
 - [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— 五框架全景横评（Claude Code / Codex / DeepSeek Harness / Pi / OpenCode）：本篇是 SubAgent 与 MultiAgent 专题，那篇是五个框架的架构横向对比，两篇互补不合并。
 - [[技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路]] —— 控制权交接语义专题深挖：Handoff 只是「返回值为接管者的工具调用」，对比 OpenAI Agents SDK / LangGraph / Google ADK 的交接语义、失败模式（Context Bleed / 跨图非事务 / 兄弟互转报错）与选型；本篇是 Harness 横评里的 4 行 SubAgent/MultiAgent 对比，两篇互补。
+- [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— Harness 综述长文：「子智能体与后台任务」设计模式 + 12 框架横评，可与本篇 SubAgent / MultiAgent 实现对比互补。
