@@ -23,6 +23,7 @@ related:
   - "[[2026-12-11-为什么Durable-Runtime正在成为Agent运行基础设施-阿里云云原生]]"
   - "[[2026-12-10-从0到1构建企业级AI-Agent-AI-Coding-Ontology-Harness-FDE全链路实战]]"
   - "[[2026-12-11-OpenUI-让AI直接生成可交互界面-2.1万Star]]"
+  - "[[2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]]"
 ---
 
 # Orca 保姆级实战手册：多 Agent 编排指令 & Bot 团队搭建指南
@@ -312,6 +313,7 @@ git add . && git commit -m "init"
 - [[2026-10-22-一个任务一个worktree-Orca多Agent并行10万星]] —— 同对象的**架构与评测视角**（10 万星、Electron/PTY/daemon 数据面与控制面、手机远端架构、作者边界判断）。本篇是**操作手册视角**（编排指令、Bot 提示词），两篇互补不重复。
 - [[2026-12-11-为什么Durable-Runtime正在成为Agent运行基础设施-阿里云云原生]] —— Orca 的 worktree 解决「并行隔离」，Durable Runtime 解决「持久执行」，两者是 Agent 运行基础设施的两块拼图
 - [[2026-12-10-从0到1构建企业级AI-Agent-AI-Coding-Ontology-Harness-FDE全链路实战]] —— Harness 工程化视角
+- [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— ⭐ **同对象的架构层拆解（FloraCat / 诗与沅方）**：五层架构、四种通信机制、四类记忆、四个工程设计；本篇是操作手册（怎么用），那篇讲「为什么这么设计」。
 
 ## 归档说明
 

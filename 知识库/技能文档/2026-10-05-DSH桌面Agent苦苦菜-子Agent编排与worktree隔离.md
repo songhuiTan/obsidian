@@ -7,6 +7,7 @@ date: "2026-10-05"
 tags: [AI, Agent, DSH, DeepSeek-Harness, 桌面端, 开源, 多智能体编排]
 related:
   - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
+  - 技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md
 ---
 
 # Corum-Harness：把 DSH 改成自己的桌面 Agent（苦苦菜开源版）
@@ -102,3 +103,4 @@ README 里 Conductor Mode 的完整设计比视频更细：指挥者是"技术�
 ## 相关归档
 
 - [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— ⭐ **另一个 DSH 桌面 Agent（开源）**：本篇是个人作品 Corum-Harness（Apache-2.0，DSH 内核发行版）；那篇是网易有道出品的 LobsterAI（MIT，实测 6,798⭐），同为 DSH 桌面发行版、独立实现，可对照「轻量单人作品 vs 大厂开源产品」的编排与权限设计。
+- [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— **worktree 隔离的另一视角**：Orca 的五层架构（设施层用 Git Worktree 隔离、编排层用 DAG、通信层用 Mailbox）可作为 Corum-Harness「子 Agent 编排 + worktree 隔离」的架构对照。

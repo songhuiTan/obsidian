@@ -7,6 +7,7 @@ date: "2026-10-22"
 tags: [Orca, worktree, 多Agent并行, CLI-Agent, Electron, PTY, daemon, 编码Agent, 开源工具]
 related:
   - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
+  - 技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md
 ---
 
 # 一个任务一个 worktree，多个 agent 同时跑 — 10 万 Star 的 Orca
@@ -235,6 +236,8 @@ relay 不要求手机和桌面互相暴露端口：两边都向 **relay cell** �
 - [[2026-12-11-Orca保姆级实战手册-多Agent编排与Bot团队-大头兵]] —— 同对象的**操作手册**（飞书文档，抖音 AI大头兵）：5 种 `/orchestration` 编排模式完整指令库 + Bot 团队搭建提示词（程序员 3 Bot / 自媒体 3 Bot）+ 新手 6 步上手清单。本篇讲「它为什么这么设计」，那篇讲「怎么用它」。
 
 - [[2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **多 Agent 并行**：Orca 用「一任务一 worktree」隔离多个 agent 进程，OpenHuman 反过来用 Rust 单进程在进程内跑多个 agent——两条并行路线。
+
+- [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— ⭐ **同对象的架构层拆解（FloraCat / 诗与沅方）**：五层架构（交互 / 编排 / 通信 / 执行 / 设施）、Mailbox 与事件驱动唤醒、四类记忆、Task 与 Dispatch 分离、权限三维度。本篇讲 worktree 实操与数据面 / 控制面，那篇补上协作层的架构全貌。
 
 ## 归档日志
 

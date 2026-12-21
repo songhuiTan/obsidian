@@ -30,6 +30,7 @@ related:
   - 技能文档/2026-06-01-NexSandglass-沙漏记忆系统-本地优先AI-Agent记忆引擎.md
   - 技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md
   - 技能文档/2026-10-22-一个任务一个worktree-Orca多Agent并行10万星.md
+  - 技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md
 ---
 
 # 连续九天登顶Github Trending，斩获4.3w Stars：把资源节省做到极致。
@@ -211,6 +212,7 @@ related:
 - [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— 公平比较：OpenHuman 官方 benchmark「同模型、同 key、同容器」跑 7 个 harness，正对齐 Evals 里「相同用例、相同 evaluators、相同模型」的原则。
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 多 Agent 组织：OpenHuman「一台 10 美元 VPS 跑 500 个 agent」的组织成本问题，正是 CMWE 框架讨论的企业级 Agent 组织议题。
 - [[技能文档/2026-10-22-一个任务一个worktree-Orca多Agent并行10万星]] —— 多 Agent 并行：Orca 用 git worktree 隔离多 agent，OpenHuman 用单进程内跑多 agent，两条并行路线。
+- [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— **多 Agent 并行架构层**：Orca 用 worktree 隔离 + Coordinator/Mailbox/DAG 组织团队，OpenHuman 用 Rust 单进程在成本侧做文章，两条路线可对照。
 
 ## 归档日志
 

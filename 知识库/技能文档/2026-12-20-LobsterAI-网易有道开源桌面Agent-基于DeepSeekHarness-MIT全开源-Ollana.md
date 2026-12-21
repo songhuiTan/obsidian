@@ -31,6 +31,7 @@ related:
   - 技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道.md
   - 技能文档/2026-03-11-OpenClaw-ClaudeCode全栈开发完整指南.md
   - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
+  - 技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md
 ---
 
 # 推荐一个企业级 AI Agent 智能体开源项目
@@ -405,6 +406,7 @@ npm run build:skills  # 构建技能依赖（如 imap-smtp-email）
 - [[技能文档/2026-03-11-OpenClaw-ClaudeCode全栈开发完整指南]] —— **OpenClaw 生态**：LobsterAI 亮点 6 说「基于 OpenClaw 生态覆盖 5000+ 技能」、亮点 8 说「从旧版 OpenClaw 升级时自动迁移」——这篇是 OpenClaw 的早年指南，可作生态背景。
 
 - [[技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite]] —— **另一个本机桌面 Agent**：OpenHuman（Rust 单进程，GPL-3.0，实测 43,267⭐，小服务器跑 500 agent 的集群底座）vs LobsterAI（网易有道，MIT，6,798⭐，桌面个人助理发行版）——定位互补、授权不同。
+- [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— **多 Agent / Bot 编排架构**：Orca 的 Bot 组织模式（Session / Bot / Bot Group）、权限三维度（Permission Approval / Decision Gate / Nested Worker Depth）可与 LobsterAI 的权限三档预设对照。
 
 ## 归档日志
 

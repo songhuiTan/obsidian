@@ -753,3 +753,13 @@
 - **查重**：`OpenHuman` 0 / `openhuman` 0 / `tinyhumans` 0 / `senamakel` 0 / `TokenJuice` 0；`记忆树` 2 篇不相关；`Composio` 2 篇不相关 → **全新主题，不合并、新增**
 - **互链**：9 篇旧文补 frontmatter `related` + `## 相关归档` 回链（12-20 LobsterAI / 12-20 AmphionLive / 12-20 ChatMemo / 10-21 context-mode / 12-19 AI-Evals / 12-13 Cognee / 06-01 NexSandglass / 12-16 组织智能 CMWE / 10-22 Orca；正文一字未动，先读后改）
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **487 → 488/488**（磁盘 `find 技能文档 -name '*.md'` 重算 487 → 新增 1）；库根未新建文件；全文无占位符
+
+## 2026-12-21 归档：从 Orca 看多智能体协作办公模式设计（五层架构、四种通信机制与四种记忆）
+
+- 新增：`技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md`（公众号「诗与沅方」· 作者 **FloraCat**，publish_time **2026-12-20 21:33**，归档日 2026-12-21；原文 **6,573 字符 / 约 3,452 汉字 / 14 图 / 0 代码块**；未联网抓取正文、未使用 WebFetch，仅 curl 下载原文图片直链）
+- **实测（2026-12-21，GitHub API，随素材提供）**：`stablyai/orca` ⭐ **198,906** / fork 12,878 / issues 15,085 / **MIT** / TypeScript / 建库 2026-03-17 / 最近推送 2026-12-21 / homepage https://orca.dev；**作者 FloraCat = GitHub `FloraCat526`**，其 Orca 插件 **PM-Pod**（`FloraCat526/PM-Pod`）实测 ⭐ **1** / fork 0 / **MIT** / HTML / 建库 **2026-12-20** / 最近推送 2026-12-20 / size 759，描述「基于 orca 的产品经理多智能体协作办公插件」，13 类场景表与 3 份常驻 Bots 模板（产品情报员/用户洞察员/版本巡检员）已核对，安装需 Orca 1.4.312+（`Settings → Plugins → Add plugin → From a Git URL`）；原文未给 Orca star 数，实测数据另起标注
+- **图片**：14 张原文直链经 curl 下载本地化至 `assets/2026-12-21-Orca多智能体协作办公设计/img-1.jpg` ~ `img-14.png`，**实际落盘 14/14**；按正文顺序插入为 `![[...]]` 引用；四类记忆（img-11/12）、消息类型（img-9）、SQLite 状态表（img-13）、演进路线（img-14）原文为截图 → **仅保留图片引用，未转述、未编造图内内容**
+- **source_fidelity**：原文导语 / 五层目录 / 产品层（四痛点 + 金句 + Session·Bot·Bot Group 三模式 + 作者使用感受 + 调研 Bot 案例 + 13 类场景 + PM-Pod）/ 架构层（五层逐层定义 + 并行竞争·集中编排·对等协作 + 集中编排 Run→Task A/B/C→DAG→Dispatch 例子）/ 通信层（Mailbox、点对点与群组寻址、结构化消息与双向反馈、事件驱动唤醒 + 分工金句）/ 记忆层（CLAUDE.md/AGENTS.md/MEMORY.md/Memory Upkeep、Bot 记忆不共享、Orca v1.4 SQLite、Session History/Resume/Handoff、私有上下文与共享状态相分离 + 金句）/ 工程层（异步调度 2/10/20min、Task 与 Dispatch 分开管理 + dispatchId、三维度权限、三层验收）/ 总结（演进路线）逐段保留；未新增原文没有的数字；「实测」与「这篇对你的价值」为归档补充/分析
+- **查重**：库里已有 2 篇 Orca 专篇（2026-10-22 worktree 实操 10,089 字符 / 2026-12-11 实战手册 12,195 字符），`Mailbox` / `dispatchId` / `Decision Gate` / `Nested Worker` / `v1.4` / `事件驱动` / `异步` / `Message` / `Coordinator` / `DAG` 在这两篇全 0 命中；`PM-Pod` / `PM Pod` / `诗与沅方` / `FloraCat` 全库 0 命中 → **同对象但内容为架构层增量，不合并、新增**
+- **互链**：9 篇旧文补 frontmatter `related` + `## 相关归档` 回链（10-22 Orca / 12-11 Orca 手册 / 12-16 Handoff / 10-05 DSH 苦苦菜 / 12-20 LobsterAI / 12-20 ChatMemo / 12-19 AI-Evals / 12-21 OpenHuman / 12-16 组织智能；正文一字未动，先读后改）
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **488 → 489/489**（磁盘 `find 技能文档 -name '*.md'` 重算 488 → 新增 1）；库根未新建文件；全文无占位符
