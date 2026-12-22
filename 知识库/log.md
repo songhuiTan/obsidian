@@ -822,3 +822,14 @@
 - **查重**：`CheckpointStore` / `mszlu521` / `gzh_example` / `羽爸爸` / `agent-checkpoint-resume` 全库 0 命中；`检查点` 23 篇 / `断点恢复` 7 篇 / `幂等` 38 篇为主题近邻但无 Go 实现专篇；唯一近邻 `2026-07-14-LangGraph讲透系列08-Checkpoint状态如何持久化与恢复.md`（LangGraph 侧）→ 保留并互链消歧；**新增篇，不合并**。
 - **互链**：10 篇旧文补 frontmatter `related` + `## 相关归档` 回链（07-14 LangGraph Checkpoint / 07-07 生产级面试 18 问 / 06-24 三大框架源码拆解 / 12-21 AgentHarness / 12-19 AI-Evals / 12-21 Orca / 12-16 How-Agentic / 12-21 OpenHuman / 12-15 五框架横评 / 12-14 PR 超时重试；正文一字未动，先读后改）。
 - **导航与计数**：快速导航「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **493 → 494/494**（磁盘 `find 技能文档 -name '*.md'` 重算 493 → 新增 1 = 494）；两处「最后更新」2026-12-22；库根未新建文件；全文无占位符。
+
+## 2026-12-22 新增归档：aide — 自托管 AI 编程工作台（一个运维 · Go/MIT · 提案审批 + SSH 项目）
+
+- **新增**：`技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维.md`；原文《开源免费！把 AI 编程工作台搬进自己服务器，代码不出内网、SSH 项目直接连，用 Cursor 怕源码外泄的日子到头了……》，作者 **一个运维**，公众号「一个运维」，publish_time **2026-12-22 18:00**，原文 2,443 字符 / 1,718 汉字 / 2 图 / 0 代码块；**未联网抓取正文、未使用 WebFetch**（素材由协调者提供，仅 curl 下载 2 张原文图片直链）。
+- **仓库溯源**：**原文未给仓库链接**（文末写「关注公众号，后台私信关键词 地址」）→ `gh search repos aide` 找不到 → 按原文特征词（`AIDE_LOCAL_ROOT` / `localhost:8097` / 星图 + TF-IDF）搜网 → 命中 `skyelan1999/aide` → 逐条比对 README 核实。
+- **实测（2026-12-22）**：`skyelan1999/aide` ⭐ **610**（原文「Star 不到 600」）/ fork **3** / issues **3** / **MIT** / **Go** / 建库 **2026-09-23** / 推送 **2026-12-22** / size 250,977 / homepage https://skyelan1999.github.io/aide/。原文机制词逐条命中：localhost:8097 / AIDE_LOCAL_ROOT / 星图 / TF-IDF / 1X～10X / 提案 / SSH·SFTP；README 第 21 行「面向可信单用户环境」「模型的回答与真正的文件写入、命令退出状态分别记录」，第 87 行「Node 插件运行可信代码，插件协议和工具开关不构成恶意代码隔离沙箱」；技术白皮书 / 用户指南 / HANDOVER / docs/README 全在。**原文未提的实测补充**：**只有 1 个贡献者 skyelan1999（2,397 commits，bus factor = 1）/ fork 3**；**只有 RC 预发布版**（v0.1.19.0-RC6 2026-11-29 / v0.1.19.0-RC2 / v0.1.18.0-RC3），无稳定版；仓库 9,865 文件（docs/ 2,396，其中 reviews 1,204 / tasks 917 / proposals 9）；Node.js 24 非宿主必装（用 Docker 里的 Node 24 镜像）；README 提醒「并发倍率不是等比例提速承诺；模型审查不是测试通过」。
+- **图片**：2 张直链经 `curl -A <iPhone UA> -e https://mp.weixin.qq.com/` 落盘 `assets/2026-12-22-aide自托管AI编程工作台/img-1.jpg`、`img-2.jpg`（**2/2**，JPEG 1080×608，下载 .png 后缀已改名 .jpg）；图注照原文，图内可见文字按图面抄录，未编造。
+- **source_fidelity**：开头四连问 / 一句话定义 / 7 条能力 / 4 类人 / 写在最后 4 条 / 总结句 / 最后说两句三条警示 / 结尾互动逐段保留；「Star 不到 600」原样并紧接实测 610；「语音助理」未核实按原文保留不扩写；未新增原文没有的数字。
+- **查重**：`skyelan1999` 0 / `aide` 0 / `AI+IDE` 0 / `星图检索` 0 / `AIDE_LOCAL_ROOT` 0 / `自托管 AI 工作台` 0；`自托管` 5 篇均非同对象 → **新增篇，不合并**。
+- **互链**：8 篇旧文补 frontmatter `related` + `## 相关归档` 回链（12-22 agentic-awesome-skills / 12-22 gemini-skills / 12-20 LobsterAI / 12-21 Orca / 12-21 AgentHarness / 12-19 AI-Evals / 12-22 检查点 Go 实现 / 06-25 Sim 自托管；正文一字未动，先读后改）。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；`README.md` 与 `快速导航.md` 计数同步 **494 → 495/495**（磁盘 `find 技能文档 -name '*.md'` 重算 494 + 新增 1 = 495）；两处「最后更新」2026-12-22；库根未新建文件；全文无占位符。

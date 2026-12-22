@@ -16,6 +16,8 @@ tags:
   - 知识库
   - 工作流
 source_url: "https://mp.weixin.qq.com/s/tzXWy0vn0IR_P1GrxWEnFw"
+related:
+  - 技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维.md
 ---
 
 # 手把手教你自托管一个 Agent 工作台：用 Sim 跑起你的知识库和工作流
@@ -138,3 +140,9 @@ docker system prune -a   # 清理镜像和容器
 | Open WebUI | 侧重模型聊天和简单 RAG |
 | Dify | 偏向低代码 Agent 开发平台 |
 | n8n | 偏向工作流自动化，弱 AI Agent |
+
+---
+
+## 相关归档
+
+- [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— 同路线对照：同是「自托管 Agent 工作台 + Docker Compose + 本地模型」，aide 多了 SSH/SFTP 项目与提案审批（归档日实测 ⭐ 610 / MIT / Go / 单贡献者 bus factor = 1 / 只有 RC 预发布版）。

@@ -20,6 +20,7 @@ tags:
   - Codex
   - Cursor
 related:
+  - 技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道.md
@@ -369,6 +370,7 @@ migration.md 里那条实测原话，值得单独抄进派活桥：
 - [[技能文档/2026-11-30-腾讯teamai-cli-用Git统一分发全组AI技能与规则]] —— 分发路线：teamai-cli 走 Git 统一分发，gemini-skills 走多宿主 plugin 配置，两条都在解决「同一份规范写两遍」。
 - [[技能文档/2026-05-25-Harness-Engineering-从零搭建-Rule-Skill-Sub-Agent完整路径]] —— Skills 在 Harness 中的位置；本篇是「Rule/Skill 层」的厂商级样板。
 - [[技能文档/2026-07-02-Skill Quality Gate体系-别让不稳定的AI能力进入团队复用]] —— 质量门禁：本篇的「非 SLA / 迭代极快 / 建议锁版本」正是 gate 要拦的那类风险。
+- [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— ⭐ **先确认范围第 3 次**：aide 同日归档的「文件改动先出提案，你审批后才执行」与本篇 `Confirm the Migration Scope`（先扫描 → 列清单 → 人确认 → 才动文件）同构，三天内三处同一条思想。
 
 ---
 

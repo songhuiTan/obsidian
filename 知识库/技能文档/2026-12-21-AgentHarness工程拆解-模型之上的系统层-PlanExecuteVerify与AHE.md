@@ -18,6 +18,7 @@ tags:
   - Codex
   - AGENTS.md
 related:
+  - 技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维.md
   - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
   - 技能文档/2026-06-16-Agent-Harness-Engineering生产级拆解.md
   - 技能文档/2026-05-25-Harness-Engineering-从零搭建-Rule-Skill-Sub-Agent完整路径.md
@@ -355,6 +356,7 @@ Lilian Weng《Harness Engineering for Self-Improvement》（Lil'Log, 2026-07）�
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **oracle adequacy 同构 · agent-skills 实测**：AAS 的免责声明「Structural and identity validity does not certify semantic fit…operational safety」与本篇「结构/身份合法 ≠ 语义可用」同一思想；AAS Core 的 plan 预览 / journal / recovery-plan 对应本篇 Plan–Execute–Verify。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— ⭐ **被谷歌官方技能库实证**：「AGENTS.md 当目录不当百科 / 上下文是稀缺资源」有量化证据——硬规则前置 + 渐进披露把同一批 117 项编码任务通过率从 28.2% 抬到 96.6%；`Confirm the Migration Scope` 即 Plan–Execute–Verify 的「先出 plan 才许改」。
 - [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— ⭐ **Plan–Execute–Verify 控制环**：本篇「每步完成即 Save 检查点」可挂在 Verify 之后，作为 AHE 控制环的状态落盘做法。
+- [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— ⭐ **Plan–Execute–Verify 的落地样板**：aide 的「提案—审批—执行」把 Plan→审批闸→Execute 做成可运行的工作台，并用「模型回答与文件写入、命令退出状态分别记录」落实 Verify。
 
 ## 归档日志
 

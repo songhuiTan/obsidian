@@ -20,6 +20,7 @@ tags:
   - MCP
   - 开源项目
 related:
+  - 技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维.md
   - 技能文档/2026-10-05-DSH桌面Agent苦苦菜-子Agent编排与worktree隔离.md
   - 技能文档/2026-09-16-MOVO-基于DeepSeek-Harness的企业Agent平台.md
   - 技能文档/2026-11-25-DS-Bot-dsh多Bot团队插件-Chief与群聊协作.md
@@ -416,6 +417,7 @@ npm run build:skills  # 构建技能依赖（如 imap-smtp-email）
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— **AGENTS.md 主题**：那篇 2.3「约 100 行的 AGENTS.md 只做地图、真正的知识库放结构化 docs/」，可与 LobsterAI 的 Agent 规范文档对照。
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **技能体量对照**：LobsterAI 自带 15 个 skills，AAS 是 3,899 条去重可安装目录（10,606 个 SKILL.md），并带 risk 分级（critical 2,088）与 license 分布实测。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 体量三方对照：LobsterAI 自带 15 个 skills / 谷歌官方 6 个技能包（实测）/ AAS 3,899 条去重目录。
+- [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— ⭐ **权限粒度对照**：LobsterAI 的 DSH 三档权限预设（read-only / workspace-write / 完全访问）vs aide 的「按引用文件设 可见 / 只读 / 可写」；两者都把「可信单用户环境」当假设，aide 另外明确写了「插件协议不构成恶意代码隔离沙箱」。
 
 ## 归档日志
 
