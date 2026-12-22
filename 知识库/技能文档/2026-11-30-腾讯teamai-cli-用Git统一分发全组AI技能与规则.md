@@ -5,6 +5,8 @@ source: "芋道源码"
 source_url: "https://mp.weixin.qq.com/s/AYN-Erx47KdIlTb2e8rEcQ"
 date: "2026-11-30"
 tags: [AI, Agent, 腾讯, Harness, Skill管理, 团队协作, MCP, TypeScript]
+related:
+  - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
 ---
 
 > 把技能和规则放进仓库，让全组同步使用。
@@ -189,3 +191,7 @@ teamai source add https://github.com/other-team/teamai-public.git --name other-t
 ## 归档日志
 
 - 2026-11-30 归档（浏览器直取 `#js_content` 正文 + `gh api` 核实仓库数据；16 张内嵌图下载后视觉筛查，保留 9 张正文配图，删除 7 张芋道源码知识星球与若依项目推广图。文章发布日期取自页面 `#publish_time`：2026-11-30 09:30）
+
+## 相关归档
+
+- [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— 另一条技能分发路线：AAS 走 GitHub release checkout 的本地目录 + CLI/MCP，teamai-cli 走纯 Git 同步；AAS 额外带 `risk` 分级与 license 分层实测。

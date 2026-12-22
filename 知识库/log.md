@@ -794,3 +794,12 @@
 - **图片**：6 张直链经 `curl -A <iPhone UA> -e https://mp.weixin.qq.com/` 下载本地化至 `assets/2026-12-15-Agent-Harness五框架横评/img-4.png` ~ `img-9.png`（同目录，已有 img-1~img-3）
 - **回链**：`## 相关归档` 补 8 篇新回链（06-16 生产级拆解 / 07-03 Demo 到生产 / 07-07 Trellis / 12-21 Orca / 12-20 LobsterAI / 12-19 AI-Evals / 10-21 context-mode / 11-03 PluginRSI；其余 3 篇 ⭐ 回链旧篇已有）
 - **导航与计数**：非新建，README 与快速导航保持 **491/491**；快速导航旧篇行末加「2026-12-22 增补」标注（未新开行）；两处「最后更新」→ 2026-12-22；归档日志追加 2 条；库根未新建文件。
+
+## 2026-12-22 新增归档：agentic-awesome-skills（3,899 份可安装 Agent 技能库 · AAS Core + 风险分级）
+
+- **新增**：`技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md`；原文《agentic-awesome-skills 这里有所有的agent需要的skill技能》，作者老悠，公众号「开源github甄选」，publish_time 2026-12-22 07:03，原文 2,018 字符 / 1,100 汉字 / 7 图 / 0 代码块；未联网抓取正文、未使用 WebFetch（素材由协调者提供，仅 curl 下载 7 张图片直链）。
+- **实测**：`sickn33/agentic-awesome-skills` ⭐ **53,775** / fork 7,732 / issues 10 / **MIT + CC BY 4.0 双协议** / Python / 建库 2026-01-14 / 推送 2026-12-22 / homepage https://aaskills.tech/ / X @AASkills_；`data/catalog.json` **total 3,899**（原文 3,873，小幅上涨；len(skills) 3,899，generatedAt 2026-12-21T16:55:45Z）；**3,899 条 catalog vs 10,606 个 SKILL.md**（plugins/ 30,280 文件含大量嵌套自带 skills，catalog 为去重后可安装目录）；**risk critical 2,088（53.6%，`state-changing or deployment-impacting`）/ safe 1,544（39.6%）/ offensive 151 / none 98 / unknown 18**；license：MIT 2,518 / CC-BY-4.0 815 / Apache-2.0 411 / **AGPL-3.0 35** / MIT-0 30 / NOASSERTION 24 / CC-BY-SA-4.0 18 / LicenseRef-Treg 7；`schemas/aas-v1/` 8 个 JSON Schema。以上在正文均标「归档日另一核实」，原文「3,873」原样保留。
+- **图片**：7 张直链经 `curl -A <iPhone UA> -e https://mp.weixin.qq.com/` 落盘 `assets/2026-12-22-agentic-awesome-skills技能库/img-1.png` ~ `img-7.png`（7/7，均 1080 宽），正文按原文顺序插入，图注据图内容。
+- **查重**：`agentic-awesome-skills` / `sickn33` / `AAS Core` / `awesome-skills` 全库 0 命中；`Antigravity` 16 篇均指 Google Antigravity（IDE/平台），非同对象 → 正文加消歧；新增篇。
+- **互链**：9 篇旧文补 `related` + `## 相关归档` 回链（12-21 Agent Harness / 12-15 五框架横评 / 11-03 PluginRSI / 12-20 LobsterAI / 12-21 Orca / 10-21 context-mode / 05-25 从零搭建 / 07-02 Skill Quality Gate / 11-30 teamai-cli）。
+- **导航与计数**：快速导航「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **491 → 492/492**；库根未新建文件。

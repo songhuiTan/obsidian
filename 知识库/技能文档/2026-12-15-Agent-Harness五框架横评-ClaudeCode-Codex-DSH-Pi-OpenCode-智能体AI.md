@@ -28,6 +28,7 @@ related:
   - 技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md
   - 技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
+  - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
 ---
 
 # Agent Harness 五框架横评：Claude Code / Codex / DeepSeek Harness / Pi / OpenCode
@@ -1138,6 +1139,7 @@ Context 获取当前任务所需信息；Reason 分析问题、判断下一步�
 - [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— Evaluation 全流程；对应增补版 Evaluation & Observability（三问 + 五项指标）与「外部系统证明任务完成」。
 - [[技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道]] —— 上下文管理三层管道；对应增补版 Context Engine（按任务动态构建上下文）。
 - [[技能文档/2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化]] —— Skill 自进化（Plugin RSI）；对应增补版 Hermes 的「执行任务 → 积累经验 → 提炼方法 → 创建 Skill」循环与「自动创建 Skill ≠ 可靠自我学习」提醒。
+- [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **宿主横评的配套技能库实测**：AAS（实测 53,775⭐ / MIT + CC BY 4.0 双协议 / catalog 3,899 条）覆盖 Claude Code / Codex / Gemini CLI / OpenCode 等宿主，可对照本篇五框架与增补版的宿主表。
 
 ## 归档日志
 

@@ -11,6 +11,8 @@ tags:
   - 可观测
 source: "公众号 · 质量引擎"
 source_url: "https://mp.weixin.qq.com/s/PzDTOIup8T0ufhA5Jze5dA"
+related:
+  - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
 ---
 # Skill Quality Gate 体系：别让不稳定的 AI 能力进入团队复用
 
@@ -147,3 +149,7 @@ Skill 变更后必答三个问题：
 3. 它的输出能不能回归？
 4. 它的行为有没有边界？
 5. 它的错误会不会被规模化放大？
+
+## 相关归档
+
+- [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— 质量门禁的另一种做法：AAS catalog 每条带 `risk` 字段（critical / safe / offensive / none / unknown），`unknown` 需 maintainer triage，高风险经 security:docs 扫描；安装器支持 `--risk` / `--category` / `--tags` 过滤。

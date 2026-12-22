@@ -32,6 +32,7 @@ related:
   - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
   - 技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道.md
   - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
+  - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
 ---
 
 # Agent Harness 工程拆解：为什么说 Agent = Model + Harness
@@ -348,6 +349,7 @@ Lilian Weng《Harness Engineering for Self-Improvement》（Lil'Log, 2026-07）�
 - [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **AGENTS.md 主题**：本篇 2.3「AGENTS.md 当目录，不当百科 / 约 100 行只做地图」可与 LobsterAI 的 Agent 规范文档对照。
 - [[技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道]] —— **上下文主题**：context-mode 的 MCP + hooks 三层管道对应本篇「上下文是稀缺资源」与「上下文注入与压缩」。
 - [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] —— **验收主题**：回放门禁 / 独立校验器 / 具名批准对应本篇「工具调用要可录制回放」「trace 完整性」。
+- [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **oracle adequacy 同构 · agent-skills 实测**：AAS 的免责声明「Structural and identity validity does not certify semantic fit…operational safety」与本篇「结构/身份合法 ≠ 语义可用」同一思想；AAS Core 的 plan 预览 / journal / recovery-plan 对应本篇 Plan–Execute–Verify。
 
 ## 归档日志
 

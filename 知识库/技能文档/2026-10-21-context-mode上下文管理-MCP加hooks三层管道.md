@@ -13,6 +13,7 @@ related:
   - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
   - 技能文档/2026-12-21-OpenHuman-Rust单进程Agent框架-一台10美元VPS跑500个Agent-Bite.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
+  - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
 ---
 
 # context-mode：把工具输出挡在上下文之外
@@ -324,3 +325,4 @@ topics：antigravity, claude, claude-code, claude-code-hooks, claude-code-plugin
 
 - [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **上下文压缩的产品内置解 vs 插件解**：LobsterAI（网易有道，MIT，实测 6,798⭐）的 Cowork 会话内置「上下文自动压缩」与「会话分叉」，与 context-mode 的三层管道（工具输出沙箱 / 索引式原文 / 快照式状态）是同一问题的两种解法。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— **上下文主题**：那篇「上下文是稀缺资源」「上下文注入与压缩」与 context-mode 的三层管道互为印证。
+- [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **MCP 接入参考**：AAS Core 同时提供 CLI 与 MCP 两种接入方式，规则是「选技能 → 记录校验 → 计划预览 → 确认安装」。

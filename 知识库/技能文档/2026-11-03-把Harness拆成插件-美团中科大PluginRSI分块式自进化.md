@@ -8,6 +8,7 @@ tags: [Harness自进化, 插件化, RSI, SWE-bench, Agent架构, 美团, 中科�
 related:
   - "[[2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰]]"
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
+  - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
 ---
 
 # 把 Harness 拆成插件，美团×中科大 PluginRSI 实现 Agent 分块式自进化
@@ -181,4 +182,5 @@ Hermes 的 skill 体系已经是插件化架构（每个 skill 独立、有标�
 ## 相关归档
 
 - [[2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰]]：Agnes Harness 的产品化 RSI——回溯事件账本、验证后沉淀 Skills/Playbook。与本篇 PluginRSI「把改动做成可验证插件」是同一机制（RSI）的两种实现，可对照阅读。
+- [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— 技能/插件的组织形态对照：AAS `plugins/` 30,280 文件含大量嵌套自带 skills，catalog 去重后 3,899 条，每条带 `risk` 字段。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— Harness 自进化另一路线：AHE 用可观测性驱动自动演化 harness（Terminal-Bench 2 上 69.7% → 77.0%），与本篇 PluginRSI 插件式 RSI 可对照。

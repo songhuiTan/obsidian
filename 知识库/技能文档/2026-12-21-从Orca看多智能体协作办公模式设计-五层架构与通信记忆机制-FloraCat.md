@@ -23,6 +23,7 @@ tags:
 related:
   - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
+  - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
 ---
 
 # 从 Orca 看多智能体协作办公模式设计
@@ -388,6 +389,7 @@ Orca 将 **Task 和 Dispatch 分开管理，一个任务可以对应多次执行
 - [[技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里]] —— 多 Agent 组织视角的学术综述。
 - [[技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **图谱 / 编排的同日对照**：Orca 用 DAG + Coordinator 组织任务，cn-math-taxonomy 用 hard/soft 先修边 + reason 组织知识点——两者都是「图结构 + 沿边遍历」，一个管任务分派、一个管学习诊断。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— **Dispatch / 验收视角**：Orca 的「执行完成 / 质量验收 / 目标达成」对应那篇「评测要能归因」。
+- [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **决策 / 验收链对照**：AAS「agent 选确切技能 ID → Core 记录校验 → 本地 plan 预览 → 确认后独立安装」与 Orca 的 Decision Gate / 三层判断同属「执行前留确认点」。
 
 ## 归档日志
 
