@@ -30,6 +30,8 @@ related:
   - 技能文档/2026-05-25-Harness-Engineering-从零搭建-Rule-Skill-Sub-Agent完整路径.md
   - 技能文档/2026-07-02-Skill Quality Gate体系-别让不稳定的AI能力进入团队复用.md
   - 技能文档/2026-11-30-腾讯teamai-cli-用Git统一分发全组AI技能与规则.md
+  - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+
 ---
 
 # agentic-awesome-skills — 3,899 份可安装 Agent 技能库（AAS Core + 风险分级）
@@ -293,6 +295,7 @@ README / getting-started 原话（归档日实测，可引）：
 - [[技能文档/2026-05-25-Harness-Engineering-从零搭建-Rule-Skill-Sub-Agent完整路径]] —— Skills 在 Harness 中的位置；AAS 是「技能库 + 发现/选择/预览层」的规模化样本。
 - [[技能文档/2026-07-02-Skill Quality Gate体系-别让不稳定的AI能力进入团队复用]] —— 质量门禁主题；AAS 的 `risk` 字段 + `unknown` 需 maintainer triage + security:docs 扫描是同一问题的另一种答案。
 - [[技能文档/2026-11-30-腾讯teamai-cli-用Git统一分发全组AI技能与规则]] —— 团队分发技能主题；AAS 走「release checkout + 本地目录」，teamai-cli 走 Git 统一分发，可对照两条分发路线。
+- [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— ⭐ **同主题另一半**：社区侧 3,899 份可安装技能库 vs 谷歌官方 6 个技能包。三处直接对上：AAS「安装前先预览计划」= gemini-skills `migration.md` 的 `Confirm the Migration Scope`（同一条思想两天内第二次出现）；AAS `plugins/` 多宿主配置 = 官方仓库 6 个 plugin 配置文件；AAS `risk` 分级 vs 官方「非 SLA / 建议锁版本」。
 
 ---
 

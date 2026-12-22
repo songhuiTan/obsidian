@@ -7,6 +7,8 @@ date: "2026-11-30"
 tags: [AI, Agent, 腾讯, Harness, Skill管理, 团队协作, MCP, TypeScript]
 related:
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
+  - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+
 ---
 
 > 把技能和规则放进仓库，让全组同步使用。
@@ -195,3 +197,4 @@ teamai source add https://github.com/other-team/teamai-public.git --name other-t
 ## 相关归档
 
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— 另一条技能分发路线：AAS 走 GitHub release checkout 的本地目录 + CLI/MCP，teamai-cli 走纯 Git 同步；AAS 额外带 `risk` 分级与 license 分层实测。
+- [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 分发路线互补：teamai-cli 走 Git 统一分发，gemini-skills 走「一份规范 + 多宿主 plugin 薄壳」，两者都在解决「同一份技能规范被写两遍」。

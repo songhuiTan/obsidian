@@ -35,6 +35,8 @@ related:
   - 技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
+  - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+
 ---
 
 # 推荐一个企业级 AI Agent 智能体开源项目
@@ -413,6 +415,7 @@ npm run build:skills  # 构建技能依赖（如 imap-smtp-email）
 - [[技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼]] —— **同批归档的另一开源项目实测**：cn-math-taxonomy 是中文 K-12 知识图谱 + 先修边回溯诊断（实测 11,371⭐ / CC BY-NC 4.0），与 LobsterAI 同属开源项目类，可作同日归档横向参照。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— **AGENTS.md 主题**：那篇 2.3「约 100 行的 AGENTS.md 只做地图、真正的知识库放结构化 docs/」，可与 LobsterAI 的 Agent 规范文档对照。
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **技能体量对照**：LobsterAI 自带 15 个 skills，AAS 是 3,899 条去重可安装目录（10,606 个 SKILL.md），并带 risk 分级（critical 2,088）与 license 分布实测。
+- [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 体量三方对照：LobsterAI 自带 15 个 skills / 谷歌官方 6 个技能包（实测）/ AAS 3,899 条去重目录。
 
 ## 归档日志
 

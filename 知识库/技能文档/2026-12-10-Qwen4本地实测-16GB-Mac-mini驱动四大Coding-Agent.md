@@ -24,6 +24,8 @@ related:
   - "[[2026-12-10-OpenCode-232kstar开源编码Agent-共享后台Server与build-plan双Agent]]"
   - "[[2026-09-08-阿里发布全新Qoder爽用Qwen3.8-Max]]"
   - "[[2026-10-06-Strata一张游戏显卡跑1250亿参数大模型]]"
+  - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+
 ---
 
 # Qwen4 本地实测：16 GB Mac mini 驱动四大 Coding Agent，24 次高难任务全部通过
@@ -524,6 +526,7 @@ AI 使用披露：本文中的每项测试都在我自己的 Mac mini 和 MacBoo
 - [[2026-12-10-OpenCode-232kstar开源编码Agent-共享后台Server与build-plan双Agent]] —— 本文四个被测 Agent 之一
 - [[2026-09-08-阿里发布全新Qoder爽用Qwen3.8-Max]] —— 同厂的 Qwen 系列与 Qoder 落地形态
 - [[2026-10-06-Strata一张游戏显卡跑1250亿参数大模型]] —— 另一条"小硬件跑大模型"的路线对照
+- [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 同一批 Coding Agent 宿主的另一侧：那篇解决「宿主跑什么模型」，gemini-skills 解决「宿主该装什么技能」。
 
 ## 归档说明
 
