@@ -27,6 +27,7 @@ related:
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
   - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
+  - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
 
 ---
 
@@ -397,6 +398,9 @@ Orca 将 **Task 和 Dispatch 分开管理，一个任务可以对应多次执行
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 决策 / 验收点视角：gemini-skills 的 `migration.md` 要求「先扫描旧引用分布 → 列清单 → 人确认范围 → 才动文件」，是一条带验收点的决策链。
 - [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— ⭐ **Task/Dispatch 分离 + dispatchId + 会话恢复**：与本篇按 taskID 隔离检查点的断点恢复同一思路。
 - [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— ⭐ **隔离 + 汇入同构**：aide 的「私有执行环境异步协同 → 候选汇入主项目仍要版本校验和审批」与本篇的 worktree 隔离 + 候选汇入是同一设计。
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **执行账本 ↔ 记忆/编排层**：AGH 的 RSI「回顾执行记录 → 沉淀 Skill / Playbook」与执行账本、Trace view（model calls / tools / approvals），对应 Orca 的记忆与编排层。
+
+---
 
 ## 归档日志
 

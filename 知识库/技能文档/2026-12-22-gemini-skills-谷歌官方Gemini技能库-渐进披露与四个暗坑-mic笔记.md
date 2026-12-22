@@ -29,6 +29,7 @@ related:
   - 技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat.md
   - 技能文档/2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化.md
   - 技能文档/2026-12-10-Qwen4本地实测-16GB-Mac-mini驱动四大Coding-Agent.md
+  - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
 ---
 
 # gemini-skills — 谷歌官方 Gemini 技能库（渐进披露 + 四个暗坑）
@@ -371,6 +372,9 @@ migration.md 里那条实测原话，值得单独抄进派活桥：
 - [[技能文档/2026-05-25-Harness-Engineering-从零搭建-Rule-Skill-Sub-Agent完整路径]] —— Skills 在 Harness 中的位置；本篇是「Rule/Skill 层」的厂商级样板。
 - [[技能文档/2026-07-02-Skill Quality Gate体系-别让不稳定的AI能力进入团队复用]] —— 质量门禁：本篇的「非 SLA / 迭代极快 / 建议锁版本」正是 gate 要拦的那类风险。
 - [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— ⭐ **先确认范围第 3 次**：aide 同日归档的「文件改动先出提案，你审批后才执行」与本篇 `Confirm the Migration Scope`（先扫描 → 列清单 → 人确认 → 才动文件）同构，三天内三处同一条思想。
+
+---
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **官方免责声明同批**：AGH 四条否定句（Not hosted service / Not a sandbox / Not a certified device driver / Not finished）+ 0 release / 0 tag，与 gemini-skills 的三条边界 + 不发 release 同属 2026-12-22 这批「官方自写边界」样本。
 
 ---
 

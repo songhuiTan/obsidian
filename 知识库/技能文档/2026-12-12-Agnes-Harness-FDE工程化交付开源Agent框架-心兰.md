@@ -19,6 +19,7 @@ related:
   - "[[2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化]]"
   - "[[2026-11-29-程序员转FDE作战手册-从做完需求到对结果负责]]"
   - "[[2026-10-22-Raven一个入口管所有Agent-HarnessOfHarnesses]]"
+  - "[[2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]]"
 ---
 
 # Agnes 推出开源 Agent 神器 Agnes Harness：专为 FDE 工程化交付而生
@@ -396,6 +397,9 @@ https://github.com/AgnesAI-Labs/Agnes-Sys1-1.0-Technical-Report
 - [[技能文档/2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化]]：同样讲 RSI 自进化。那篇是美团×中科大的 PluginRSI，把 Harness 改动沉淀成可替换、可验证的插件；本篇是 Agnes 的产品化 RSI，从事件账本回溯问题、沉淀 Skills 与版本化 Playbook，可对比两种实现路径。
 - [[技能文档/2026-11-29-程序员转FDE作战手册-从做完需求到对结果负责]]：同是 FDE 视角。那篇讲人怎么转型、怎么用评估集与影子运行判断放权；本篇给的是 FDE 现场交付的工具底座（Harness + 双系统决策 + 插件化复用）。
 - [[技能文档/2026-10-22-Raven一个入口管所有Agent-HarnessOfHarnesses]]：同为 Harness 层框架。Raven 是「Harness 的 Harness」，调度 Claude Code、Codex、Hermes 等现有 Agent；Agnes Harness 是面向 FDE 的单体运行与扩展底座，重点在双系统决策与物理设备连接。
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— ⭐ **同项目新篇（消歧，不合并）**：洋哥 12-09 的百货店三轮独立实测（漏水实验 7.6→0.53 秒约 14 倍 / 排班 600 人与 800 人 / RSI 复盘成 Skill / 换客户复用插件），与本篇总览互补；并带归档日实测：⭐ 4,969 / Apache-2.0 / TypeScript / 4 贡献者 / 无 release、无 tag，README 四条否定句（Not a sandbox for arbitrary plugin code / Not a certified device driver / Not finished / Not a hosted service）。
+
+---
 
 ## 归档日志
 

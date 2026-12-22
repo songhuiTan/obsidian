@@ -34,6 +34,7 @@ related:
   - 技能文档/2026-12-20-企业知识库RAG交付实录-从文档清洗到答得准-12000份文档到91分-创社元AI.md
   - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
+  - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
 ---
 
 ![[assets/2026-12-16-FDE-WorkBuddy企业级Agent/img-1.png]]
@@ -978,6 +979,9 @@ Docker 方式：`docker build -t fde-agent-kit .` 然后 `docker run --rm -v "$P
 - [[技能文档/2026-12-20-企业知识库RAG交付实录-从文档清洗到答得准-12000份文档到91分-创社元AI]] —— **同一作者（创社元AI）的交付实录系列**：本篇讲 FDE 交付一个可验收 Agent 项目（12 条回放门禁 / 独立校验 / 具名批准），那篇是 12 周知识库 RAG 交付实录（12,000→4,300 份文档、58→91 分、270 人日）；两篇都落在「可验收 = 可重复执行的检查」，且那篇结尾预告下一篇实录《Agent 项目里最贵的不是 token》。
 - [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **同属 DSH 系桌面 Agent**：那篇是网易有道开源的 LobsterAI（基于 DeepSeek Harness，MIT，实测 6,798⭐），本篇的 WorkBuddy 开发案例可与其权限预设（read-only / workspace-write / 完全访问）+ 交互审批、定时任务等能力对照。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— **验收主题**：那篇「工具调用要可录制回放」「trace 完整性：评审者能否不问 agent 就重建轨迹」对应本篇回放门禁 / 独立校验 / 具名批准。
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **FDE 交付**：AGH 交付三种方式（原生工作台 / 定制业务面板 / 独立企业应用）与共同交付内容（模型配置 / 业务规则 / 数据接入 / 权限管理 / 部署维护），可与本篇可验收工程方法论并排读。
+
+---
 
 ## 归档日志
 

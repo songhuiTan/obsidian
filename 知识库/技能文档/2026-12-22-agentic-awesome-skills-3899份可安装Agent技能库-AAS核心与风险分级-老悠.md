@@ -32,6 +32,7 @@ related:
   - 技能文档/2026-07-02-Skill Quality Gate体系-别让不稳定的AI能力进入团队复用.md
   - 技能文档/2026-11-30-腾讯teamai-cli-用Git统一分发全组AI技能与规则.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+  - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
 
 ---
 
@@ -298,6 +299,9 @@ README / getting-started 原话（归档日实测，可引）：
 - [[技能文档/2026-11-30-腾讯teamai-cli-用Git统一分发全组AI技能与规则]] —— 团队分发技能主题；AAS 走「release checkout + 本地目录」，teamai-cli 走 Git 统一分发，可对照两条分发路线。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— ⭐ **同主题另一半**：社区侧 3,899 份可安装技能库 vs 谷歌官方 6 个技能包。三处直接对上：AAS「安装前先预览计划」= gemini-skills `migration.md` 的 `Confirm the Migration Scope`（同一条思想两天内第二次出现）；AAS `plugins/` 多宿主配置 = 官方仓库 6 个 plugin 配置文件；AAS `risk` 分级 vs 官方「非 SLA / 建议锁版本」。
 - [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— ⭐ **提案/预览第 2 次**：aide 的「文件改动先出提案，审批后才执行」与 AAS Core 的「本地 plan 预览 → 确认后独立安装」同一条思想；aide 的「可信单用户 + 插件不是沙箱」也对应 AAS 的 `risk` 分级。
+
+---
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **插件 / 风险边界**：AGH 插件是 trusted in-process code、Skill/插件先草稿→人工评审→发布（带 provenance），与 AAS 的 risk 分级 + plan 预览互证。
 
 ---
 

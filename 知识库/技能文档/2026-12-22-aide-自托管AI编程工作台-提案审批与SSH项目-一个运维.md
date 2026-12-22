@@ -29,6 +29,7 @@ related:
   - 技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md
   - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
   - 技能文档/2026-06-25-Sim自托管Agent工作台-Docker部署教程.md
+  - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
 ---
 
 # aide — 自托管 AI 编程工作台（提案审批 + SSH 项目 + 代码不出内网）
@@ -261,6 +262,9 @@ aide 想回答两个问题——「敢不敢把源码交给 AI」和「敢不敢
 - [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— **「模型回答」不是证据**：evals 的「结果和过程分开」与 aide「模型回答和真正的文件写入、命令退出状态分开记录」同一条原则；README 的「模型审查不是测试通过」也是同一句提醒。
 - [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— **同天 Go 实现对照**：那篇是 Go 写的检查点/断点恢复，本篇是 Go 写的自托管工作台；「运行轨迹可回溯」是同一诉求的不同层。
 - [[技能文档/2026-06-25-Sim自托管Agent工作台-Docker部署教程]] —— **同路线旧篇**：Sim 也是「自托管 Agent 工作台 + Docker Compose + Ollama 本地模型」；aide 多了 SSH/SFTP 项目与提案审批，两者可对照。
+
+---
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— ⭐ **沙箱边界同一条线**：AGH README「Not a sandbox for arbitrary plugin code」（普通 backend 插件 trusted in-process code、approvals/command sandbox 仅限 supported execution paths）与 aide「Node 插件运行可信代码、不构成恶意代码隔离沙箱」同构；两者也都是 pre-alpha / RC 无稳定版。
 
 ---
 

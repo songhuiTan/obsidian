@@ -10,6 +10,7 @@ related:
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+  - "[[2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]]"
 
 ---
 
@@ -187,3 +188,4 @@ Hermes 的 skill 体系已经是插件化架构（每个 skill 独立、有标�
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— 技能/插件的组织形态对照：AAS `plugins/` 30,280 文件含大量嵌套自带 skills，catalog 去重后 3,899 条，每条带 `risk` 字段。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— Harness 自进化另一路线：AHE 用可观测性驱动自动演化 harness（Terminal-Bench 2 上 69.7% → 77.0%），与本篇 PluginRSI 插件式 RSI 可对照。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 组织形态对照：把规则拆成可插拔块 ↔ gemini-skills「6 个边界清晰的纯 Markdown 技能包」（实测 2,206 行主规则）。
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **RSI 另一种实现**：PluginRSI 把 Harness 改动沉淀成可替换插件块；AGH 的 RSI 从任务执行记录 + 营业反馈复盘，沉淀成 Skill / Playbook（百货店三轮实测，含 7.6 秒→0.53 秒漏水实验与 0 release 实测）。

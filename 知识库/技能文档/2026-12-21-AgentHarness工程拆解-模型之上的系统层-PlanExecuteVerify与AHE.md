@@ -36,6 +36,7 @@ related:
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
   - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
+  - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
 
 ---
 
@@ -357,6 +358,9 @@ Lilian Weng《Harness Engineering for Self-Improvement》（Lil'Log, 2026-07）�
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— ⭐ **被谷歌官方技能库实证**：「AGENTS.md 当目录不当百科 / 上下文是稀缺资源」有量化证据——硬规则前置 + 渐进披露把同一批 117 项编码任务通过率从 28.2% 抬到 96.6%；`Confirm the Migration Scope` 即 Plan–Execute–Verify 的「先出 plan 才许改」。
 - [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— ⭐ **Plan–Execute–Verify 控制环**：本篇「每步完成即 Save 检查点」可挂在 Verify 之后，作为 AHE 控制环的状态落盘做法。
 - [[技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维]] —— ⭐ **Plan–Execute–Verify 的落地样板**：aide 的「提案—审批—执行」把 Plan→审批闸→Execute 做成可运行的工作台，并用「模型回答与文件写入、命令退出状态分别记录」落实 Verify。
+- [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **上下文/调用成本**：AGH「大模型是大脑、Sys1 是小脑」针对「工具选择 / 流程跳转反复调大模型」的成本痛点，可与本篇「上下文是稀缺资源」对照；另带 ⭐ 4,969 / Apache-2.0 / 0 release / README 四条否定句实测。
+
+---
 
 ## 归档日志
 

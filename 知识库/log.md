@@ -840,3 +840,13 @@
 - **判定**：与 12-19 已归档的 `2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md` 为**同一篇文章的另一条链接**（标题一字不差、作者相同、实测 26,514 字符 / 16,196 汉字 / 7 图完全一致、**所有数字逐项相同**）；旧链接 `6WmZRa0LMsHim69MnVzeEg` 仍可正常访问。
 - **处理**：**不新建篇目，计数保持 495 不变**；旧篇 frontmatter 补 `source_url_2` / `duplicate_push` / `updated: 2026-12-22`，`repo_stars` 106 → 112（fork 33）；
 - **配套 repo**：`MarinaWyss/evaluating-ai-systems` ⭐ 112（12-19 记 106）/ fork 33 / 无 LICENSE / 最近推送仍 2026-11-21。
+
+## 2026-12-22 归档（+1 → 496）
+
+- **新增**：`技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md` — 原文《FDE要爆炸了！这个开源项目，让 AI 开始积累自己的工作经验》，作者 findyi（洋哥），公众号原文未标注（文中提「破局」是社群名），source_url `44iyDv5aewcRi8Ut8ciRag` / publish_time 2026-12-09 20:31，原文 4,893 字符 / 3,455 汉字 / 16 图 / 4 代码块；归档正文 11,003 汉字。
+- **查重**：旧篇 `2026-12-12-Agnes-Harness-FDE工程化交付开源Agent框架-心兰.md` 对 `漏水 / 百货店 / 排班 / 兼职 / 600人 / 800人 / Judgment / 0.53 / 14倍 / workbuddy` **全部 0 命中** → 同对象、视角不同、增量显著 → **新增篇，不合并，双向互链消歧**。
+- **实测**：`AgnesAI-Labs/agnes-harness`（项目自称 AGH）**⭐ 4,969** / fork 722 / issues 8 / **Apache-2.0** / **TypeScript** / 建库 2026-09-22 / 推送 2026-12-22 / size 501,445 / 约 9,491 文件 / **4 贡献者**（主贡献者 3,019 commits ≈62%）/ **无任何 release 与 tag**；README **四条否定句**：`Not a hosted service` / `Not a sandbox for arbitrary plugin code`（普通 backend 插件 trusted in-process code，approvals 与 command sandbox 仅限 supported execution paths）/ `Not a certified device driver`（MHS 是 AGH 自有设备协议、独立于 MCP，设备控制器保留实时控制与物理安全）/ `Not finished`；README 另：默认执行命令需审批（allow once / session / deny）、Trace view、Skill/插件草稿→测试→人工评审→发布、learned file memory 默认关闭 agent 访问、pnpm；grep `9B` 0 / `TTT` 0（按原文自述保留；`RSI` 8 / `MHS` 13 / `Sys1` 7 / `Judgment` 5）。
+- **图片**：16 张直链经 `curl -A <iPhone UA> -e https://mp.weixin.qq.com/` 落盘 `assets/2026-12-22-AgnesHarness百货店三实测/img-1.png` ~ `img-16.png`（**16/16**，均 1080 宽 PNG）；图注按图面可见文字如实抄录，未编造。
+- **source_fidelity**：开头 / 三痛点 / 框架四能力 / 百货店三轮实测（前提四条 + 4 代码块原样）/ 三种交付方式 / MHS + 行李案例 12.60 公斤·9 项验收·3 次复验 / 企业掌控 / 写在最后逐段保留；「而且每交付」疑似漏字照原文保留不补；未新增原文没有数字；「实测」「这篇对你的价值」标为归档补充。
+- **互链**：12 篇旧文补 frontmatter `related` + `## 相关归档` 回链（12-12 心兰 Agnes 篇 ⭐ 必链 / 11-29 FDE 作战手册 / 12-22 aide / 12-22 agentic-awesome-skills / 12-22 gemini-skills / 12-21 Orca / 12-19 AI-Evals / 12-16 FDE 案例 / 11-03 PluginRSI / 12-21 AgentHarness / 12-22 检查点 Go 实现 / 12-20 LobsterAI；正文一字未动，先读后改）。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；`README.md` 与 `快速导航.md` 计数同步 **495 → 496/496**（磁盘 `find 技能文档 -maxdepth 1 -name '*.md'` = 480 + 2 子目录共 495，新增 1 = 496）；两处「最后更新」2026-12-22；库根未新建文件；全文无占位符。
