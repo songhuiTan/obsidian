@@ -11,6 +11,8 @@ tags:
   - 工作流
 source: "小张学AI Agent（微信公众号）"
 source_url: "https://mp.weixin.qq.com/s/DX3ksQxWmRxmlvbLrlFtlw"
+related:
+  - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
 ---
 # 讲透 LangGraph：从状态图到 Agent 工程化 08｜Checkpoint：状态如何持久化与恢复
 
@@ -113,3 +115,7 @@ Checkpoint 不是"定时保存一下 state"。它是 LangGraph 把一次易失�
 - [05｜条件边：让图自己选择下一步](https://mp.weixin.qq.com/s?__biz=MzYzMzM3MDQ5Ng==&mid=2247484208&idx=1&sn=b8365156592435e943b961a98716b564&scene=21#wechat_redirect)
 - [06｜并行分支：fan-out 与 join](https://mp.weixin.qq.com/s?__biz=MzYzMzM3MDQ5Ng==&mid=2247484219&idx=1&sn=09e6c3f92bccf47fb54c6f3e9fe29414&scene=21#wechat_redirect)
 - [07｜Send：动态 fan-out 与 map-reduce](https://mp.weixin.qq.com/s?__biz=MzYzMzM3MDQ5Ng==&mid=2247484240&idx=1&sn=8db8eed8fe1c92bd06bbf772f777c142&scene=21#wechat_redirect)
+
+## 相关归档
+
+- [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— ⭐ **同主题 · LangGraph 侧**：Checkpoint 作为图执行状态持久化（checkpointer / thread_id / 恢复语义），与本篇的 Go 手写检查点互为「框架内建 vs 自己实现」对照。

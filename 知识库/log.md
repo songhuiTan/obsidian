@@ -812,3 +812,13 @@
 - **查重**：`gemini-skills` / `gemini-4-neon` / `Nano Banana 3` / `Lyria 4` / `Genie 4` / `google-genai` / `gemini-api-cli` **全库 0 命中**；`Progressive Disclosure|渐进式披露` 7 篇均为顺带提及无专篇；`Antigravity` 17 篇均指 Google Antigravity → **新增篇，不合并**。
 - **互链**：9 篇旧文补 `related` + `## 相关归档` 回链（12-22 agentic-awesome-skills / 12-21 Agent Harness / 10-21 context-mode / 12-15 五框架横评 / 12-10 Qwen4 本地实测 / 12-20 LobsterAI / 12-21 Orca / 11-03 PluginRSI / 11-30 腾讯 teamai-cli；正文一字未动）。
 - **导航与计数**：快速导航「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **492 → 493/493**（磁盘重算 `find 技能文档 -name '*.md'` = 492，+ 本篇 = 493）；两处「最后更新」→ 2026-12-22；原文两张挤成一行的表已恢复 markdown 表；库根未新建文件；全文无占位符。
+
+## 2026-12-22 新增归档：给 Agent 多步任务加检查点与断点恢复（Go 实现 · 羽爸爸）
+
+- **新增**：`技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md`；原文《给Agent的多步任务加上检查点与断点恢复：中途失败从最近检查点续跑，不从头再来》，作者 **羽爸爸**（公众号名原文未标注），publish_time **2026-12-22 15:18**，原文 7,262 字符 / 1,470 汉字 / 1 图 / 3 代码块；**未联网抓取正文、未使用 WebFetch**（素材由协调者提供，仅 curl 下载 1 张原文图片直链）。
+- **实测（2026-12-22）**：`mszlu521/gzh_example` ⭐ **0** / fork **0** / **无 license**（`lic=None`）/ Go / 建库 **2026-12-07** / 推送 **2026-12-22** / 描述无 / homepage 无；原文代码链接实测 HTTP 200，文件 `ai-engineering-practice/agent-checkpoint-resume/agent_checkpoint_resume_demo.go`，归档日数 **167 行**（原文未写行数）；仓库实测 **31 个文件 = 15 篇 + 各篇 README.md**，`ai-engineering-practice/` 下 **15 个目录**；**原文自称「实战系列第 18 篇」，仓库实测 15 个目录，编号与目录数不同步，两说并列不做解释**。
+- **图片**：1 张直链经 `curl -A <iPhone UA> -e https://mp.weixin.qq.com/` 落盘 `assets/2026-12-22-Agent检查点与断点恢复/img-1.png`（**1/1**，PNG 1080×460），插在开头引用块之后；图注据图内可见内容，未编造。
+- **source_fidelity**：3 个代码块（ASCII 架构图 / 完整 Go 代码 / 运行输出）**全部逐字保留**；问题背景 / 核心设计（三条要点）/ 运行结果（四场景解释）/ 工程细节 5 条 / 文末推广行（pcore.ai）原样保留并标注为原文推广；**未新增原文没有的数字**；「实测」「这篇对你的价值」为归档补充/分析。
+- **查重**：`CheckpointStore` / `mszlu521` / `gzh_example` / `羽爸爸` / `agent-checkpoint-resume` 全库 0 命中；`检查点` 23 篇 / `断点恢复` 7 篇 / `幂等` 38 篇为主题近邻但无 Go 实现专篇；唯一近邻 `2026-07-14-LangGraph讲透系列08-Checkpoint状态如何持久化与恢复.md`（LangGraph 侧）→ 保留并互链消歧；**新增篇，不合并**。
+- **互链**：10 篇旧文补 frontmatter `related` + `## 相关归档` 回链（07-14 LangGraph Checkpoint / 07-07 生产级面试 18 问 / 06-24 三大框架源码拆解 / 12-21 AgentHarness / 12-19 AI-Evals / 12-21 Orca / 12-16 How-Agentic / 12-21 OpenHuman / 12-15 五框架横评 / 12-14 PR 超时重试；正文一字未动，先读后改）。
+- **导航与计数**：快速导航「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **493 → 494/494**（磁盘 `find 技能文档 -name '*.md'` 重算 493 → 新增 1 = 494）；两处「最后更新」2026-12-22；库根未新建文件；全文无占位符。

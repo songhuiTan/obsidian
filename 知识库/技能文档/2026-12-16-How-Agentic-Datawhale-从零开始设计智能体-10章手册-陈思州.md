@@ -26,6 +26,7 @@ tags:
   - 开源手册
 related:
   - 技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md
+  - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
 ---
 
 # 全网爆火的Hello-Agents出续作了！从零做出智能体！
@@ -233,6 +234,7 @@ Datawhale 在成立八周年当天（2026-12-06）发布 **How-Agentic：《从�
 - [[技能文档/2026-07-27-自进化Agent全景调研-三大路线14篇论文-腾讯]] —— 第 7 章「自进化智能体（灯火小镇）」的三大路线论文全景，可与本项目「有界编辑技能文档」实践对照。
 - [[技能文档/2026-09-23-FDE案例库-127条企业AI落地案例的可检索证据库]] —— 库内含 Datawhale《FDE 案例 100》24 条；与 How-Agentic 同属 Datawhale 生态但对象不同（企业落地案例库 vs 智能体设计教程），不合并。
 - [[技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar]] —— 第 10 章 Agent Infra 的「预算控制 / 断点恢复」的现成工程样例：Freefall 用六时钟 JSONL + `freefall replay` 给每个动作记 observation/transport/inference/dispatch/response/feedback 六段时长。
+- [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— 第 2 章 Agent Harness 容错恢复、第 10 章检查点恢复，与本篇 Go 最小实现互补。
 
 ## 归档日志
 

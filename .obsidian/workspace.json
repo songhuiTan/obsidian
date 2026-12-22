@@ -187,6 +187,9 @@
   },
   "active": "e087a6a124e21f36",
   "lastOpenFiles": [
+    "知识库/技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md",
+    "知识库/assets/2026-12-22-Agent检查点与断点恢复/img-1.png",
+    "知识库/assets/2026-12-22-Agent检查点与断点恢复",
     "知识库/技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md",
     "知识库/assets/2026-12-22-gemini-skills谷歌官方技能库/img-2.jpg",
     "知识库/assets/2026-12-22-gemini-skills谷歌官方技能库/img-1.jpg",
@@ -200,7 +203,6 @@
     "知识库/assets/2026-12-22-agentic-awesome-skills技能库/img-2.png",
     "知识库/assets/2026-12-22-agentic-awesome-skills技能库/img-1.png",
     "知识库/assets/2026-12-22-agentic-awesome-skills技能库",
-    "知识库/assets/2026-12-15-Agent-Harness五框架横评/img-9.png",
     "知识库/技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md",
     "知识库/assets/2026-12-21-AgentHarness工程拆解",
     "知识库/技能文档/2026-12-21-cn-math-taxonomy-中小学知识图谱-先修边回溯诊断-雪狼.md",
@@ -214,7 +216,6 @@
     "知识库/assets/2026-12-21-OpenHuman单进程Agent/img-6.bin",
     "知识库/assets/2026-12-21-OpenHuman单进程Agent/img-5.bin",
     "知识库/assets/2026-12-21-OpenHuman单进程Agent/img-4.bin",
-    "知识库/assets/2026-12-21-OpenHuman单进程Agent/img-3.bin",
     "知识库/技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md",
     "知识库/技能文档/2026-12-11-OpenUI-让AI直接生成可交互界面-2.1万Star.md",
     "知识库/技能文档/2026-12-20-企业知识库RAG交付实录-从文档清洗到答得准-12000份文档到91分-创社元AI.md",
@@ -232,7 +233,6 @@
     "知识库/技能文档/2026-12-16-MaxKB-V3开源企业级智能体平台-六大升级与搭AI客服实操-逛逛GitHub.md",
     "知识库/技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google.md",
     "知识库/技能文档/2026-12-16-如何建立对Coding-Agent的系统级信任-Lauren-Tan分享整理.md",
-    "知识库/技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱.md",
     "未命名 2.canvas",
     "未命名 1.canvas",
     "未命名.canvas"

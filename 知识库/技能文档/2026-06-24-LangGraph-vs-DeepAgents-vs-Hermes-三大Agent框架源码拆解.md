@@ -15,6 +15,8 @@ tags:
   - 源码分析
   - 框架对比
 source_url: "https://mp.weixin.qq.com/s/v1xZjJ6U5Z6_psDrHUgLSA"
+related:
+  - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
 ---
 
 # LangGraph vs DeepAgents vs Hermes：三大Agent框架核心源码拆解分析
@@ -187,3 +189,7 @@ for await (const event of agent.streamWithEvents({ prompt })) {
 - LangGraph: docs.langchain.com
 - DeepAgents SDK: github.com/nicholasgriffintn/deepagents-sdk
 - Hermes Agent: hermes-agent.nousresearch.com/docs
+
+## 相关归档
+
+- [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— 三大框架源码拆解中的 Checkpoint 实现，可与本篇最小 Go 实现对照。

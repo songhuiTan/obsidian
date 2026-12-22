@@ -30,6 +30,7 @@ related:
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+  - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
 
 ---
 
@@ -1143,6 +1144,7 @@ Context 获取当前任务所需信息；Reason 分析问题、判断下一步�
 - [[技能文档/2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化]] —— Skill 自进化（Plugin RSI）；对应增补版 Hermes 的「执行任务 → 积累经验 → 提炼方法 → 创建 Skill」循环与「自动创建 Skill ≠ 可靠自我学习」提醒。
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **宿主横评的配套技能库实测**：AAS（实测 53,775⭐ / MIT + CC BY 4.0 双协议 / catalog 3,899 条）覆盖 Claude Code / Codex / Gemini CLI / OpenCode 等宿主，可对照本篇五框架与增补版的宿主表。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 宿主侧对照：谷歌官方技能库在根目录内置 `.claude-plugin` / `.codex-plugin` / `.cursor-plugin` 等 **6 个**插件配置（原文说三处，实测六处），正是这几个框架的接入入口。
+- [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— 横评中各框架的 Checkpoint / 会话恢复模块，可与本篇 Go 手写实现对照。
 
 ## 归档日志
 

@@ -25,6 +25,7 @@ related:
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+  - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
 
 ---
 
@@ -393,6 +394,7 @@ Orca 将 **Task 和 Dispatch 分开管理，一个任务可以对应多次执行
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— **Dispatch / 验收视角**：Orca 的「执行完成 / 质量验收 / 目标达成」对应那篇「评测要能归因」。
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **决策 / 验收链对照**：AAS「agent 选确切技能 ID → Core 记录校验 → 本地 plan 预览 → 确认后独立安装」与 Orca 的 Decision Gate / 三层判断同属「执行前留确认点」。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— 决策 / 验收点视角：gemini-skills 的 `migration.md` 要求「先扫描旧引用分布 → 列清单 → 人确认范围 → 才动文件」，是一条带验收点的决策链。
+- [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— ⭐ **Task/Dispatch 分离 + dispatchId + 会话恢复**：与本篇按 taskID 隔离检查点的断点恢复同一思路。
 
 ## 归档日志
 

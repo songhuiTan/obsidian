@@ -34,6 +34,7 @@ related:
   - 技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+  - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
 
 ---
 
@@ -353,6 +354,7 @@ Lilian Weng《Harness Engineering for Self-Improvement》（Lil'Log, 2026-07）�
 - [[技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI]] —— **验收主题**：回放门禁 / 独立校验器 / 具名批准对应本篇「工具调用要可录制回放」「trace 完整性」。
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **oracle adequacy 同构 · agent-skills 实测**：AAS 的免责声明「Structural and identity validity does not certify semantic fit…operational safety」与本篇「结构/身份合法 ≠ 语义可用」同一思想；AAS Core 的 plan 预览 / journal / recovery-plan 对应本篇 Plan–Execute–Verify。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— ⭐ **被谷歌官方技能库实证**：「AGENTS.md 当目录不当百科 / 上下文是稀缺资源」有量化证据——硬规则前置 + 渐进披露把同一批 117 项编码任务通过率从 28.2% 抬到 96.6%；`Confirm the Migration Scope` 即 Plan–Execute–Verify 的「先出 plan 才许改」。
+- [[技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸]] —— ⭐ **Plan–Execute–Verify 控制环**：本篇「每步完成即 Save 检查点」可挂在 Verify 之后，作为 AHE 控制环的状态落盘做法。
 
 ## 归档日志
 
