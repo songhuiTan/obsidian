@@ -7,6 +7,10 @@ source: 智能体AI（公众号）
 source_url: 'https://mp.weixin.qq.com/s/OPGoCP4vc1OzjR2Oth-Q1A'
 publish_time: '2026-12-07 08:00'
 archived: '2026-12-15'
+source_url_2: 'https://mp.weixin.qq.com/s/Ca7iffylDQhW7f_u3hACtw'
+source_2: 智能体AI（公众号 · 2026-12-22 增补版）
+publish_time_2: '2026-12-22 08:00'
+updated: '2026-12-22'
 tags:
   - Agent-Harness
   - Claude-Code
@@ -715,6 +719,352 @@ Result Verify → Observability → Session Store
 
 ---
 
+## ⭐ 2026-12-22 增补版：七框架（新增 Hermes / DeepAgents / OpenClaw）
+
+> 归档按：这是同作者「智能体AI」12-22 的增补版（原文 14,866 字符 / 8,666 汉字 / 6 图 / 0 代码块，publish 2026-12-22 08:00）。旧篇五个框架部分写得更细（Cordis 四概念、App Server 双向 JSON-RPC、Profile 机制、Codex Thread/Turn），本增补只写新增量：五框架 → 七框架（+ Hermes Agent / + DeepAgents / + OpenClaw，**去掉 OpenCode**；Pi 写作 PI Agent 并补六个扩展机制），新增记忆四层、企业级八层架构、BEYOND HARNESS 三件套、五个变化。以下 6 张配图为 12-22 增补版配图（img-4 ~ img-9）。
+
+**「Agent 的竞争正在从模型转向工程」**——把七个代表性 Harness 拆到底，会发现它们是七条不同的工程化路线。作者列出的七个项目是：**Hermes Agent、PI Agent、DeepSeek Harness、DeepAgents、OpenClaw、Claude Code、Codex**。有的想做长期陪伴用户的个人 AI 助手，有的提供极简、可编程的 Agent Runtime，有的强调插件化扩展，有的专门处理复杂任务编排，还有的把安全执行和软件工程流程放在最核心的位置。「把它们当成七个竞品来比功能没什么意思，它们是七条不同的工程化路线。」
+
+![[assets/2026-12-15-Agent-Harness五框架横评/img-4.png]]
+
+*图 4：七条 Harness 工程化路线总览（原文首图 IMG0，位于七条路线引入之后、本文看点之前）*
+
+本文看点：01 七个 Harness 逐个拆解 / 02 七条技术路线横向对比 / 03 企业级八层架构设计。
+
+### 增补 A：三个新框架（+ PI Agent 补强）
+
+> 归档按：旧篇已有 Claude Code、Codex、DeepSeek Harness、Pi 四个框架，新篇对它们是压缩重述（原文另有 7 个框架逐个拆解一节，细节不如旧篇）——此处只写旧篇没有的内容：Hermes Agent、DeepAgents、OpenClaw 三个全新框架，以及 PI Agent 的新表述。
+
+**1. Hermes Agent，让 Agent 从一次性工具变成长期成长的个人助手**
+
+Hermes Agent 是 **Nous Research 推出的开源 Agent 项目**。它最值得关注的地方不在工具调用，在**长期运行、持久化记忆和技能积累**。
+
+> 「传统 AI 助手有一个很明显的问题，每次对话都像重新认识一个人。」
+
+哪怕上一次刚完成复杂任务，下一次遇到类似问题还是得重新解释背景、重新提供资料、重新告诉它怎么做。Hermes 的核心思路是让 Agent 完成当前任务之余，把经验保存下来，供下一次任务使用。
+
+架构拆成六块：
+
+| 模块 | 职责 |
+|---|---|
+| Agent Runtime | 模型交互与任务执行 |
+| Memory | 跨会话长期记忆 |
+| Skills | 可复用的任务流程 |
+| Tools | 文件、终端、搜索等操作能力 |
+| Automation | 定时任务和后台运行 |
+| Multi-Agent | 子 Agent 与不同实例分担工作 |
+
+![[assets/2026-12-15-Agent-Harness五框架横评/img-6.png]]
+
+*图 5：Hermes Agent 架构六块（原文 IMG2，位于 Hermes 架构段之后、Memory / Skills 展开之前）*
+
+其中 Memory 和 Skills 是最有特色的两块：
+
+> 「**Memory 管的是记住什么**，比如用户长期用什么开发语言、在维护哪些项目、有哪些固定的工作习惯、之前做过哪些重要决策。**Skills 管的是怎么把经验变成能力**。」
+
+举例：某次 Agent 成功完成一项复杂数据分析任务，可把其中稳定、可复用的步骤整理成 Skill，下次遇到相似任务直接加载这套流程。由此形成循环：
+
+```
+执行任务 → 积累经验 → 提炼方法 → 创建 Skill → 再次执行
+```
+
+它不指望模型只在当前对话里表现更好，而是让 Agent 随着使用不断攒下可复用的工作能力。
+
+> 💡 **这里必须区分两个概念，自动创建 Skill 并不等于具备可靠的自我学习能力。如果一次任务的执行结果本身就是错的，Agent 可能把错误经验也存成 Skill。所以技能创建之后，还需要评估、版本管理、权限控制和人工审核。**
+
+适合研究的方向：长期运行 Agent、个人 AI 助手、Memory Engine、Skill 自动生成、后台任务调度。
+
+**2. PI Agent，把 Harness 做到足够小，让开发者自己组装**
+
+PI 是 **Mario Zechner 开发的极简 Agent 工具体系，相关实现放在 pi-mono 仓库里**。设计哲学一句话：
+
+> 「**别把所有能力都塞进 Agent Core，把核心运行机制做小，扩展能力交给开发者**。」
+
+很多 Agent 框架的毛病是功能越做越多、框架越来越复杂，想改一个基础行为得先读懂整个内部实现。PI 反过来强调最小化和可组合性，提供基础 Agent Runtime，再通过**六个扩展机制**让开发者按需添加能力：
+
+| 扩展机制 | 职责 |
+|---|---|
+| Extensions | 扩展 Agent 行为 |
+| Skills | 加载可复用任务能力 |
+| Prompt Templates | 管理提示词模板 |
+| Packages | 组合和分发扩展能力 |
+| SDK | 在自己程序里嵌入 Agent |
+| RPC | 通过程序接口控制 Agent |
+
+设计思想：框架不应该替开发者决定所有事情，它应该提供足够好的基础设施。比如自建 Coding Agent，可以用 PI 的基础运行能力，自行实现 Plan Mode、多 Agent 调度、任务队列、企业权限管理、项目级记忆和代码审查流程——好处是架构可控、扩展自由度高。
+
+代价也很明显：
+
+> 「**框架不帮你做的事情，就得自己设计和实现。团队如果缺乏 Agent 工程经验，灵活性没拿到，反而重新造了一套复杂的 Harness，这种结局很常见。**」
+
+所以 PI 更适合有一定工程能力、想构建定制化 Agent Runtime 的开发者。它和 Hermes 的区别：
+
+> 「**Hermes 更接近一个完整的个人 Agent 产品，PI 更接近一个可以自由组装的 Agent 工程基础设施。**」
+
+> 归档按：旧篇 05 Pi 已写三核心 Package（pi-ai / pi-agent-core / pi-coding-agent）与 TypeScript Extension 细节；本节为 12-22 版的新表述（六扩展机制、与 Hermes 对照）。另：新篇对 DeepSeek Harness 的「Everything is a Plugin」重述与旧篇 04 一致（旧篇含 Cordis 四概念、核心模块拆包、Profile 机制），不重复。
+
+**3. DeepAgents（LangChain），专门解决复杂任务和长程任务的 Agent 骨架**
+
+> 「**当一个任务需要执行几十个甚至上百个步骤时，Agent 应该怎么管理整个过程？**」
+
+这是 LangChain 推出 DeepAgents 的重要背景。DeepAgents **建立在 LangGraph 之上**，属于更完整的 Agent 开发框架，内置**七项能力**：
+
+1. **Planning** — 任务规划
+2. **Subagents** — 子 Agent 委派
+3. **Filesystem** — 文件系统与任务产物管理
+4. **Context Management** — 上下文管理
+5. **Long-running Execution** — 长程任务执行
+6. **Human-in-the-loop** — 人工介入
+7. **Checkpoint** — 状态保存和恢复
+
+委派链（例：开发一套完整的企业客户管理系统）：
+
+```
+Main Agent
+ ↓
+Task Planning
+ ↓
+Agent A · Agent B · Agent C
+数据库设计 / API 设计 / 前端设计
+ ↓
+Result Merge → Integration → Testing → Verification
+```
+
+> 「**每个子 Agent 用独立的上下文处理自己的任务，做完把结果交回主 Agent。这解决了复杂任务里的一个大问题，不需要让所有 Agent 始终共享一份越来越庞大的上下文。**」
+
+Checkpoint 的意义：
+
+> 「**如果每次失败都得从头再来，Agent 就很难承担实际的长程任务。**」
+
+复杂任务执行时间长、中途可能出异常或需要人工介入；有了状态保存与恢复，Agent 可以在合适的位置接着推进。人工介入例：Agent 已完成代码修改、准备执行一个可能影响生产数据的操作，任务可以暂停等人确认再继续。「企业级 Agent 必须具备这个能力。」
+
+> 「**DeepAgents 并不是只能用于代码开发的框架**，换上不同的工具和环境，它也能承担研究、分析、自动化这类通用任务。」
+
+核心价值：把 Agent 从简单的工具调用者，提升为能够规划、委派、保存状态并推进复杂任务的执行系统。
+
+**4. OpenClaw，让 Agent 进入消息渠道和日常工作**
+
+> 「**它关注的是另一个非常现实的问题，用户到底通过什么方式与 Agent 交互。**」
+
+传统 Agent 要打开专门的 Web 页面进聊天窗口发指令，但用户可能习惯用 Telegram、WhatsApp、Discord 或 Slack。OpenClaw 的核心设计就围绕这个问题：它可以理解为一个**自托管的个人 AI 助手 Gateway**，把不同的消息渠道、Agent 会话、工具和自动化任务统一组织起来。
+
+```
+Telegram / WhatsApp / Discord / Slack
+多渠道消息入口
+ ↓
+Gateway（接收消息、路由到对应会话）
+ ↓
+Agent Runtime
+ ↓
+Tools · Skills · Memory
+ ↓
+External Systems
+```
+
+> 「**这里最重要的是 Gateway，聊天功能反而排在后面。**」
+
+Gateway 接收不同渠道的消息，路由到合适的 Agent 和会话：用户在 Telegram 发一个任务，Gateway 接收、确定对应会话，交给 Agent 执行；Agent 调用工具、读取文件、执行任务，再把结果沿原渠道返回。在这个基础上还支持**定时任务、Hooks、Webhooks、Skills 和多 Agent 路由**，因此超越了聊天机器人范畴，变成可以长期运行的个人自动化入口。
+
+> 💡 **OpenClaw 有一个必须重视的问题，安全。自托管并不等于天然安全。** Agent 如果能访问本地文件、执行命令、读取凭证、连接外部系统，Gateway、会话隔离、工具权限和沙箱配置就都非常关键。**多用户环境下，不能简单认为不同聊天会话就天然形成了完整的安全隔离。**
+
+核心价值：把 Agent 与用户的日常消息渠道连起来，让 AI 助手从独立应用变成随时可以调用的工作入口。
+
+### 增补 B：记忆四层
+
+新篇把「Memory 和 Skills 谁真的能积累能力」列为最值得深入研究的维度。很多人把 Memory 和 Skills 混在一起，其实两者解决的问题完全不同：Memory 负责保存信息，Skills 负责把可复用的方法存下来。
+
+> 「**一个 Agent 记住某个项目用 PostgreSQL，这是 Memory。它能按照团队规范自动完成数据库迁移，这是 Skill。**」
+
+再往前一步，Agent 如果能从多次执行中总结出更好的迁移流程，经过验证后更新 Skill，就进入了能力改进的范畴。这套东西分成四层：
+
+1. **Working Memory** — 当前任务的上下文，包括对话、执行状态和中间结果
+2. **Long-term Memory** — 跨会话保存用户偏好、项目知识和历史经验
+3. **Procedural Memory** — 把稳定的操作流程做成 Skills
+4. **Self-improvement** — 根据执行反馈优化现有技能，经过评估后形成新的能力
+
+七个框架在这四层上的侧重各不相同：Hermes 在长期记忆和技能积累方面比较突出；PI 强调扩展机制，具体记忆能力由开发者自己组合；DeepSeek Harness 侧重插件化的能力扩展；DeepAgents 侧重任务状态、上下文和执行过程管理；OpenClaw 通过工作区和相关机制支持长期使用场景；Claude Code 靠项目说明、Skills 和子 Agent 支撑开发任务里的知识复用；Codex 更强调执行环境和任务状态管理。
+
+> 💡 「**有 Memory 不等于有学习能力，能创建 Skill 也不等于具备可靠的自我进化能力。真正的自我改进必须建立在执行反馈、效果评估、版本管理和安全审核之上。**」
+
+### 增补 C：企业级八层架构
+
+> 归档按：旧篇 09「企业该怎么选」只给了选型建议与参考架构草图；新篇 05 给出完整的企业级八层架构设计，是全新增量。
+
+企业 Agent 面对的任务都不是孤立的，需要理解企业的业务对象、业务规则、组织权限和系统关系。比如销售 Agent 查询客户欠款、创建跟进任务并通知销售负责人，看上去只是几个工具调用，实际执行时它得知道：客户对应哪个业务对象、欠款金额从哪个系统读取、什么条件算逾期、哪些销售人员有权查看客户信息、创建跟进任务需要哪些字段、要不要主管审批、任务创建后怎么验证、整个过程怎么审计——「这已经超出了普通工具调用框架的范畴」。
+
+作者认为企业级 Agent Harness 至少应该由下面几层构成：
+
+![[assets/2026-12-15-Agent-Harness五框架横评/img-9.png]]
+
+*图 6：企业级 Agent Harness 八层架构（原文 IMG5，位于「至少应该由下面几层构成」之后、逐层展开之前）*
+
+1. **Agent Application Layer（业务 Agent 层）** — 面向不同业务场景构建 Agent：销售、客服、财务、供应链、IT 运维、Coding。不同 Agent 共享底层 Harness 能力，但各有自己的任务目标和权限范围。
+2. **Agent Orchestration Layer（任务编排层）** — 负责复杂任务的拆解和协作：**Planner、Task Scheduler、Multi-Agent、Workflow、Task Queue、Delegation**。任务怎么分配、怎么推进、多个 Agent 怎么协同，都由这一层决定。
+3. **Harness Runtime Layer（核心运行时）** — 整个平台的中心：**Agent Loop、Context Management、State Management、Checkpoint、Retry、Recovery、Tool Execution**。保证任务能够持续执行，出现异常时可以恢复。
+4. **Memory Engine（记忆引擎）** — 管理 **Working Memory、Session Memory、Long-term Memory、Episodic Memory、Procedural Memory** 五类记忆，同时解决记忆检索、更新、过期和冲突的问题。
+5. **Skill Engine（技能引擎）** — 负责技能注册、发现、加载、执行和版本管理。
+   > ⭐ 「**一个成熟的 Skill 不应该只是一个 Markdown 文件**，它还要有**技能描述、输入参数、执行流程、依赖工具、权限要求、版本信息、执行结果和质量评估**。」
+   这样个人经验才能变成可管理、可复用的能力资产。
+6. **Tool Runtime（工具执行层）** — 统一管理 MCP、API、数据库、浏览器、终端和企业系统接口，重点考虑工具注册、工具发现、参数校验、身份认证、权限检查、超时控制、错误处理和执行记录。
+7. **Policy Engine（策略与权限引擎）** —
+   > ⭐ 「**这是企业级 Harness 与个人 Agent 的重要区别，不能让模型自行决定有没有权限操作企业系统，权限判断应该由独立的策略引擎执行。**」
+   > ⭐ 「**模型负责提出行动，策略引擎负责判断行动能不能执行。**」
+   比如 AI 提出修改客户信用额度的建议，系统先判断当前用户有没有权限，再检查额度调整规则，必要时触发人工审批。
+8. **Evaluation & Observability（评估与可观测性）** — 回答三个问题：**Agent 为什么这么做？它实际做了什么？它最终完成任务了吗？** 记录模型调用、上下文、工具调用、执行结果、异常信息、人工审批和最终验证结果，同时建立指标：**任务成功率 / 工具调用成功率 / 任务耗时 / Token 成本 / 人工介入率**。
+   > ⭐ 「**建立这些指标是为了让 Agent 系统能够持续改进，漂亮的监控报表只是顺带的产物。**」
+
+### 增补 D：BEYOND HARNESS —— Ontology / Context Engine / Action Engine
+
+> 归档按：旧篇全文 0 命中，新篇 06 全新章节。
+
+总纲：
+
+> 「**光有 Harness 不够**」「**Harness 管的是 Agent 怎么运行，企业 Agent 还要回答另外两个问题，它怎么理解企业，又怎么知道当前任务需要什么信息**」
+
+Harness 再成熟，也不代表 Agent 就能理解企业。这就是 Ontology 和 Context Engine 的价值。
+
+**1. Ontology，让 Agent 理解企业真实的业务世界**
+
+传统企业系统里，客户、订单、合同、产品、库存和工单分散在不同的数据库和业务系统中，各有自己的数据结构、字段和业务逻辑。Agent 即使能调用这些系统，也未必理解它们之间的业务关系。Ontology 要做的事，是把分散的数据转化成**统一的业务对象、关系、规则和动作**：
+
+```
+客户 ──拥有──► 订单 ──对应──► 合同
+客户 ──产生──► 应收账款
+客户 ──关联──► 销售人员 ──创建──► 跟进任务
+```
+
+> 「**有了这层结构，Agent 面对的不再是一堆数据库表，它可以围绕企业业务对象来理解和操作。**」
+
+**2. Context Engine，让 Agent 在正确的时间拿到正确的信息**
+
+> 「**上下文要根据任务动态构建。**」
+
+企业建好 Ontology，也不意味着所有业务信息都该一次性塞给 Agent。例：**客户逾期管理**任务需要**客户基本信息 / 当前应收账款 / 历史付款记录 / 合同约定 / 销售负责人 / 催收规则 / 当前用户权限**，别的信息这一单用不上。Context Engine 负责从不同数据源和业务对象里取出与任务相关的信息，组织成模型能用的上下文。
+
+> 「**它解决的是信息过载和上下文缺失这两头的问题。**」
+
+**3. Action Engine，让 Agent 从决策走向执行**
+
+企业里的业务动作不能直接交给模型自由调用，应该走一条明确的执行路径：
+
+```
+AI 建议 → 权限判断 → 规则校验 → Human Approval → Action → Result Verification → Audit
+```
+
+> ⭐ 「**企业级 Agent 的执行要走完这整条路才算数。**」
+
+例：Agent 判断某客户已逾期、需要创建一条跟进任务 → 系统先检查用户权限 → 验证客户状态和业务规则 → 属于需要审批的操作就暂停等人工确认 → 审批通过后 Action Engine 调用 CRM 创建任务 → **最后再查询一次 CRM 验证任务是否真的创建成功** → 记录完整审计信息。
+
+**最终架构公式：**
+
+> **LLM + Harness + Context Engine + Ontology + Action Engine + Evaluation**
+>
+> 「**Harness 负责运行，Context Engine 负责上下文，Ontology 负责业务语义，Action Engine 负责安全执行，Evaluation 负责结果验证。它们互相替代不了，合在一起才构成企业 Agent 的工程基础。**」
+
+### 增补 E：五个变化 + 新表述
+
+**1. Agent = Model + Harness**
+
+新篇给 Agent 的基本结构写了一个公式（旧篇 0 命中）：
+
+> **Agent = Model + Harness**
+>
+> Model 负责理解、推理和决策，Harness 负责把决策变成可执行、可管理、可验证的行动。
+
+往下拆，一个完整的 Harness 至少要有十块（原文表格）：
+
+| 核心模块 | 解决的问题 |
+|---|---|
+| Context Engineering | 给模型提供正确的上下文 |
+| Planning | 将复杂目标拆解成可执行任务 |
+| Agent Loop | 管理思考、行动、观察和迭代 |
+| Tool Runtime | 管理工具注册、调用和执行 |
+| Memory | 保存和检索历史信息 |
+| Skills | 沉淀可复用的任务能力 |
+| Multi-Agent | 支持任务委派与协作 |
+| Checkpoint | 保存任务状态与执行进度 |
+| Evaluation | 验证执行结果是否正确 |
+| Safety | 控制权限、审批和执行风险 |
+
+![[assets/2026-12-15-Agent-Harness五框架横评/img-5.png]]
+
+*图 7：Agent = Model + Harness（原文 IMG1，位于公式之后、十模块表之前）*
+
+**2. Agent Loop 八步**
+
+```
+Context → Reason → Plan → Act → Observe → Update → Verify → Finish
+```
+
+Context 获取当前任务所需信息；Reason 分析问题、判断下一步做什么；Plan 生成执行计划；Act 调用工具或执行操作；Observe 观察工具返回结果；Update 更新上下文和任务状态；Verify 检查结果是否达到目标；Finish 完成任务或进入下一轮迭代。
+
+> 「**传统的 Function Calling 通常是模型决定调用哪个工具，然后接收工具返回的结果。Agent Harness 要管的是整个任务生命周期，它除了知道调用什么工具，还得知道什么时候调用、为什么调用、调用失败怎么办、要不要重新规划、要不要人工介入，以及最终怎么判断任务完成。**」
+
+**3. 七个框架对比表**
+
+| 框架 | 核心定位 | 架构哲学 |
+|---|---|---|
+| Hermes Agent | 长期个人 AI 助手 | 记忆积累与技能进化 |
+| PI | 极简 Agent Runtime | 最小核心与自由扩展 |
+| DeepSeek Harness | 插件化 Agent 平台 | Everything is a Plugin |
+| DeepAgents | 通用长程 Agent | 规划、委派与状态管理 |
+| OpenClaw | 个人 AI 助手 Gateway | 多渠道接入与消息路由 |
+| Claude Code | 专业 Coding Agent | 软件工程流程与执行控制 |
+| Codex | 专业 Coding Agent | 沙箱、审批与安全执行 |
+
+> 归档按：原文为纯文本挤在一起，此处恢复为 markdown 表格，内容未改。作者的结论：它们的竞争重点并不相同——Hermes 回答 Agent 如何长期工作，PI 回答 Agent 如何被开发者自由组装，DeepSeek Harness 把力气花在能力的插件化扩展上，DeepAgents 面对复杂任务如何持续推进，OpenClaw 解决 Agent 怎么进入用户日常工作入口，Claude Code 让议题变成 Agent 如何融入软件工程，Codex 最后补上受控环境里的安全执行。「只看功能数量容易把它们混为一谈，从架构设计看，它们是不同的工程路线。」
+
+**4. Multi-Agent 五问**
+
+> 「**谁负责拆解任务？谁负责分配任务？子 Agent 怎么获得自己的上下文？子 Agent 怎么返回执行结果？主 Agent 怎么验证和整合结果？**」
+
+![[assets/2026-12-15-Agent-Harness五框架横评/img-7.png]]
+
+*图 8：Multi-Agent 五问（原文 IMG3，位于五问之后、示例与各框架支持方式之前）*
+
+比如一个大型项目的代码审查任务，可以拆成架构分析 Agent、安全审查 Agent、性能分析 Agent、测试分析 Agent，再加一个统筹的主 Agent。不同框架的支持方式：DeepAgents 的子 Agent 与任务委派设计比较值得研究；Claude Code 通过 Subagents 支持专门任务的上下文隔离；Hermes 支持多角色实例与子 Agent 协作；OpenClaw 更强调不同 Agent 和消息会话之间的路由；PI 倾向于让开发者通过扩展机制自行构建。
+
+> Multi-Agent 的核心落在**任务边界、上下文边界和协作协议**上，Agent 数量多少说明不了什么。没有合理的任务拆分机制，多个 Agent 同时工作反而会增加沟通成本、模型调用成本和结果冲突。
+
+**5. 企业安全五问**
+
+> 「**谁允许它执行？它能访问哪些资源？哪些操作必须审批？操作失败后如何回滚？谁能查看执行记录？怎么证明任务确实完成了？**」
+
+![[assets/2026-12-15-Agent-Harness五框架横评/img-8.png]]
+
+*图 9：企业安全六问（原文 IMG4，位于安全五问段之后、各家手段对比之前）*
+
+各家手段：Claude Code 靠权限管理和 Hooks 控制执行行为；Codex 强调 Sandbox 和 Approval；DeepAgents 提供人工介入与任务状态控制；OpenClaw 需要特别关注 Gateway、工具权限和沙箱配置；其余框架要根据部署方式和扩展机制进一步设计安全边界。
+
+> 「**企业级 Harness 不能只靠 Prompt 告诉 Agent 别做危险的事，权限必须在运行时真正执行。**」
+
+**6. 五个变化**（旧篇 08 是「四个走向」，这是新版的五个变化）
+
+1. **从单次对话转向长期运行** — 现在的 Agent 开始具备长期运行、定时调度、跨会话记忆和任务恢复能力，Hermes 和 OpenClaw 都体现了这个方向。Agent 已经不需要等着用户提问才动，它可以持续参与工作。
+2. **从固定功能转向动态扩展** — PI 的 Extension 设计、DeepSeek Harness 的 Plugin 思路和 Claude Code 的 Skills 体系都指向同一件事：把工具、技能、工作流和外部服务组织成可复用的能力单元。
+3. **从单 Agent 转向任务协作** — 任务拆解、子 Agent 委派、上下文隔离、并行执行和结果汇总正在变成重要的工程能力；DeepAgents 和 Claude Code 提供了很有价值的设计参考。
+4. **从模型自主执行转向受控执行** — 过去关心模型能不能调用工具，现在更应关心调用之前有没有权限检查、执行过程受不受沙箱约束、关键操作要不要人工确认、执行完有没有留下审计记录。安全应该从架构设计阶段就考虑进去，而不是开发完成之后再补。
+5. **从回答正确转向任务真正完成** — 「**这是最重要的一次变化**」。传统 AI 产品以回答质量作为评价标准，Agent 的目标却是完成用户交代的任务，必须拥有结果验证机制：写代码之后运行测试，创建工单之后检查工单状态，修改数据库之后核对数据，发送消息之后确认发送结果。
+   > ⭐ 「**Agent 的完成标准要从模型说自己完成了，变成外部系统能够证明任务已经完成。**」
+
+**7. Codex 五机制**（原文编号挤在一起，整理为 1–5）
+
+1. **Sandbox** — 沙箱隔离，限制 Agent 可以访问和修改的资源：能不能写入指定目录、能不能访问网络、允不允许执行某些系统操作，都受执行环境约束。
+2. **Approval** — 人工授权。有些操作自动执行，有些操作等用户确认，Agent 的自主执行不是无限制的。
+3. **Worktree** — 独立工作区。避免不同任务改同一文件产生冲突，在相对独立的 Git 工作区里进行。
+4. **Session Resume** — 任务恢复。执行中断后可在已有状态基础上继续推进，不用完全重来。
+5. **MCP 和 Skills** — 通过外部工具和可复用技能扩展任务执行能力。
+
+作者评价：很多 Agent 框架在研究怎么让模型获得更多工具、更多权限和更大的执行自由度，但真要进生产环境，企业关心的往往是另一个问题——Agent 可以做什么，不能做什么，做错了怎么办。Codex 对沙箱、授权和工作区的设计，正是值得研究的方向。
+
+**8. 三句金句（总结段）**
+
+- 「**模型决定 Agent 能力的上限，Harness 决定它能不能把事情做成，业务语义与执行治理决定它能不能进企业生产环境。**」
+- 「**Agent 工程化复杂就复杂在这里。**」（指整个任务生命周期管理）
+- 「**Agent 的竞争正在从模型转向工程。**」（开头）
+
+---
+
 ## 总结（原文 THE END）
 
 回到开头那个问题。为什么这五个项目都在做 Harness？因为大家慢慢发现，模型再强，没有一套可靠的执行系统，也很难稳稳地把复杂任务做完。
@@ -780,6 +1130,14 @@ Result Verify → Observability → Session Store
 ---
 - [[技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路]] —— 编排层三框架（OpenAI Agents SDK / LangGraph / Google ADK）控制权交接语义对比 + 3 段代码 + 失败模式；本篇是 Harness 五框架横评，两篇层级不同可对照。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— ⭐ **同主题综述**：Harness 原理（Plan–Execute–Verify / oracle adequacy / 优化对象升级链）+ AHE 自动演化 + Eval Harness + 12 框架横评；本篇是 Claude Code / Codex / DSH / Pi / OpenCode 五框架的具体横评，互补。
+- [[技能文档/2026-06-16-Agent-Harness-Engineering生产级拆解]] —— 生产级 Harness 工程拆解；本篇 12-22 增补的企业级八层架构（Orchestration / Runtime / Memory Engine / Skill Engine / Policy Engine / Evaluation & Observability）可与之对照。
+- [[技能文档/2026-07-03-Harness-Engineering-AI-Agent从Demo走向生产级可靠性]] —— 从 Demo 走向生产级可靠性；与增补版「五个变化」之「从回答正确转向任务真正完成」同题。
+- [[技能文档/2026-07-07-Trellis-团队级Agent-Harness框架-拆解vs-Superpowers]] —— 团队级 Agent Harness 框架拆解；对照本篇的 Skill Engine（技能描述 / 输入参数 / 权限要求 / 版本管理 / 质量评估）。
+- [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— Orca 五层架构（交互 / 编排 / 通信 / 执行 / 设施）；对应增补版 Agent Orchestration Layer 与 Multi-Agent 五问。
+- [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— 基于 DeepSeek Harness 的桌面 Agent；AGENTS.md / 权限控制可对照本篇企业安全五问与 Policy Engine。
+- [[技能文档/2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生]] —— Evaluation 全流程；对应增补版 Evaluation & Observability（三问 + 五项指标）与「外部系统证明任务完成」。
+- [[技能文档/2026-10-21-context-mode上下文管理-MCP加hooks三层管道]] —— 上下文管理三层管道；对应增补版 Context Engine（按任务动态构建上下文）。
+- [[技能文档/2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化]] —— Skill 自进化（Plugin RSI）；对应增补版 Hermes 的「执行任务 → 积累经验 → 提炼方法 → 创建 Skill」循环与「自动创建 Skill ≠ 可靠自我学习」提醒。
 
 ## 归档日志
 
@@ -787,4 +1145,6 @@ Result Verify → Observability → Session Store
 - 查重：库内 33 篇 Harness 相关文章，149 句实质句重合 0.0%；`Everything is a Plugin` / `Cordis` / `App Server` / `pi-ai` / `pi-agent-core` / `pi-coding-agent` 库内均为空白；唯一同主题近邻为 2026-06-10 SubAgent/MultiAgent 专题，保留两篇并互链消歧。
 - 溯源：未补写原文没有的 star 数、仓库链接或版本号；核心差异表按原文实际 8 个维度保留；未联网重抓正文。
 - 互链：8 篇旧文补 `## 相关归档` 回链 + frontmatter related（正文未动）。
-- 计数：README 与快速导航 466 → 467；快速导航「🧠 AI Agent 框架与工程化」新增一行；库根未新建文件。
+- 2026-12-22 增量：同作者「智能体AI」升级版（https://mp.weixin.qq.com/s/Ca7iffylDQhW7f_u3hACtw，2026-12-22 08:00，14,866 字符 / 6 图）。五框架 → 七框架（+Hermes Agent / +DeepAgents / +OpenClaw，-OpenCode）；新增记忆四层、企业级八层架构、Ontology/Context Engine/Action Engine、五个变化。旧篇正文未改。计数不变。
+- 计数：非新建（同对象增量合并入旧篇），README 与快速导航保持 **491/491**；6 张新图本地化至 `assets/2026-12-15-Agent-Harness五框架横评/`（img-4 ~ img-9）；旧篇原有 43 节正文一字未动，新增章节插在「总结（原文 THE END）」之前；`## 相关归档` 补 8 篇新回链（其余 3 篇 ⭐ 回链旧篇已有）；库根未新建文件。
+

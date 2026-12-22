@@ -785,4 +785,12 @@
 - **source_fidelity**：原文导语 / 01（1.1 Harness 定义、Code as Agent Harness 三性质；1.2 Plan–Execute–Verify、验证是栈、oracle adequacy；1.3 优化对象升级链、三大设计模式、ACE/MCE、ADAS/AFlow、STOP/Self-Harness、AlphaEvolve/Darwin）/ 02（2.1 AHE 三定位·消融·迁移；2.2 三角色·change_manifest·可演化组件·shell 挂起例子；2.3 Codex 四点实践）/ 03（3.1 Eval Harness 四层与六项指标；3.2 **12 框架表从原文挤成一行恢复为 markdown 表** + 三条规律；3.3 踩坑 6 条）/ 总结 5 条 / 参考来源逐段保留；**未新增原文没有的数字**；「实测」与「这篇对你的价值」为归档补充/分析。
 - **查重**：`agentic-harness-engineering` / `2604.25850` / `2605.18747` / `AHE` / `Code as Agent Harness` / `Lilian Weng` / `Harness Engineering for Self-Improvement` / `oracle adequacy` / `change_manifest` / `Ralph Wiggum` / `dieken` / `12 个框架` 全库 0 文本命中；`Terminal-Bench` 旧篇仅 1 篇（2026-11-03 PluginRSI）→ **主题纯增量，不合并、新增**。
 - **互链**：14 篇旧文补 frontmatter `related` + `## 相关归档` 回链（12-15 五框架横评 / 06-16 生产级拆解 / 05-25 从零搭建 / 06-10 动态工作流 / 06-10 主流对比 / 07-03 Demo 到生产 / 07-07 Trellis / 11-03 PluginRSI / 12-19 AI-Evals / 12-21 Orca / 12-21 OpenHuman / 12-20 LobsterAI / 10-21 context-mode / 12-16 FDE WorkBuddy；正文一字未动，先读后改）。
-- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **490 → 491/491**（磁盘 `find 技能文档 -name '*.md'` 重算 490 → 新增 1 = 491）；库根未新建文件；全文无占位符。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；README 与快速导航计数同步 **490 → 491/491**（磁盘 `find 技能文档 -name '*.md'` 重算 490 → 新增 1 = 491）；库根未新建文件；全文无占位符
+
+## 2026-12-22 增量更新：Agent Harness 五框架横评 → 七框架（同作者升级版并入旧篇，非新建）
+
+- 不新增文件：`技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md` 原地追加 frontmatter（source_url_2 / source_2 / publish_time_2 / updated: 2026-12-22），正文在「总结（原文 THE END）」之前插入「⭐ 2026-12-22 增补版：七框架」章节（增补 A 三新框架 Hermes Agent·PI Agent·DeepAgents·OpenClaw / B 记忆四层 / C 企业级八层架构 / D BEYOND HARNESS Ontology·Context Engine·Action Engine / E 五个变化+新表述）；原有 43 节正文一字未动
+- **素材**：同作者「智能体AI」12-22 升级版（https://mp.weixin.qq.com/s/Ca7iffylDQhW7f_u3hACtw，publish 2026-12-22 08:00，14,866 字符 / 8,666 汉字 / 6 图 / 0 代码块）；未联网抓取正文、未使用 WebFetch，仅 curl 下载 6 张图片直链
+- **图片**：6 张直链经 `curl -A <iPhone UA> -e https://mp.weixin.qq.com/` 下载本地化至 `assets/2026-12-15-Agent-Harness五框架横评/img-4.png` ~ `img-9.png`（同目录，已有 img-1~img-3）
+- **回链**：`## 相关归档` 补 8 篇新回链（06-16 生产级拆解 / 07-03 Demo 到生产 / 07-07 Trellis / 12-21 Orca / 12-20 LobsterAI / 12-19 AI-Evals / 10-21 context-mode / 11-03 PluginRSI；其余 3 篇 ⭐ 回链旧篇已有）
+- **导航与计数**：非新建，README 与快速导航保持 **491/491**；快速导航旧篇行末加「2026-12-22 增补」标注（未新开行）；两处「最后更新」→ 2026-12-22；归档日志追加 2 条；库根未新建文件。
