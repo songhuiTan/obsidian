@@ -833,3 +833,10 @@
 - **查重**：`skyelan1999` 0 / `aide` 0 / `AI+IDE` 0 / `星图检索` 0 / `AIDE_LOCAL_ROOT` 0 / `自托管 AI 工作台` 0；`自托管` 5 篇均非同对象 → **新增篇，不合并**。
 - **互链**：8 篇旧文补 frontmatter `related` + `## 相关归档` 回链（12-22 agentic-awesome-skills / 12-22 gemini-skills / 12-20 LobsterAI / 12-21 Orca / 12-21 AgentHarness / 12-19 AI-Evals / 12-22 检查点 Go 实现 / 06-25 Sim 自托管；正文一字未动，先读后改）。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；`README.md` 与 `快速导航.md` 计数同步 **494 → 495/495**（磁盘 `find 技能文档 -name '*.md'` 重算 494 + 新增 1 = 495）；两处「最后更新」2026-12-22；库根未新建文件；全文无占位符。
+
+## 2026-12-22 重复推送（零增量，不新建）
+
+- **链接**：`https://mp.weixin.qq.com/s/OpvhAbn9LgJlQBoZWstLEg`（2026-12-22 21:46，作者 **AI研究生**）
+- **判定**：与 12-19 已归档的 `2026-12-19-AI-Evals全流程实战-从错误分析到生产监控-AI研究生.md` 为**同一篇文章的另一条链接**（标题一字不差、作者相同、实测 26,514 字符 / 16,196 汉字 / 7 图完全一致、**所有数字逐项相同**）；旧链接 `6WmZRa0LMsHim69MnVzeEg` 仍可正常访问。
+- **处理**：**不新建篇目，计数保持 495 不变**；旧篇 frontmatter 补 `source_url_2` / `duplicate_push` / `updated: 2026-12-22`，`repo_stars` 106 → 112（fork 33）；
+- **配套 repo**：`MarinaWyss/evaluating-ai-systems` ⭐ 112（12-19 记 106）/ fork 33 / 无 LICENSE / 最近推送仍 2026-11-21。

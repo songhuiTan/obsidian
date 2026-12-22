@@ -4,10 +4,14 @@ title: AI Evals 全流程实战 — 从错误分析到生产监控
 date: '2026-12-19'
 author: AI研究生
 source_url: 'https://mp.weixin.qq.com/s/6WmZRa0LMsHim69MnVzeEg'
+source_url_2: 'https://mp.weixin.qq.com/s/OpvhAbn9LgJlQBoZWstLEg'
 publish_time: '2026-12-19 10:23'
+duplicate_push: '2026-12-22 21:46（同一篇文章的另一条链接，正文零增量，未新建篇目）'
 archived: '2026-12-19'
+updated: '2026-12-22'
 repo: 'https://github.com/MarinaWyss/evaluating-ai-systems'
 repo_stars: 106
+repo_stars_2026_12_22: 112
 tags:
   - AI-Evals
   - 错误分析
@@ -715,3 +719,4 @@ AI 应用比普通软件更难测试，主要有四个原因：
 - **查重**：`evaluating-ai-systems` 0 / `MarinaWyss` 0 / `BeefCake` 0 / `Wengrow` 0 / `Cohen` 0 / `McNemar` 0 / `FaithBench` 0 / `open coding` 0 / `axial` 0（全库 `技能文档/` grep 0 命中）。库内已有 2 篇评测专篇（07-13 8,990 字节、11-04 23,920 字节）——角度不同（本篇是「全流程 + 错误分析 + judge 对齐」细节）→ **不合并、新增**。`pass^k` 已见于 07-13、11-04 等，本篇为同主题补充。
 - **互链**：7 篇旧文（07-13 Agent评测体系 / 11-04 客服Agent评测 / 12-17 企业Agent面试 / 12-16 Lauren Tan / 12-16 多Agent编排 Handoff / 12-16 FDE WorkBuddy / 12-17 ComputerUse）补 `related` frontmatter（原无则新建）与 `## 相关归档` 回链（原无则新建），**正文一字未动**。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加行；`README.md` 与 `快速导航.md` 计数同步 482 → **483/483**；`log.md` 追加归档记录；库根未新建文件；无占位符。
+- **2026-12-22 重复推送**：收到同一篇文章的另一条链接 `https://mp.weixin.qq.com/s/OpvhAbn9LgJlQBoZWstLEg`（publish_time **2026-12-22 21:46**，作者同为 **AI研究生**，标题一字不差，实测 26,514 字符 / 16,196 汉字 / 7 图 / 0 代码块）。**逐字比对：全部数字与旧篇完全一致，为同一篇文章的另一条链接（旧链接 `6WmZRa0LMsHim69MnVzeEg` 仍可正常访问，标题作者一致）→ 零增量，不新建篇目，计数保持 495 不变**。已补 `source_url_2` 与 `duplicate_push` 字段；配套 repo ⭐ 106 → **112**（fork 33，最近推送仍 2026-11-21，正文未改）。
