@@ -21,6 +21,7 @@ tags:
   - Claude-Code
   - Codex
 related:
+  - 技能文档/2026-12-23-AI系统与企业IT集成-ERP-CRM-OA-身份透传与写操作分级-创社元AI.md
   - 技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
@@ -288,6 +289,8 @@ README / getting-started 原话（归档日实测，可引）：
 ---
 
 ## 相关归档
+
+- [[技能文档/2026-12-23-AI系统与企业IT集成-ERP-CRM-OA-身份透传与写操作分级-创社元AI]] —— 风险分级：AAS catalog 的 risk 分级（critical / safe / offensive / none / unknown）与本篇写操作 L0–L3 分级是同一种「默认禁止 + 显式放行」思路；「安装前先预览计划」≈ 本篇的变更提案。
 
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— ⭐ **必链 · oracle adequacy**：AAS 免责声明「结构合法不认证语义/安全可用」与本篇的「验证要能归因 / oracle adequacy」同一思想；Plan–Execute–Verify 对照 AAS Core 的 plan 预览。
 - [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— Claude Code / Codex / OpenCode 宿主横评；AAS 的宿主支持表（OpenCode 路径 `.agents/skills/`）可对照。

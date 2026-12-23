@@ -21,6 +21,7 @@ tags:
   - MCP
   - 内网安全
 related:
+  - 技能文档/2026-12-23-AI系统与企业IT集成-ERP-CRM-OA-身份透传与写操作分级-创社元AI.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
   - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
@@ -254,6 +255,8 @@ aide 想回答两个问题——「敢不敢把源码交给 AI」和「敢不敢
 ---
 
 ## 相关归档
+
+- [[技能文档/2026-12-23-AI系统与企业IT集成-ERP-CRM-OA-身份透传与写操作分级-创社元AI]] —— 提案—审批—执行：aide 把「模型回答 / 文件写入 / 命令退出状态」分开记录，正是本篇 04 节「代理执行只往审批队列里提交变更提案，真正写接口的是集成层确定性代码」的落地形态；对照 qoder dispatch.py 缺的事前闸。
 
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— ⭐ **必链 · 提案/预览第 1 次**：AAS Core「本地 plan 预览 → 确认后独立安装」与 aide「文件改动先出提案、审批后才执行」同一条思想；AAS 的 `risk` 分级对应 aide 的「可信插件」边界。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— ⭐ **必链 · 先确认范围第 2 次**：`Confirm the Migration Scope`（先扫描 → 列清单 → 人确认 → 才动文件）与 aide 提案审批同日归档，三天内三处同构。

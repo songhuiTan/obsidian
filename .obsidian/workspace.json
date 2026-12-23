@@ -4,24 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "a2bd08b7c31d908f",
+        "id": "194cf07c23df60e9",
         "type": "tabs",
         "children": [
           {
-            "id": "e087a6a124e21f36",
+            "id": "21a9f739d9b10711",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "知识库/技能文档/2026-07-06-Claude Code官方Loop Engineering教程.md",
+                "file": "file:/Users/mac/Documents/workplace/agentscope_workbuddy/docs/ONBOARDING.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-07-06-Claude Code官方Loop Engineering教程"
+              "title": "ONBOARDING"
+            }
+          },
+          {
+            "id": "9d7f062f9c98c79c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/mac/Documents/workplace/agentscope_workbuddy/docs/agentscope开发一个mini-workbuddy(一).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "agentscope开发一个mini-workbuddy(一)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,8 +206,12 @@
       "bases:新建数据库": false
     }
   },
-  "active": "e087a6a124e21f36",
+  "active": "9d7f062f9c98c79c",
   "lastOpenFiles": [
+    "file:/Users/mac/Documents/workplace/agentscope_workbuddy/docs/ONBOARDING.md",
+    "file:/Users/mac/projects/oh-my-hermes-app/AGENTS.md",
+    "file:/Users/mac/Documents/workplace/agentscope_workbuddy/docs/agentscope开发一个mini-workbuddy(一).md",
+    "知识库/技能文档/2026-07-06-Claude Code官方Loop Engineering教程.md",
     "知识库/技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md",
     "知识库/assets/2026-12-23-dsh-web插件聚合生态/img-1.gif",
     "知识库/assets/2026-12-23-dsh-web插件聚合生态/img-21.png",
@@ -229,10 +254,6 @@
     "知识库/技能文档/2026-12-17-ComputerUse科普综述-Skydive-Freefall-SayDo三方案对比-杨世超.md",
     "知识库/技能文档/2026-12-17-Freefall-开源Skydive替代-语音屏幕Agent深度研究-walidboulanouar.md",
     "知识库/技能文档/2026-12-17-OpenHands-AgentCanvas-能动手的AI开发平台-冰河技术.md",
-    "知识库/技能文档/2026-12-16-How-Agentic-Datawhale-从零开始设计智能体-10章手册-陈思州.md",
-    "知识库/技能文档/2026-12-16-FDE案例-用WorkBuddy开发企业级Agent-可验收工程方法论-创社元AI.md",
-    "知识库/技能文档/2026-12-16-多Agent编排拆解-Handoff与Agent-as-Tool-控制权交接语义-因吹斯听路路.md",
-    "知识库/技能文档/2026-12-16-组织智能综述-企业级Agent的CMWE四维框架-浙大阿里.md",
     "未命名 2.canvas",
     "未命名 1.canvas",
     "未命名.canvas"
