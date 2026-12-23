@@ -15,6 +15,7 @@ related:
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
+  - 技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克.md
 
 ---
 
@@ -329,3 +330,4 @@ topics：antigravity, claude, claude-code, claude-code-hooks, claude-code-plugin
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— **上下文主题**：那篇「上下文是稀缺资源」「上下文注入与压缩」与 context-mode 的三层管道互为印证。
 - [[技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠]] —— **MCP 接入参考**：AAS Core 同时提供 CLI 与 MCP 两种接入方式，规则是「选技能 → 记录校验 → 计划预览 → 确认安装」。
 - [[技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记]] —— ⭐ **同一问题的厂商答案**：三层管道装载上下文 ↔ gemini-skills 的「精简清单常驻 + 动手前按需拉取在线 .md」（Progressive Disclosure，28.2% → 96.6%）。
+- [[技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克]] —— **上下文 / 认知边界**：context-mode 管的是「工具输出别撑爆上下文」，那篇管的是「推给你的知识别超出当下够得着的范围」（ZPD），两者都在给进入模型的上下文加约束。

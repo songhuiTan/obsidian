@@ -14,6 +14,7 @@ source_url: "https://mp.weixin.qq.com/s/CLVRJlPWsGrVxFXt4k7LPQ"
 related:
   - 技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰
   - 技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google
+  - 技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克.md
 ---
 # 我用 Matt Pocock 的 Teach Skill 学 Loop Engineering：一套任何人都能学会的学习方法论
 
@@ -207,3 +208,4 @@ Mission 像过滤器：所有内容都要回答"这对我达成目标有没有�
 
 - [[技能文档/2026-12-13-pstack上手指南-搭配Matt-Pocock-晋小辰]] —— pstack 上手指南：与 Matt Pocock 按阶段接力（上游 `grill-me`/`to-spec`/`to-tickets` 拆需求，下游 `poteto-mode`/`correct` 做实测验收与防复发）。
 - [[技能文档/2026-12-16-五个工程大牛的AI配置开源仓库-MattPocock-AddyOsmani-Cloudflare-kepano-Google]] —— **同仓库全景**：本篇讲 `teach` 这个 skill 的学习方法论；那篇是 `mattpocock/skills` 仓库全景（归档日实测 348,509⭐）及 5 个高星 AI 配置仓库横比。不重叠。
+- [[技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克]] —— ⭐ **同讲 ZPD**：本篇 Step 2「评估起点」把 Zone of Proximal Development 作为排课约束（每课都落在最近发展区）；那篇是卡兹克用同一个概念做「每日推送选题」的难度约束。概念相同，用法不同（teaching skill vs 每日推送）。

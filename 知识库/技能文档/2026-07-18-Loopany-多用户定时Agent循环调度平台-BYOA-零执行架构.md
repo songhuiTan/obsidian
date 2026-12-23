@@ -5,6 +5,8 @@ source: "superdesigndev / Loopany"
 source_url: "https://github.com/superdesigndev/loopany-platform"
 date: "2026-07-18"
 tags: [AI, Agent, 开源, 调度系统, BYOA, TanStack, pnpm, TypeScript, Loop]
+related:
+  - 技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克.md
 ---
 
 ## 项目定位
@@ -199,3 +201,7 @@ Loopany 解决的是"定时让 Agent 干活 + 团队看见结果"，Hermes 解�
 ## 归档日志
 
 - 2026-07-18 归档
+
+## 相关归档
+
+- [[技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克]] —— **定时 / 调度**：Loopany 是多用户定时 Agent 循环调度平台，那篇用的 ChatGPT 每日定时任务是最轻量级的「每天循环一次」。

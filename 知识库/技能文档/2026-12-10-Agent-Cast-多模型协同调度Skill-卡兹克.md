@@ -8,6 +8,7 @@ github: 'https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast'
 source: 公众号 · 数字生命卡兹克
 license: MIT
 related:
+  - '[[技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克]]'
   - '[[2026-12-08-100倍Prompt-一句话让AI跳出局部最优]]'
   - '[[2026-11-02-卡兹克Agent自动化系统全景-事件中台与CI中台]]'
   - '[[2026-11-04-Agent-Autoloop-卡兹克开源Agent自动化系统]]'
@@ -388,3 +389,7 @@ after: 它说的是线索，不是指令：逐条回代码核实，查不实的�
 - 作者自述「脱胎于我自己搓着玩的自用 Agent 调度产品（真的非常不成熟）」，Skill 本身是那个产品的轻量替代，成熟度需自测
 - 强依赖各家 CLI 的 ACP 实现质量；`agents.json` 里 `tested` 只写「macOS 实测过」，未覆盖 Windows/Linux
 - 多模型协同的 Token 成本是单模型的 2~3 倍，作者自己也说「花两份 Token」
+
+## 相关归档
+
+- [[技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克]] —— **同作者卡兹克 · 学习法/Prompt**：那篇说「不限于 ChatGPT，Claude / Gemini / WorkBuddy / 豆包都可以，只要它有记忆体系」；本篇是让 Claude、GPT、Gemini 互相派活。

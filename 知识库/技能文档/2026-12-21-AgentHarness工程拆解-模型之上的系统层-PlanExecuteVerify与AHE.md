@@ -18,6 +18,7 @@ tags:
   - Codex
   - AGENTS.md
 related:
+  - 技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克.md
   - 技能文档/2026-12-22-aide-自托管AI编程工作台-提案审批与SSH项目-一个运维.md
   - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
   - 技能文档/2026-06-16-Agent-Harness-Engineering生产级拆解.md
@@ -340,6 +341,7 @@ Lilian Weng《Harness Engineering for Self-Improvement》（Lil'Log, 2026-07）�
 
 ## 相关归档
 
+- [[技能文档/2026-12-23-每日认知拓展Prompt-最近发展区ZPD-卡兹克]] —— **上下文 / 认知边界**：本篇「上下文是稀缺资源」↔ 那篇的「知识库边界 = 认知边界」，ZPD 是给「喂给 AI 的已有知识」加难度约束；「三个问题检验」也是 eval 的雏形。
 - [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] —— ⭐ **必链 · 同主题横评**：Claude Code / Codex / DSH / Pi / OpenCode 五框架架构横评；本篇是 Harness 的综述型长文（原理 + AHE + Eval Harness + 12 框架横评），两篇一个是具体框架对比、一个是学科全景，互补。
 - [[技能文档/2026-06-16-Agent-Harness-Engineering生产级拆解]] —— ⭐ **必链 · 生产级 Harness 拆解**：从 REPL 到生产系统的 Harness Runtime（Gateway / Tool Bus / Policy Center / Observability 等），对应本篇「Harness 是模型之上的系统层」的工程落地版本。
 - [[技能文档/2026-05-25-Harness-Engineering-从零搭建-Rule-Skill-Sub-Agent完整路径]] —— 从零搭建 Rule / Skill / Sub-Agent 路径；本篇 2.2 的「可演化组件」与三大设计模式可对照。
