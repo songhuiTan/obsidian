@@ -22,6 +22,7 @@ related:
   - 技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI.md
   - 技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness.md
   - 技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 ---
 
 # 第10集 | DeepSeek Harness 十大必装插件汇总！
@@ -163,6 +164,7 @@ related:
 - [[技能文档/2026-12-15-Agent-Harness五框架横评-ClaudeCode-Codex-DSH-Pi-OpenCode-智能体AI]] — 五框架横评中的 DSH 插件化架构（Cordis / Profile），本篇是十大插件实操清单
 - [[技能文档/2026-12-15-Astarx-Desktop-Course-26章从零构建桌面Agent-Electron+ACP+PythonHarness]] — 不依赖 DSH 的自研桌面 Agent 课程（Runner / stale_read / 自带验收器），可作「插件化 vs 自建 Runner」的路线对照
 - [[技能文档/2026-12-16-20个开源仓库凑齐一套AI游戏工作室-开源食谱]] — 20 个开源仓库组成的 AI 游戏工作室清单；其中 #06 DSH Game Studio 是 DSH 生态的垂直应用样本
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— ⭐⭐ **同名项目专篇**：本篇（12-10）第 1 位 `dsh-web-ui-all` 的专篇；名称变化 `dsh-web-ui-all` → `@linxin666/dsh-web-all`（早期名 `dsh-web-ui`），实测 ⭐ 10,876 / Apache-2.0 / 29 个包 / 68 款皮肤 / 299 项社区插件。
 
 ## 完整转录
 

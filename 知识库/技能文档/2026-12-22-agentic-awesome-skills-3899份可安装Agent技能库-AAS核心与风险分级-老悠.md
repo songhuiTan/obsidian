@@ -33,6 +33,7 @@ related:
   - 技能文档/2026-11-30-腾讯teamai-cli-用Git统一分发全组AI技能与规则.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
   - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 
 ---
 
@@ -304,6 +305,7 @@ README / getting-started 原话（归档日实测，可引）：
 - [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **插件 / 风险边界**：AGH 插件是 trusted in-process code、Skill/插件先草稿→人工评审→发布（带 provenance），与 AAS 的 risk 分级 + plan 预览互证。
 
 ---
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **插件生态 × 信任边界**：dsh-web README 第 456 行明示本仓 25 包原创 Apache-2.0，`dsh-win-bash` 随包分发运行时见 PROVENANCE.md。
 
 ## 归档日志
 

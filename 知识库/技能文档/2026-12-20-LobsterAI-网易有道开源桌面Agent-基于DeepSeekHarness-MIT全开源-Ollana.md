@@ -38,6 +38,7 @@ related:
   - 技能文档/2026-12-22-agentic-awesome-skills-3899份可安装Agent技能库-AAS核心与风险分级-老悠.md
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
   - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 
 ---
 
@@ -422,6 +423,7 @@ npm run build:skills  # 构建技能依赖（如 imap-smtp-email）
 - [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **默认值设计**：AGH 默认执行命令要审批（allow once / allow for the session / deny）、learned file memory 的 agent 访问默认关闭，可与本篇权限预设对照。
 
 ---
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **DSH 生态同层**：LobsterAI 是 DSH 生态的桌面 Agent 发行版，dsh-web 是 DSH Web 端插件聚合生态，可并排看生态分层。
 
 ## 归档日志
 

@@ -8,6 +8,8 @@ archived: 2026-11-14
 tags: [Hermes, DeepSeek-Harness, DSH-Desktop, 桌面端, 飞书归档]
 description: "DeepSeek Harness 桌面端全过程搭建：DSH-Desktop 安装 → 模型配置 → 全模态+满配能力，告别命令行启动"
 series: "Hermes&OpenClaw实战进阶配套笔记"
+related:
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 ---
 
 # 新手也能把Deepseek Harness打造成全模态+满配版的桌面版~ DSH Desktop全过程搭建
@@ -231,3 +233,7 @@ npx -y @deepseek-ai/dsh plugin --profile web add @anysearch/anysearch-dsh
 ![](../../assets/2026-11-14-Hermes-OpenClaw实战进阶笔记/WzK1bq8j5oL8k5xwj78c6g7enwh.png)
 
 ![](../../assets/2026-11-14-Hermes-OpenClaw实战进阶笔记/EEwlbuxmLoxloCxkh1QcsiWGnof.png)
+
+## 相关归档
+
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **DSH 桌面端实战**：本篇是 DSH Desktop 全模态搭建；12-23 dsh-web 提供 Web 端 / 桌面端共用的插件聚合生态（profile 零侵入挂载）。

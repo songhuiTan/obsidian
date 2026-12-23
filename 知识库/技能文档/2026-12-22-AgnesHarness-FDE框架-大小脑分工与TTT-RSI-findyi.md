@@ -33,6 +33,7 @@ related:
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
   - 技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 ---
 
 # Agnes Harness — FDE 框架，大小脑分工与 TTT/RSI（百货店三轮实测）
@@ -495,6 +496,7 @@ AI 才不再只是停留在屏幕里的技术，而是真正能够创造商业�
 - [[技能文档/2026-12-20-LobsterAI-网易有道开源桌面Agent-基于DeepSeekHarness-MIT全开源-Ollana]] —— **权限预设**：LobsterAI 的权限预设 / 全开源 MIT，对照 AGH「默认执行命令要审批（一次 / 本会话 / 拒绝）」与「learned file memory 默认关闭」的默认值设计。
 
 ---
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **相邻主题**：Agnes Harness 的 FDE 交付框架 ↔ dsh-web 的看板派活 / Cron 巡检 / SSH 运维等工程化能力。
 
 ## 归档日志
 

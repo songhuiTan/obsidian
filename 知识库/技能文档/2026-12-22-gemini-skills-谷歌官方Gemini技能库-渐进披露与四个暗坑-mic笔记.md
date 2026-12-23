@@ -30,6 +30,7 @@ related:
   - 技能文档/2026-11-03-把Harness拆成插件-美团中科大PluginRSI分块式自进化.md
   - 技能文档/2026-12-10-Qwen4本地实测-16GB-Mac-mini驱动四大Coding-Agent.md
   - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 ---
 
 # gemini-skills — 谷歌官方 Gemini 技能库（渐进披露 + 四个暗坑）
@@ -377,6 +378,7 @@ migration.md 里那条实测原话，值得单独抄进派活桥：
 - [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **官方免责声明同批**：AGH 四条否定句（Not hosted service / Not a sandbox / Not a certified device driver / Not finished）+ 0 release / 0 tag，与 gemini-skills 的三条边界 + 不发 release 同属 2026-12-22 这批「官方自写边界」样本。
 
 ---
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **渐进披露对照**：gemini-skills 的 `SKILL.md` 三段渐进披露（docs 层）↔ dsh-web 梁神模式的 `tool_activate` 按需分页恢复工具链（tools 层），同一思想的两种落点。
 
 ## 归档日志
 

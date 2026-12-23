@@ -30,6 +30,7 @@ related:
   - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
   - 技能文档/2026-06-25-Sim自托管Agent工作台-Docker部署教程.md
   - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 ---
 
 # aide — 自托管 AI 编程工作台（提案审批 + SSH 项目 + 代码不出内网）
@@ -267,6 +268,7 @@ aide 想回答两个问题——「敢不敢把源码交给 AI」和「敢不敢
 - [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— ⭐ **沙箱边界同一条线**：AGH README「Not a sandbox for arbitrary plugin code」（普通 backend 插件 trusted in-process code、approvals/command sandbox 仅限 supported execution paths）与 aide「Node 插件运行可信代码、不构成恶意代码隔离沙箱」同构；两者也都是 pre-alpha / RC 无稳定版。
 
 ---
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **升级不冲突对照**：aide 的「主程序更新不会自动替换本地已安装插件」↔ dsh-web 的「零侵入 profile 挂载，升级宿主不怕冲突」；两篇也都有 SSH / 远程主机能力。
 
 ## 归档日志
 

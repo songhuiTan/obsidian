@@ -28,6 +28,7 @@ related:
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
   - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
   - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 
 ---
 
@@ -401,6 +402,7 @@ Orca 将 **Task 和 Dispatch 分开管理，一个任务可以对应多次执行
 - [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **执行账本 ↔ 记忆/编排层**：AGH 的 RSI「回顾执行记录 → 沉淀 Skill / Playbook」与执行账本、Trace view（model calls / tools / approvals），对应 Orca 的记忆与编排层。
 
 ---
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **多智能体编排对照**：dsh-web 看板「1–3 层树状子任务由父会话自治派发」可对照 Orca 的 Coordinator / DAG 编排。
 
 ## 归档日志
 

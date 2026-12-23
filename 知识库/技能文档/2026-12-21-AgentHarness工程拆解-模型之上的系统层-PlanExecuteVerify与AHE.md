@@ -38,6 +38,7 @@ related:
   - 技能文档/2026-12-22-gemini-skills-谷歌官方Gemini技能库-渐进披露与四个暗坑-mic笔记.md
   - 技能文档/2026-12-22-Agent多步任务检查点与断点恢复-Go实现-羽爸爸.md
   - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
+  - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
 
 ---
 
@@ -363,6 +364,7 @@ Lilian Weng《Harness Engineering for Self-Improvement》（Lil'Log, 2026-07）�
 - [[技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi]] —— **上下文/调用成本**：AGH「大模型是大脑、Sys1 是小脑」针对「工具选择 / 流程跳转反复调大模型」的成本痛点，可与本篇「上下文是稀缺资源」对照；另带 ⭐ 4,969 / Apache-2.0 / 0 release / README 四条否定句实测。
 
 ---
+- [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **Harness 系统层**：dsh-web 是 DSH Harness 之上的 Web 插件聚合工作台（零侵入挂载），那篇讲 Harness 本身。
 
 ## 归档日志
 
