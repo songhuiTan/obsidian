@@ -891,3 +891,13 @@
 - **互链**：A ↔ B 双向互链（同作者同一套东西：A 工作台 / B Skill 与方法）；两篇各链 3 篇旧文（`2026-10-20-AI写的代码谁来验` / `2026-10-18-e2e-Agent驱动端到端测试` / `2026-07-12-agent-next_测试Agent`），3 篇旧文补 frontmatter `related` + `## 相关归档` 回链，正文一字未动。两篇均含 `## 这篇对你的价值` 4 组对照（kb-delegate-qoder / 500 篇库 / 单核按序派活 / verify）。
 - **图片**：A 7 张 → `assets/2026-12-23-TestilotAI测试工作台/img-1.png`~`img-7.png`（img-1=img-2、img-5=img-7 md5 一致）；B 7 张 → `assets/2026-12-23-AI测试Skill实战大全/img-1.png`~`img-7.png`；共 **14/14 落盘**，`curl -sL -A <iPhone UA>` 下载，未联网抓取正文；图注按归档时实际查看的图内内容写，未编造。
 - **导航与计数**：`快速导航.md`「🛠️ 工具与实用技能」置顶加两行；`README.md` 与 `快速导航.md` 计数同步 **499 → 501/501**（磁盘 `find 技能文档 -name '*.md'` 重算 499 + 新增 2 = 501）；`log.md` 追加本记录；库根未新建文件；无占位符。
+
+## 2026-12-24 归档（+1 → 502）
+
+- **新增**：`技能文档/2026-12-24-OpenCapture-开源插件-AI编程智能体自动做演示视频-NOTEYANG.md` — 原文《Open Capture 开源插件：让 AI 编程智能体自动制作软件演示视频》，公众号短图文（appmsg_type 9），原文只署 **NOTE YANG**（文末「人工精选 · AI 呈现 / NOTE YANG」），source_url `72vuTppvpwxHkBgs8AVrQw` / publish_time **2026-12-10**（原文仅署「北京, 12月10日」，无具体时刻）/ 原文无图。
+- **内容**：开发完功能还要手动录屏剪辑；Shubham Saboo 用 Antigravity + Gemini 4 Neon 数小时复刻 OpenAI Capture 主要功能并开源；7 项核心功能（自动录制/自动放大关键区域/字幕/加速压缩等待/遮挡敏感信息/前后对比/本地审核并提交 GitHub PR）；支持 Antigravity、Claude Code、Codex、Cursor 及 MCP 智能体；原文称 MIT。**原文全文逐字保留**，「实测补充」单独成节，原文数字未改。
+- **实测补充（归档日 2026-12-24）**：仓库不是独立 repo，是 `Shubhamsaboo/awesome-llm-apps` 主仓 `plugins/open-capture/` 子目录（主仓 ⭐**149,219** / fork 22,028 / Python / 主仓整体 **Apache-2.0** / 最近推送 2026-12-24）；⚠️ **插件目录另有独立 LICENSE = MIT**（`Copyright (c) 2026 Open Capture Contributors`）→ 原文「MIT」正确，但需区分主仓 Apache-2.0。README 补充：Zero npm dependencies（Node ≥22 ESM + ffmpeg/ffprobe，内置 PNG 编解码、矢量字体渲染、2D RGBA 合成器）、Declarative Screenplay v1、Two-pass privacy redaction（`#111318` 遮罩重采样前后各一次）、导出 VP9 webm / H.264 mp4 / gif、`doctor --json` 自检、Claude Code / Codex / Antigravity 安装命令、ExcaliFlow PR #1441 demo。
+- **查重**：`Open Capture` 0 / `open-capture` 0 / `Shubham Saboo` 0 / `awesome-llm-apps` 0 / `Antigravity` 19（旧篇提及但非同题）→ **全新，新增 1 篇，不合并**。
+- **互链**：链 4 篇旧文（12-22 agentic-awesome-skills / 12-22 gemini-skills / 12-23 dsh-web / 12-22 aide），均在 frontmatter `related` 与正文 `## 相关归档`；含 4 组「这篇对你的价值」对照（AI 编程工作流↔派 qoder / 本地审核再提交 PR↔verify+commit / two-pass 脱敏↔隐私边界 / 三套宿主清单↔gemini-skills「一份规范 + 多宿主薄壳」）。
+- **图片**：原文无图，未建 assets 目录、未编造图片。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `501 → 502`，末尾「最后更新」改 2026-12-24；`README.md` 技能文档行与快速入口行 `501 → 502`，顶部「最后更新」改 2026-12-24；库根未新建文件；无占位符。
