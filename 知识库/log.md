@@ -913,3 +913,14 @@
 - **互链**：链 6 篇旧文（12-16 MaxKB V3 / 11-08 Astron Agent / 12-23 AI系统与企业IT集成 / 12-15 DSH 0.3 / 12-12 Weftrix / 12-22 aide），均在 frontmatter `related` 与正文 `## 相关归档`，未改旧文正文。
 - **图片**：无（纯仓库研究，未引用官网截图，未建 assets 目录）。
 - **导航与计数**：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加一行，header `502 → 503`；`README.md` 技能文档行与快速入口行 `502 → 503`，顶部「最后更新」已是 2026-12-24；磁盘 503 / 导航 header 503 / README 503 三处一致；库根未新建文件；无占位符。
+
+## 2026-12-24 归档（+1 → 504）
+
+- **新增**：`技能文档/2026-12-24-MateOne-30款AI编程CLI工作台-盲测Arena与可逆DLP-太一智能体.md` — 公众号「太一智能体」·迈特云（publish_time 2026-12-23 15:41，原文 2,544 字符 / 1,044 汉字 / 5 图 / 1 代码块，图片本地化，未联网抓取）：**MateOne — 30 款 AI 编程 CLI 工作台（盲测 Arena / 可逆 DLP / 可私有化）**。
+- **口径核实（归档日 2026-12-24 GitHub 实测）**：`mateaix/mateone` **⭐7 / fork 0 / issues 0**（原文未给 star）/**LICENSE 文件为 Apache License 2.0**（GitHub API license 字段 NOASSERTION，因 LICENSE 文本未标准匹配）/**TypeScript** / 建库 2026-12-20 01:23 / 推送 2026-12-24 / **releases：v0.2.1（12-24）/ v0.2.0（12-22）/ v0.1.0（12-20）**（原文说发布 v0.2.0，实测 12-24 已到 v0.2.1）/ README 5 语言（en/es/ja/ko/zh-CN）/ 顶层 `apps/` `java/` `rust/` `docs/` `docker/` `scripts/` + Makefile·ARCHITECTURE·CHANGELOG·FEATURE_PARITY_MATRIX·GOVERNANCE·SECURITY·CONTRIBUTING·NOTICE·CODEOFCONDUCT / topics 含 dsh·orca·rsi·mcp-server·local-first·tauri。
+- **内容**：① 30 款 CLI（国内 9 逐名 + 海外 21 举名，16 款 ACP 暖连接）+ Rust 桥接层四协议互转（OpenAI Chat / Responses / Anthropic / Gemini，含图片多模态）+ 本机可逆 DLP 脱敏（PEM 私钥 / API Key / 带凭据 URL / Bearer Token / 内网 IP）；② Arena 盲测 PK（隐藏模型名 / 行级 Diff 标分歧 / 速度成本 / 共识辩论）+ 独立 Git Worktree 并行 + 右侧红绿语义 Diff 批注打回；③ 单机零 Java/零数据库（Rust + SQLite、本地记忆、可视化 Cron、8 大 IM 平台含个人微信、零遥测）↔ 团队私有化（Java 控制面、多租户 RBAC、DLP/FinOps 策略下发、IM 审批卡、SSH/云沙箱算力卸载、高管 ROI）；④ v0.2.0 全平台公证包 + Ed25519 签名校验应用内自动更新（GitHub 主源 + Gitee 回退）+ 3 行启动命令。
+- **矛盾/口径（原文 vs 实测）**：⚠️ GitHub description 仍写「Run 15+ CLI agents」未同步，按原文 + README 用 **30**；原文「16 款 ACP」与 README「16 with ACP warm pools」一致；原文发布 v0.2.0 → 实测 12-22 发布、12-24 到 v0.2.1。
+- **查重**：`MateOne` 0 / `mateone` 0 / `迈特云` 0 / `太一智能体` 0 → 全新，新增 1 篇、不合并。
+- **互链**：链 5 篇旧文（12-23 dsh-web / 12-22 aide / 12-21 Orca 五层架构 / 12-22 检查点断点恢复 / 12-22 gemini-skills），均在 frontmatter `related` 与正文 `## 相关归档`；文末 4 组「这篇对你的价值」（Git Worktree 并行↔qoder 单线程派活 / 可逆 DLP↔隐私边界 / Arena 盲测+行级 Diff↔核实环节 / 8 大 IM 含个人微信+审批卡↔WeChat 入口与事前闸）。
+- **图片**：5 张（img-1.png / img-2.gif / img-3.png / img-4.png / img-5.png）落盘 `assets/2026-12-24-MateOne编程CLI工作台/`，均 `![[...]]` 引用，图注仅转原文/中性描述，未编图内文字。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `503 → 504`；`README.md` 技能文档行与快速入口行 `503 → 504`，顶部「最后更新」已是 2026-12-24；⚠️ 派活单写「502 → 503」，但开工时磁盘/README/导航已为 503（SuperWork 已提交）→ 按磁盘重算与两处 header 实写 **504**；库根未新建文件；无占位符。
