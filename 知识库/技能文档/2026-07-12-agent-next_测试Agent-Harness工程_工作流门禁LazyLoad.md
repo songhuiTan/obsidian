@@ -11,6 +11,9 @@ source: 微信公众号 CyberCosmos
 author: Phoenine
 date: 2026-07-12
 status: completed
+related:
+  - 技能文档/2026-12-23-Testilot-AI测试工作台-六入口与知识库-晨晨爱测试
+  - 技能文档/2026-12-23-AI测试Skill实战大全-20例与7大工作流-晨晨爱测试
 ---
 
 # agent-next：把测试 Agent 接进流水线——工作流、门禁与 Lazy Load 的 Harness 实践
@@ -206,3 +209,8 @@ state.json 核心字段：`entry/phase`（位置）、`workflow`（审计路径�
 - 微信公众号：CyberCosmos 原创
 - 作者：Phoenine
 - 原文：https://mp.weixin.qq.com/s/up4IzyXimoVn_5D4n1RaiQ
+
+## 相关归档
+
+- [[技能文档/2026-12-23-Testilot-AI测试工作台-六入口与知识库-晨晨爱测试]] —— 测试工程师自建 AI 测试工作台（六入口 + 知识库），开源项目实测。
+- [[技能文档/2026-12-23-AI测试Skill实战大全-20例与7大工作流-晨晨爱测试]] —— AI 测试 Skill 四层作战地图与 7 大工作流。

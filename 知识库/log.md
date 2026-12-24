@@ -881,3 +881,13 @@
 - **互链**：本篇链 10 篇旧文；10 篇旧文（12-16 FDE WorkBuddy / 12-20 RAG 交付实录 / 12-10 MCP只是便桥 / 12-22 aide / 12-22 检查点 Go / 12-22 agentic-awesome-skills / 12-17 Agent 岗面试 30 题 / 11-29 转 FDE 作战手册 / 12-22 Agnes Harness / 12-23 dsh-web）补 frontmatter `related` + `## 相关归档` 回链，正文一字未动（12-10 篇原无「相关归档」小节，本次新建）。
 - **图片**：76 张直链经 `curl -sL -A <iPhone UA>` 下载本地化至 `assets/2026-12-23-AI系统与企业IT集成/img-1.png` ~ `img-76.png`，**实际落盘 76/76**（约 19 MB；img-33 / img-49 为 1080×277 的窄图）。
 - **导航与计数**：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加一行；`README.md` 与 `快速导航.md` 计数同步 **498 → 499/499**（磁盘 `find 技能文档 -name '*.md'` 重算 498 → 新增 1 = 499）；`log.md` 追加本记录；库根未新建文件；无占位符。
+
+## 2026-12-23 归档（+2 → 501）· 同作者两篇（晨晨爱测试）
+
+- **新增 A**：`技能文档/2026-12-23-Testilot-AI测试工作台-六入口与知识库-晨晨爱测试.md` — 原文《35岁测试搭了一个工作台搞定Bug分析、用例生成、日志排查，测试效率翻了3倍》，author 原文未署名，公众号「晨晨爱测试」，source_url `rhu0y-lQJ8sep2PdoNo2AA` / publish_time **2026-09-01 16:40**，原文 5,064 字符 / 3,264 汉字 / 7 图 / 6 段 Prompt 代码块（逐字保留）。原文正文拼作 **Testilot**、仓库名与标题作 **TestPilot**，正文加 `> 归档按：` 说明。
+- **新增 B**：`技能文档/2026-12-23-AI测试Skill实战大全-20例与7大工作流-晨晨爱测试.md` — 原文《AI测试Skill实战大全，我压箱底的20+个案例和工作流，夯爆了！》，author 原文未署名，公众号「晨晨爱测试」，source_url `CpLvJZRQ5xCIaPbhC2_gBw` / publish_time **2026-12-21 16:30**，原文 6,499 字符 / 3,547 汉字 / 7 图；**无 GitHub 链接**（文末「评论区留言【Skill】或 666 领取」）；ASCII 作战地图代码块 + 12 个 Skill 逐条保留。
+- **实测仓库（A）**：`summerliu90/lemon-TestPilot` 归档日实测 **⭐59 / fork 18 / issues 0 / 无 license / language JavaScript / 建库 2026-08-20 / 推送 2026-12-23 / desc「个人测试者的工作台」**；原文称 Vue3+Element Plus / FastAPI+LangChain / SQLite，保留原文并补「GitHub language 字段为 JavaScript」；「版本 1.0 源码已打包」「一份 Skill 源文件」「设计文档《AI测试工作台设计｜（附平台源码）》」均标「原文称」未核实。
+- **查重**：`Testilot` / `TestPilot` / `lemon-TestPilot` / `summerliu90` / `lemon-bug-analyser` / `lemon_testcase` / `晨晨` 在 `技能文档/` 均 0 命中 → **全新，新增 2 篇，不合并**。
+- **互链**：A ↔ B 双向互链（同作者同一套东西：A 工作台 / B Skill 与方法）；两篇各链 3 篇旧文（`2026-10-20-AI写的代码谁来验` / `2026-10-18-e2e-Agent驱动端到端测试` / `2026-07-12-agent-next_测试Agent`），3 篇旧文补 frontmatter `related` + `## 相关归档` 回链，正文一字未动。两篇均含 `## 这篇对你的价值` 4 组对照（kb-delegate-qoder / 500 篇库 / 单核按序派活 / verify）。
+- **图片**：A 7 张 → `assets/2026-12-23-TestilotAI测试工作台/img-1.png`~`img-7.png`（img-1=img-2、img-5=img-7 md5 一致）；B 7 张 → `assets/2026-12-23-AI测试Skill实战大全/img-1.png`~`img-7.png`；共 **14/14 落盘**，`curl -sL -A <iPhone UA>` 下载，未联网抓取正文；图注按归档时实际查看的图内内容写，未编造。
+- **导航与计数**：`快速导航.md`「🛠️ 工具与实用技能」置顶加两行；`README.md` 与 `快速导航.md` 计数同步 **499 → 501/501**（磁盘 `find 技能文档 -name '*.md'` 重算 499 + 新增 2 = 501）；`log.md` 追加本记录；库根未新建文件；无占位符。
