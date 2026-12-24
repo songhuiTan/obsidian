@@ -901,3 +901,15 @@
 - **互链**：链 4 篇旧文（12-22 agentic-awesome-skills / 12-22 gemini-skills / 12-23 dsh-web / 12-22 aide），均在 frontmatter `related` 与正文 `## 相关归档`；含 4 组「这篇对你的价值」对照（AI 编程工作流↔派 qoder / 本地审核再提交 PR↔verify+commit / two-pass 脱敏↔隐私边界 / 三套宿主清单↔gemini-skills「一份规范 + 多宿主薄壳」）。
 - **图片**：原文无图，未建 assets 目录、未编造图片。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `501 → 502`，末尾「最后更新」改 2026-12-24；`README.md` 技能文档行与快速入口行 `501 → 502`，顶部「最后更新」改 2026-12-24；库根未新建文件；无占位符。
+
+## 2026-12-24 归档（+1 → 503）
+
+- **新增**：`技能文档/2026-12-24-SuperWork-超级工坊-开源离线企业级Agent平台-DionysusLabs.md` — GitHub 仓库研究 `DionysusLabs-AI/superwork`（SuperWork 超级工坊，Apache-2.0，官网 funnyai.cloud），用户指定 URL。
+- **口径核实（归档日 2026-12-24 GitHub API 实测）**：**11⭐ / 6 fork / 0 watcher / 0 open issue / 0 release / 0 tag** / Go 主语言 / 建库 2026-12-22T08:58:04Z / 最近推送 2026-12-24T11:34:16Z / size 481 KB / 162 blob / 15 commits / 1 contributor（`DionysusLabs-AI`，个人账号 2026-12-22 08:35 创建、1 个公开仓库）；shallow clone 实测 Go 59 文件 17,409 行、JSX 4,754 行、Python 1,026 行、SQL 791 行、`internal/` 31 包、9 个 `*_test.go` 共 478 行、无 `.github/` 无 CI；e2e 三脚本 `assert_eq/assert_contains/ok` 调用 172 处（README/官网称 127 项，未实跑）。
+- **内容**：架构 = Go 1.25 单体（Gin+pgx+goose）+ React 19 控制台 + Python docengine + PG16/pgvector + Valkey 8 + SeaweedFS 5 容器，`--profile code` 加 code-sandboxd；12 篇 ADR（0001–0012）+ docs/01–03；可迁移六条 = Invoke 单一治理管线 / 审批幂等键 `(run_id,tool_call_id)`+检查点恢复 / 审计哈希链（pg_advisory_xact_lock + sha256 + append-only 触发器 + `/audit/verify`）/ PG-only 知识库（pgvector HNSW + 中文全文 + RRF k=60 + ACL 前置过滤 + degraded 降级）/ 契约优先 5 schema + 6 SPI + Pack 禁 fork / capabilities 渐进暴露。
+- **缺口（REJECTED 不采信为已实现）**：`parallel_sub_agents` 全仓库仅 README 一处；6 个内置技能无代码无种子；`plugin-daemon`/`.swpkg`/`/rt/` 零命中、`cmd/plugin-*` 与 `plugins/` 404、官方 contract-review 与 bidding 仅有 `pack.yaml` + `evals/manifest.yaml`；README 链接的 `docs/05-代码优先插件方案.md` 与 `docs/agent-status-and-roadmap.md` 404。
+- **矛盾（NEEDS_REVIEW）**：① README「没有商业版/付费墙/功能阉割」vs ADR-008「核心 Apache-2.0 + `ee/` 商业」+ `pack.yaml` `license: commercial-pack` + docs/01 定价（合同审查 15–40 万/年、招投标 60–150 万/项目）；② 离线自述 vs `install.sh` 首次源码安装需 `npm ci` + `go mod vendor`（仓库无 `web/dist`、`vendor/`）；③ 模式数 4/5/6 三处不一；④ 节点数 21 vs workflow.go 28 个 case 标签；⑤ docs/02 的 sqlc/otel/固定 zhparser vs go.mod/compose 实际。12-22 提交重写 README「open-source positioning」、12-24 提交删客户名/竞品对比（ADP/Dify/RAGFlow/新点招采进宝/讯飞/实在智能/旧 `sorastack` 仓库）。
+- **查重**：`SuperWork` 0 / `superwork` 0 / `超级工坊` 0 / `Dionysus` 0 / `SoraFoundry` 0 / `WorkFoundry` 0 / `sorastack` 0 / `契约优先` 0 → 全新，不合并、不拆分。
+- **互链**：链 6 篇旧文（12-16 MaxKB V3 / 11-08 Astron Agent / 12-23 AI系统与企业IT集成 / 12-15 DSH 0.3 / 12-12 Weftrix / 12-22 aide），均在 frontmatter `related` 与正文 `## 相关归档`，未改旧文正文。
+- **图片**：无（纯仓库研究，未引用官网截图，未建 assets 目录）。
+- **导航与计数**：`快速导航.md`「🏢 企业级 AI & AIOps」置顶加一行，header `502 → 503`；`README.md` 技能文档行与快速入口行 `502 → 503`，顶部「最后更新」已是 2026-12-24；磁盘 503 / 导航 header 503 / README 503 三处一致；库根未新建文件；无占位符。
