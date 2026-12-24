@@ -924,3 +924,13 @@
 - **互链**：链 5 篇旧文（12-23 dsh-web / 12-22 aide / 12-21 Orca 五层架构 / 12-22 检查点断点恢复 / 12-22 gemini-skills），均在 frontmatter `related` 与正文 `## 相关归档`；文末 4 组「这篇对你的价值」（Git Worktree 并行↔qoder 单线程派活 / 可逆 DLP↔隐私边界 / Arena 盲测+行级 Diff↔核实环节 / 8 大 IM 含个人微信+审批卡↔WeChat 入口与事前闸）。
 - **图片**：5 张（img-1.png / img-2.gif / img-3.png / img-4.png / img-5.png）落盘 `assets/2026-12-24-MateOne编程CLI工作台/`，均 `![[...]]` 引用，图注仅转原文/中性描述，未编图内文字。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `503 → 504`；`README.md` 技能文档行与快速入口行 `503 → 504`，顶部「最后更新」已是 2026-12-24；⚠️ 派活单写「502 → 503」，但开工时磁盘/README/导航已为 503（SuperWork 已提交）→ 按磁盘重算与两处 header 实写 **504**；库根未新建文件；无占位符。
+
+## 2026-12-24 归档（+1 → 505）
+
+- **新增**：`技能文档/2026-12-24-Mira-多Agent工作台-号池与AFV明文落盘-Novus十四.md` — 公众号「Novus十四」·Novus十四（publish_time 2026-12-24 14:16，原文 4,070 字符 / 2,259 汉字 / **12 图** / 1 张 md 表，图片本地化，未联网抓取）：**Mira — 多 Agent 工作台（号池 / AFV 明文落盘 / 跨会话 @ 派活）**。
+- **性质**：⚠️ **商业闭源产品**（官网 mira.pro/zh；mirasim.ai/zh 301 跳转），无 GitHub 仓库可实测 → frontmatter 不列 repo / stars / license，type 用 `产品实测`；「Product Hunt 日榜第一」为原文称（配图 img-1 为 PH 页面截图，显示 Day Rank #1）；「AFV」原文未展开全称，照原文不猜。
+- **内容**：① 原有 Claude Code / Codex / Antigravity / DeepSeek / Kimi 订阅号或 API Key 直接登录 Mira（原账号额度、平台不另收费、不动本机配置）；一键导入本机模型接口/环境变量与 Cursor/Orca/T3 Code 老项目与历史会话；同平台多订阅号进同一号池、快撞限速自动切换；Mira 额度池一份余额混切各家旗舰；② 实测三路：Codex + AGY 走本机订阅、DeepSeek 走 Mira 个人额度；AFV 本地明文落盘 + 开工前 `schema.md` 锁死文件归属 → 三会话 19 秒内派发（DeepSeek 42 卡 + 10 结局 / Codex engine.js 55 秒 / AGY 界面 4 分多钟）；③ Codex 模拟 1,000 局：Round 0 通关率 83.20% / 保底 65.38% / 12 种普通结果仅 10 → 跨会话 @DeepSeek 调数 → Round 1 50.50% / 47.92% / 12 种全覆盖 / 271 回合对齐；AGY 内置浏览器桌面 + 390×844 竖屏测试、900×1500 海报自检，自修浅黄 Emoji 闪电→深墨色 SVG；「会话全景」一屏看进度与花费、待确认收件箱；④ 手机追发需求（滑卡按钮区 20% / 隐藏彩蛋 / 13 结局专属海报）不到 4 分钟回传；Token 表照原文 md 表格保留。
+- **查重**：`Mira` 0 / `mirasim` 0 / `mira.pro` 0 / `Novus十四` 0 / `会话全景` 0（`AFV` 1 篇命中但非同题）→ 全新，新增 1 篇、不合并。
+- **互链**：链 5 篇旧文（12-24 MateOne / 12-21 Orca 五层架构 / 12-23 dsh-web / 12-22 aide / 12-22 检查点断点恢复），均在 frontmatter `related` 与正文 `## 相关归档`；文末 4 组「这篇对你的价值」（Mira bot 派发↔Hermes 派 qoder / 跨会话 @ 无人中转↔他的人工中转 / 会话全景↔dispatch status / schema.md 锁文件归属↔多单并行怕冲突）。
+- **图片**：12 张（img-1~img-12，img-2 为 GIF）落盘 `assets/2026-12-24-Mira多Agent工作台/`，均 `![[...]]` 引用，图注仅转原文/读图描述，未编造图内内容。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `504 → 505`；`README.md` 技能文档行与快速入口行 `504 → 505`，顶部「最后更新」已是 2026-12-24；磁盘 505 / 导航 header 505 / README 505 三处一致；库根未新建文件；无占位符。
