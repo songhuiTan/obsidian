@@ -17,6 +17,7 @@ tags:
   - 信息茧房
   - 记忆
 related:
+  - 技能文档/2026-12-25-卡兹克12个常用Prompt合集-五场景-卡兹克
   - 技能文档/2026-06-28-Matt Pocock Teach Skill学Loop Engineering-学习方法论.md
   - 技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE.md
   - 技能文档/2026-11-04-Agent-Autoloop-卡兹克开源Agent自动化系统.md
@@ -367,6 +368,7 @@ related:
 
 ## 相关归档
 
+- [[技能文档/2026-12-25-卡兹克12个常用Prompt合集-五场景-卡兹克]] —— ⭐⭐⭐⭐ **必链 · 同作者 Prompt 合集（12 条）**：12-25 归档的是卡兹克 2026-08-21 的旧文，把 12 个最常用 Prompt 分成问清问题 / 学习 / 解决问题 / 决策 / 认识自己五大场景；其中「双层解释法」「反向拆解」「横纵分析法」「事实核查」是学习场景的 4 条 Prompt，与本篇 ZPD 每日选题法同属他的 Prompt 方法论。
 - [[技能文档/2026-06-28-Matt Pocock Teach Skill学Loop Engineering-学习方法论]] —— ⭐⭐ **必链 · 同讲 ZPD**：6 月那篇从 Matt Pocock 的 `/teach` Skill 讲到 Zone of Proximal Development（舒适区 / 最近发展区 / 恐慌区，每课都落在最近发展区）；本篇是卡兹克把同一个概念拿去做「每日推送选题」的难度约束——**概念相同，用法不同（teaching skill vs 每日推送）**。
 - [[技能文档/2026-12-21-AgentHarness工程拆解-模型之上的系统层-PlanExecuteVerify与AHE]] —— ⭐ **必链 · 上下文是稀缺资源**：你的知识库边界 = 你认知的边界；把「已有的知识」喂给 AI 找盲区，本质是一次上下文交易。
 - [[技能文档/2026-12-08-100倍Prompt-一句话让AI跳出局部最优]] —— **同作者卡兹克 · 同为 Prompt 方法论**：那篇是「一句妄想式提示词跳出局部最优」（优化场景），本篇是「ZPD 约束下的每日认知拓展」（学习场景）。
