@@ -31,6 +31,7 @@ related:
   - 技能文档/2026-12-10-Qwen4本地实测-16GB-Mac-mini驱动四大Coding-Agent.md
   - 技能文档/2026-12-22-AgnesHarness-FDE框架-大小脑分工与TTT-RSI-findyi.md
   - 技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659.md
+  - 技能文档/2026-12-25-floorplan-Codex代码库透视眼-可点开的交互地图-芋道源码.md
 ---
 
 # gemini-skills — 谷歌官方 Gemini 技能库（渐进披露 + 四个暗坑）
@@ -379,6 +380,7 @@ migration.md 里那条实测原话，值得单独抄进派活桥：
 
 ---
 - [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **渐进披露对照**：gemini-skills 的 `SKILL.md` 三段渐进披露（docs 层）↔ dsh-web 梁神模式的 `tool_activate` 按需分页恢复工具链（tools 层），同一思想的两种落点。
+- [[技能文档/2026-12-25-floorplan-Codex代码库透视眼-可点开的交互地图-芋道源码|2026-12-25 · floorplan：把代码库变成一张能点开的交互地图]] —— ⭐ **必链 · 「别一次性给全」**：gemini-skills 的渐进披露是 **docs 层**按需加载；floorplan 的地图是**结构层**按需下钻（首屏全貌 → 双击钻入 → 只留相关节点的聚焦小地图）。同一个思想落在两个层上。
 
 ## 归档日志
 
