@@ -40,9 +40,43 @@
               "icon": "lucide-file",
               "title": "agentscope开发一个mini-workbuddy(一)"
             }
+          },
+          {
+            "id": "128df3f2d99222dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/mac/Documents/workplace/agentscope_workbuddy/docs/agentscope开发一个mini-workbuddy(一).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "agentscope开发一个mini-workbuddy(一)"
+            }
+          },
+          {
+            "id": "dd37bf30e74eb42c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/mac/Documents/workplace/agentscope_workbuddy/docs/agentscope开发一个mini-workbuddy(二).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "agentscope开发一个mini-workbuddy(二)"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -206,7 +240,7 @@
       "bases:新建数据库": false
     }
   },
-  "active": "9d7f062f9c98c79c",
+  "active": "dd37bf30e74eb42c",
   "lastOpenFiles": [
     "file:/Users/mac/Documents/workplace/agentscope_workbuddy/docs/ONBOARDING.md",
     "file:/Users/mac/projects/oh-my-hermes-app/AGENTS.md",
