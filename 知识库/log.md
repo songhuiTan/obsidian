@@ -1027,3 +1027,13 @@
 - **图片**：8 张全落盘 `assets/2026-12-26-Alma-yetone全栈开源/`（img-01~06.png + img-07~08.gif，file 校验有效）；原文 X 视频（mpvid wxv_4842143517936418818）未下载，正文占位标注。
 - **互链**：`related` + `## 关联阅读`：11-12 Magpie（同作者必链）/ 12-25 OrcaBots / 12-24 Mira / 12-25 Mira Swarm / 12-25 边界比能力更早。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `513 → 514`（磁盘重算 514 = 499 顶层 + 15 子目录）；`README.md` 技能文档行与快速入口行 `513 → 514`、顶部「最后更新」→ 2026-12-26；两处 header 已复读确认一致；库根未新建文件；全文无占位符。
+
+## 2026-12-27 归档（+1 → 515）
+
+- **新增**：`技能文档/2026-12-27-FDE必掌握的AI-Agent技术栈-FastAPI-LangGraph-Multi-Agent-RAG-智能体AI.md`（公众号「智能体AI」，publish_time 2026-12-27 08:00，appmsg_type 9，url https://mp.weixin.qq.com/s/3YYduqQJarov0cMSoJZtkw）。一人独立开源的 AI 多模态 Agent 图书推荐与阅读规划系统：Vue3 + FastAPI + Tortoise ORM + LangChain + LangGraph + Chroma + NumPy + Pillow。
+- **实测**：Gitee 仓库 `gitee.com/ai_agent/bookshop`（非 GitHub）⭐0 / fork 0 / Apache-2.0 / 建库 2026-12-05 20:15 / 最后推送 2026-12-06 13:27 / description 为空；站点 HTTP 200，Gitee API stargazers_count 0 / forks_count 0 → 几乎全新、零 star。原文数字（Python 3.10+/3.11、Node 18+、MySQL 5.7+/8.0、127.0.0.1:9090、localhost:5173、6 条历史、9 个工具、PBKDF2/HMAC-SHA256、Chroma+NumPy、OpenLibrary）均照原文未核实。
+- **溯源红线**：原文 12 节 + 5 张 md 表（技术栈 9 行 / 工具 9 行 / 记忆 4 行 / 安全 9 行 / 降级 5 行）+ 全部代码块（原 `...python` 等抽取残留统一改为标准 ``` 围栏）+ 5 处引用块金句 + 3 张图本地化，逐段照抄；原文「只是示意 / 并非项目实际接口的返回值 / 以项目接口实现为准」免责说明全部保留；补充仅 `> 归档按：` 3 行 + 实测节 + 「这篇对你的价值」4 组对照 + 关联阅读。
+- **查重**：`bookshop` 0 / `gitee.com/ai_agent` 0 / `Tortoise ORM` 0 / `n-gram` 0；`智能体AI` 19 篇为同公众号其它文章；`Supervisor` 6 / `InMemorySaver` 1 / `PBKDF2` 1 为别处提到 — 非本篇。**判定：全新，新增 1 篇。**
+- **图片**：3 张全落盘 `assets/2026-12-27-FDE-Agent技术栈bookshop/`（img-01.png 1080×616 / img-02.png 1080×720 / img-03.png 1080×720，file 校验有效）。
+- **互链**：`related` + `## 关联阅读`：12-25 FDE（必链）/ 12-25 边界比能力更早（必链）/ 07-14 LangGraph Checkpoint 08（必链）/ 12-26 Alma / 12-24 MateOne。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `514 → 515`（磁盘重算 515 = 500 顶层 + 15 子目录）；`README.md` 技能文档行与快速入口行 `514 → 515`、顶部「最后更新」→ 2026-12-27；两处 header 已复读确认为 515/515；库根未新建文件；全文无占位符。
