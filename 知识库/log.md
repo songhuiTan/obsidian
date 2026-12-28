@@ -1047,3 +1047,12 @@
 - **查重**：`CreatorHub` 0 / `creatorhub` 0 / `3441293738` 0 / `矩阵群发` 0 / `程序小孟` 0 / `指纹浏览器` 0 / `AdsPower` 0；`springmeng` 1 篇 = 2026-06-24 AI智能批改作业系统（同作者不同项目）；同赛道不同项目 2026-06-15 Inspiria（`coracoo/insprira`，RedFox 数据源）与 2026-09-25 Kuhakucai 三件套 — **判定：全新，新增 1 篇**，四篇互链已在 frontmatter `related` + `## 关联阅读` 写明区别。
 - **图片**：4 张全落盘 `assets/2026-12-27-CreatorHub自媒体矩阵/`（img-01 1080×459 / img-02 1080×1059 / img-03 1080×862 / img-04 1080×677，`file` 校验均为有效 PNG），正文按 @@IMG0@@~@@IMG3@@ 原位置引用。
 - **导航与计数**：`快速导航.md`「🛠️ 工具与实用技能」置顶加一行，header `515 → 516`（磁盘重算 516 = 501 顶层 + 15 子目录）；`README.md` 技能文档行与快速入口行 `515 → 516`、顶部「最后更新」维持 2026-12-27；两处 header 已复读确认 516/516 一致；库根未新建文件；全文无占位符（`grep -cE 'TODO|待补|占位|回填中'` = 0）；`## ` 小节 11 个、验收锚点 13 项逐个 ≥1。
+
+## 2026-12-28 归档（+1 → 517）
+
+- **新增**：`技能文档/2026-12-28-用AI-Agents结构化2亿份混乱PDF-样本分析到全量处理-FinePDFs.md`（公众号「AI大模型观察站」·AI研究生，publish_time 2026-12-28 10:41，appmsg_type 9，url https://mp.weixin.qq.com/s/ssgTVjhXdbdxKkjORhqd9Q）。FareedKhan-dev 用 12 个 Qwen agent 把 2.069 亿份 FinePDFs 英文 PDF 结构化：样本分析 → 写程序 → 密封考试 → 全量处理。
+- **实测**：`FareedKhan-dev/big-data-ai-agents` ⭐3 / fork 0 / issues 0 / MIT / Python / 建库 2026-12-20 06:19 / 最后推送 2026-12-20 08:11 / 无 release / size 11,003KB / 200 文件 / Python 3.12+ / GitHub Actions tests badge；README 补充数字（206,917,202 份 / 2.48 TB / 约 30% OCR / 21,900 GPU 小时 / 12 agent 读约 15,600 份 / 19 种类型 49 程序 / A6000 48GB + 28 vCPU 11.77h / lake 8,068,000 份 14.28 GB Parquet / index 206,916,202 行 5.07GB / 1,000 份未读 / v2 F1 0.420 3.36ms 386.7 正确值每 GPU 秒 / v1 0.407 / 4B 0.695 / index 0.192 / 72 倍 46 倍 / PPI 55.8% 53.8%–57.7% 3,400 judged）+ 7 条密封预测表 + 12 agent 表（Qwen 全系）+ 11 步流水线表 + 32M Ettin tagger + conductor SQLite 状态机 + 2 notebook + What makes it different 5 条，均写进「归档日实测」节。
+- **溯源红线**：原文 23,548 字符 / 6,609 汉字全文逐段保留（19 块内容 + 9 条已知限制 + 五个信任问题 + agent 定义原话）；原文 0 md 表 / 0 围栏，抽出的 20 段代码只补 ``` 围栏、不改内容；小节标题从行内粘连处拆出；补充仅 `> 归档按：` 2 行 + 实测节 + 「这篇对你的价值」4 组对照 + 关联阅读。
+- **查重**：`FinePDFs` 0 / `big-data-ai-agents` 0 / `refinery` 0 / `密封考试` 0 / `gold set` 0 / `tagger` 0 / `prediction-powered` 0 / `Evaporate` 0；`FareedKhan` 3 篇（07-06 实测 17 种 Agentic Loop / 06-17 近零幻觉 RAG / 07-12 千万文档 RAG）为同作者不同项目 → **判定：新增 1 篇**，07-06 等三篇 + 12-25 边界比能力 + 12-27 FDE + 12-24 MateOne 已双向/单向关联。
+- **图片**：32 张全落盘 `assets/2026-12-28-2亿份PDF-AI-Agents结构化/`（img-01~img-32，10 张 PNG + 22 张 GIF，`file` 校验均为有效 GIF89a/PNG），正文按 @@IMG0@@~@@IMG31@@ 原位置引用。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `516 → 517`（磁盘重算 517 = 502 顶层 + 15 子目录）；`README.md` 技能文档行与快速入口行 `516 → 517`、顶部「最后更新」→ 2026-12-28、快速导航末尾日期同步；两处 header 已复读确认 517/517 一致；库根未新建文件；全文无占位符。

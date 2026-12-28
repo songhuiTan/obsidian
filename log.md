@@ -965,3 +965,98 @@
 - **(E)** 根目录 5 个空文件是否删除
 - **(F)** raw/ 7 个 sha256 基线是否重建
 - **(G)** `index.md` 来源映射表（技能文档 36→460）与头部日期是否刷新（纯格式，可授权绿灯）
+
+## [2026-12-28] lint | 第26次健康检查 — 每周例行（双 Wiki 层）
+
+- 扫描：A 层 vault 根 24 页（16 entities + 6 concepts + 0 comparisons + 2 queries）+ B 层 `知识库/` 内 32 页（14+13+5+0）+ Layer 1 技能文档 516 篇（501 顶层 + 15 子目录）+ raw/ 7 文件
+- ⚖️ **两层均零改动**：A 层 md5 聚合 `9ce5006a…`、B 层 `e4128d48…` — 与第 25 次逐字节相同（本轮 lint 为纯巡检，无摄入）
+- ⚖️ **Layer 1 增长**：技能文档 460 → **516**（+56，README / 快速导航 / 磁盘三方一致 ✅）；`知识库/` 全部 md 570
+- 🔧 **本轮 lint 脚本修正（会影响后续周）**：① 页面 slug 一律用 `basename[:-3]` 剥 `.md`，**不得用 `os.path.splitext`** —— 它会把 `deerflow-2.0` 的 `.0` 当扩展名，误报该页为断链+孤儿（首版报告已更正）② 入站链接统计按「小写 + 空格→连字符」归一，否则 B 层 `[[Claude Code]]` 式互链会被全数误判为断链/孤儿
+
+### 🔴 严重
+
+**1. 断链 — A 层 12 目标 / 17 处（与第 24/25 次逐条一致，持平）**
+- `skill-development` ×3（book-to-skill:46 / skilldag:50 / openspace:45）
+- `openai` ×2（知识蒸馏:34 / anthropic:31）· `knowledge-management` ×2（book-to-skill:47 / compound-engineering:33）· `gstack` ×2（myharness:23,44）
+- 单发：`wikilink`（llm-wiki-pattern:41，反引号内误报 · 建议改纯文本）· `harness-architecture`（neuro-symbolic-ai:45）· `moonshot-ai`/`xai`（知识蒸馏:33,36）· `stitch-2.0`（claude-code:33）· `instreet`（openclaw:45）· `agent-reach`/`bb-browser`（opencli:46,47）
+
+**2. 断链 — B 层 11 目标 / 64 处（上轮 13/63，↓2 目标）**
+- 显示名当 slug **9 个 / 62 处**：`Claude Code`×14、`WorkBuddy`×11、`Trellis`×10、`OpenClaw`×8、`Hermes Agent`×6、`OpenSpace`×6、`PilotDeck`×3、`OpenDev`×2、`CoreCoder`×2 — 小写页 9/9 全部存在，**一次批量替换可清零**
+- **缺 `技能文档/` 前缀 2 处（上轮 4 处，✅ 已修 2）**：`concepts/memory-systems.md:53` → `2026-12-13-Cognee-Agent长期记忆知识图谱-开源记忆平台`、`entities/workbuddy.md:70` → `2026-12-10-MCP只是便桥-实施顾问如何把ERP+AI做成业务功能-老丁`（目标文件均在 `技能文档/`）
+- 上轮的 `DeerFlow`/`Superpowers` 两个真缺失已不再出现（✅ 已处置）
+
+**3. 红绿灯违规（红灯）**
+- A 层 **24/24 页 `confidence: high`** 无一获人工签字（**第 26 周**）
+- A 层 2 个 queries 页 AI 单方面归档未审批（第 26 周）
+- B 层 **32/32 页 `confidence: medium`** — AI 单方面定性，需小谭确认
+
+### 🟡 高
+
+**4. `updated` 字段系统性未 bump（本周最重要的新发现）**
+- **B 层 32/32 页 `updated:` 全部仍是 `2026-07-21`**（160 天），但文件 mtime 显示 **20 页在 12 月被改过**（18 页 mtime 2026-12-15 + `concepts/hitl.md` 12-10 + `concepts/memory-systems.md` 12-13）— `git log` 亦证实提交 `7fc8aa5`(12-15) 触达这批 wiki 页 — **改了正文但不 bump updated**，直接违反 SCHEMA「更新页面必须同步更新 updated 日期」
+- 后果：过期判定已失真 —— 上轮报「22/32 超过 90 天」，本轮 **32/32 全部过期**（分母上全部命中，因为日期一次没动过）
+- 需修：上述 20 页的 `updated` 应回填为实际改动日（按 mtime：18 页 → 2026-12-15，`hitl` → 12-10，`memory-systems` → 12-13）
+
+**5. 文档失同步**
+- `SCHEMA.md`（vault 根）Tag Taxonomy 缺 **16 个 A 层在用标签**：`model`×4、`cli`×3、`research`×2、`multi-agent`、`lab`、`ai-coding`、`platform`、`browser`、`orchestration`、`optimization`、`api`、`configuration`、`customization`、`technique`、`china`、`cloud`
+- `知识库/SCHEMA.md` 标签合规度**大幅改善**：在用 22 个标签仅 **`governance`×1 未入 taxonomy**（上轮 16 个）
+- `知识库/SCHEMA.md` Layer 1 描述写「技能文档 182 篇」→ **实际 516 篇（落后 334 篇）**
+- `知识库/index.md` 头部「最后更新 2026-07-21 | 总页数 32」— 日期陈旧（160 天）；来源映射表「技能文档 269 篇」→ 实际 516
+- 根 `index.md` 头部「总页数 24 / 最后更新 2026-09-28」— 日期过期 91 天，计数正确 ✅
+- 根 `index.md` 来源映射表：技能文档标 **36** → 实际 516；教程指南标 3 → 实际 5；复盘日记标 3 → 实际 2
+
+**6. 过期内容（黄灯「过时内容作废」，待人类裁决）**
+- A 层 **24/24 页超 90 天**（上轮 21/24）：13 页 2026-05-05（**237 天**）、6 页 2026-06-04（207 天）、2 页 2026-08-17（133 天）、3 页 2026-09-14（105 天）— 上轮 21 页 → 本轮 24 页，`hindsight.md` 与 2 个 queries 页已跨过 90 天线
+- B 层 **32/32 页 `updated: 2026-07-21`**（160 天）— 实际 12 月有 12 页改过正文（见 §4），是元数据未更新，非内容陈旧
+- 结构性停更：A 层 **11 周零摄入**（最新 mtime 2026-10-12）
+
+**7. 孤儿页（无 wiki 层入站链接）**
+- A 层 **7 个（与上轮持平）**：`book-to-skill`、`coze`、`langgraph`、`neuro-symbolic-ai`、`openclaw-web-search-tools`、`skilldag`、`wechat-access-methods`
+  - 注：`deerflow-2.0` 本轮曾被脚本误报孤儿+断链 —— 成因是 `os.path.splitext('deerflow-2.0')` 把 `.0` 当扩展名。**已改用 `basename[:-3]` 修正，该页有 4 处入站链接，非孤儿亦非断链**
+- B 层 **8 个（大小写不敏感口径）**：`agent-observability`、`agentscope-vs-langgraph`、`claude-code-vs-codex`、`context-engineering`、`harness-framework-comparison`、`langgraph-vs-deepagents-vs-hermes`、`memory-systems`、`rag-architecture-comparison`（上轮 10 → 本轮 8，✅ 改善 2；`openclaw` 与 `pilotdeck` 已被 `openspace`/`trellis`/`workbuddy` 接回）
+  - 口径说明：B 层互链写成 `[[Claude Code]]`（显示名/大小写混用）而非 `[[claude-code]]` —— 因此**按严格 slug 匹配会误判全 32 页为孤儿**；改为「大小写+空格转连字符」归一后才得到真实的 8 个孤儿。这也是 B 层 62 处断链的同一根因
+
+**8. 索引占位（A 层）** — index.md 48 条中 **24 条指向不存在页面**（同第 24 次，逐条一致且名单与上轮相同）：agent-design-principles, agent-memory-system, agent-reach, ai-coding-practice, bb-browser, clawdbot, control-center, free-code, gstack, gstack-vs-ce, harness-architecture, harness-comparison, instreet, knowledge-management, last30days-cn, news-aggregator, obsidian-direct, playwright-scraper, retrospective-methods, skill-development, skywork-ppt, stitch-2.0, workflow-automation, zread-cli
+
+**9. raw/ 源漂移**
+- 5/7 sha256 命中 ✅；**2 个 MISS**：`hermes-full-config-guide.md`、`hermes-llm-wiki-实战-2026-04-17.md` —— 正文内嵌第二层 YAML frontmatter（抽取残留），本轮以 4 种截取口径（after1 / after2 / strip / strip+nl）均无法复现存储值 → **判定为历史基线失配**，建议重建 sha256 基线并在正文清除内嵌 frontmatter
+
+### 🟢 正常（无需处理）
+
+- **Frontmatter 必填 6 项**：A 24/24、B 32/32 全齐 ✅
+- **出站链接 ≥2**：A 24/24、B 32/32 全部达标 ✅
+- **矛盾**：两层 `contested: true` 0、`contradictions:` 0、`confidence: low` 0 ✅
+- **大页面**：无 >200 行页面 ✅；`concepts/feishu-api-access.md` 190 行（**第 22 次预警**，距阈值 10 行）
+- **B 层 index 完整性**：34 条路径式 wikilink 全部可解析（`entities/xxx` 形式，路径校验 34/34 ✅），32 页零漏登记 ✅
+- **A 层 index 完整性**：24 页全部登记 ✅（仅 24 条指向不存在页面，见 §8）
+- **Log**：A 层 37 条、B 层 65 条，均 <500 ✅
+- **知识库计数**：README 516 / 快速导航 516 / 磁盘 516 三方一致 ✅
+
+### 📊 趋势（vs 第 25 次 2026-12-14）
+
+| 指标 | 第25次 | 本次 | 变化 |
+|---|---|---|---|
+| A 层断链 | 12/17 | 12/17 | 持平 |
+| B 层断链 | 13/63 | **11/64** | ↓2 目标（缺前缀已修 2 处） |
+| A 层孤儿 | 7 | 7 | 持平 |
+| B 层孤儿（大小写不敏感口径） | 10 | **8** | ✅ 改善 2 |
+| A 层索引占位 | 24 | 24 | 持平 |
+| 过期 A/B | 21/22 | **24/32** | ↑3 / ↑10（日期未 bump） |
+| A 层 confidence high | 24 | 24 | 持平（第 26 周未签字） |
+| B 层 confidence medium | 32 | 32 | 持平 |
+| raw 漂移 | 不可核 | **2 MISS** | 基线失配已可定性 |
+| Layer 1 技能文档 | 460 | **516** | +56 |
+
+- ⚠️ **根目录残留**：`2026-06-02.md`、`2026-10-21.md`、`zai.md`、`教程指南.md`（均 0 字节）、`未命名.base`（40 B）、3 个 2 B canvas — 第 3 次提出
+- ⚠️ **脱节持续**：Layer 1 516 篇 vs A 层 11 周零摄入、B 层 32 页 `updated` 冻结在 7-21
+
+### 待决清单（第 19 次提出）
+
+- **(A)** 两套 Wiki 合并还是分工？← 不定这个，A 层 24 条占位断链无法决定（等待第 105 天）
+- **(B)** 绿灯修复包（可一次清零 🔴）：B 层 62 处显示名批量替换 + 2 处缺 `技能文档/` 前缀 + A 层 `[[wikilink]]` 改纯文本
+- **(C)** 签字：A 层 24 页 `high` + B 层 32 页 `medium` + 追认 2 个 queries 页
+- **(D)** A 层 16 个 / B 层 1 个（`governance`）未纳入标签是否补进各自 SCHEMA taxonomy
+- **(E)** 根目录 5 个空文件 + 3 个空 canvas 是否删除
+- **(F)** raw/ 2 个 sha256 基线（hermes-full-config-guide、hermes-llm-wiki-实战）是否重建 + 清除正文内嵌 frontmatter
+- **(G)** 三个 index/SCHEMA 的数字刷新：根 index（36→516、日期）、知识库 index（269→516、日期）、知识库 SCHEMA（182→516）
+- **(H)** **新**：B 层 20 个 12 月改过的页面 `updated` 是否回填为实际改动日（18 页 → 12-15，hitl → 12-10，memory-systems → 12-13）
