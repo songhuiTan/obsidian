@@ -1074,3 +1074,12 @@
 - **查重**：`军哥在干活` 0 / `codex有记忆` 0 / `跨项目永久记忆` 0；`Codex.{0,4}记忆` 仅命中 12-13 Cognee 篇的「Codex 记忆插件」提及（非同一对象）→ **新增 1 篇**；互链 5 篇（11-02 Agent 自动化系统全景为必链）。
 - **图片**：5 张抽帧落盘 `assets/2026-12-29-Codex永久记忆obsidian/`（f02/f08/f15/f22/f30.png，取自 2/8/15/22/30 秒），正文按时间点引用。
 - **导航与计数**：`快速导航.md`「🎬 视频归档（B站/YouTube/抖音）」置顶加一行，header `518 → 519`；`README.md` 技能文档行与快速入口行 `518 → 519`、顶部「最后更新」→ 2026-12-29、快速导航末尾日期同步；库根未新建文件；全文无占位符。
+
+## 2026-12-29 归档（+1 → 520）
+
+- **新增**：`技能文档/2026-12-29-20个GitHub总星数80万的AI-Agent-Skills-五层技术栈-AI研究生.md`（公众号「AI大模型观察站」·AI研究生，publish_time 2026-12-29 10:10，appmsg_type 9，原文 6,932 字符 / 2,584 汉字 / 10 图；`https://mp.weixin.qq.com/s/tZ4h1qhbWAI69glaWvu6kA`）。
+- **内容**：20 个 AI Agent Skills 按四层（研究 / 工程 / 创建 / 增长与发布）排成闭环，原文 0 表 0 围栏、命令补 ``` 围栏，下划线转义还原斜体，Ponytail 决策阶梯 7 条与 10 步工作流英文逐行保留；含「像对待代码一样对待 Skill」7 条与 `> 归档按：` 3 行。
+- **查重**：命中 ponytail 3 / last30days 3 / agent-reach 4 / fireworks-tech-graph 2 / graphify 1 / humanizer 1 / user-research 1 / deep-research 3，均为单篇视角；本篇为技术栈全景 → **新增 1 篇 + 双向互链**（4 篇必链 + 同号 12-28 FinePDFs，另附 2 篇可选）。
+- **实测（2026-12-29）**：14 个定位到唯一 repo 星数合计 873,041（约 87.3 万；原文口径 20 个约 80 万），如 graphify 166,047 / ui-ux-pro-max 174,916 / agent-reach 128,799 / understand-anything 98,112 / last30days 88,507 / humanizer 85,439；⚠️ Understand-Anything 原文命令 Egonex-AI 实测 repo 在 KnowifyLab 名下；claude-seo `coreyhaines31/marketingskills` 69,122 待核；未定位唯一 repo 的 6 个（deep-research / user-research / qmd-search / claude-seo / visual-explainer / ponytail）未编号不计入。
+- **图片**：10 张落盘 `assets/2026-12-29-20个AgentSkills五层技术栈/img-01.png`~`img-10.png`，正文按 @@IMG0@@~@@IMG9@@ 原位引用。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `519 → 520`；`README.md` 技能文档行与快速入口行 `519 → 520`，顶部「最后更新」2026-12-29、快速导航末尾日期 2026-12-29；库根未新建文件；全文无占位符。
