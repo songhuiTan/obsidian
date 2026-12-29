@@ -206,6 +206,7 @@ def _allowed_destination(ip, port):
 
 ## 关联阅读
 
+- ⭐ **[[2026-12-29-MOVO-v0.3.0发布-企业Agent补上LLM-Wiki与知识图谱-MOVO开源智能体]]** — v0.3.0 版本变更篇（2026-12-21 发布，归档日实测 **924⭐**）：知识库加 **LLM Wiki + 知识图谱**、接入飞书/钉钉/企业微信、跨会话偏好记忆、DSH Runtime Host 升 **v0.3.0-rc.2**、桌面端源码开放；本篇讲的 Sandbox / 管理后台 / 审批在 release notes 里对应「常驻隔离容器容量实时调整」等具体改动
 - [[2026-09-16-MOVO-基于DeepSeek-Harness的企业Agent平台]] — 功能层与商业定位，本篇的姊妹篇
 - [[2026-09-02-DeepSeek-Harness缓存优化-源码拆解]] — DSH 生态，成本视角
 - [[2026-10-31-Super-agent设计探索-DeepSeek-Harness团队原文]] — DSH 官方团队的能力边界自述
