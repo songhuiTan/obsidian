@@ -241,6 +241,7 @@ relay 不要求手机和桌面互相暴露端口：两边都向 **relay cell** �
 - [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— ⭐ **同对象的架构层拆解（FloraCat / 诗与沅方）**：五层架构（交互 / 编排 / 通信 / 执行 / 设施）、Mailbox 与事件驱动唤醒、四类记忆、Task 与 Dispatch 分离、权限三维度。本篇讲 worktree 实操与数据面 / 控制面，那篇补上协作层的架构全貌。
 
 - [[技能文档/2026-12-25-21分钟搭一支数字员工团队-OrcaBots全程实测-老丁888]] —— **同对象的第三方全程录屏实测（老丁888 / 钉子之家）**：Lyubomir Stoykov 的 21 分钟录屏解析，从零建 bot、接 Slack、接 GitHub、两个安全 agent 一攻一守；「嵌套编程 agent 开 PR」「PR watcher」是这篇 worktree 并行机制在 bot 视角下的实况，并给出两道权限防线（who can ask / permissions，远程 bot 不开 full access）。
+- [[技能文档/2026-12-29-4人团队怎么管上千个bot-Orca创始人内部工作法-dtsola]] —— ⭐ **同对象的创始人内部工作法（梁津晶 12-22 直播整理 / dtsola）**：4 人团队怎么管上千个 bot — bot 当同事（chief of staff / Team Triage Bot）、worktree + 模型/订阅切换 + 多台机器的真并行、三层 review（AI 互审 → 人点 Take/Skip/Needs work → 团队共享接手）与「删掉很多测试」；本篇讲 worktree 并行原理，那篇是同一机制在创始人团队里的组织方式。
 
 ## 归档日志
 

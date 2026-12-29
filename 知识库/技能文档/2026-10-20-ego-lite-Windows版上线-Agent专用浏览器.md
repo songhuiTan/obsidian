@@ -143,3 +143,4 @@ tags: [AI浏览器, egolite, Agent, 浏览器自动化, 登录态, Hermes集成,
 - 视频主页：`https://v.douyin.com/fhWQCe7BJEI/` → `https://www.douyin.com/video/7698349679792164136`
 - 官方文档（Hermes 专章）：`https://lite.ego.app/document/en/docs/windows/hermes-agent`
 - 相关：[[技能文档/2026-10-11-两个亿的操盘手把自己蒸馏成48个Skill-XYskill]]（`xy-skill-audit` 安检思路）
+- 相关：[[技能文档/2026-12-29-4人团队怎么管上千个bot-Orca创始人内部工作法-dtsola]]（2026-12-22 直播整理：Ego Lite 周坤作为社区案例出场——给人和 agent 共用的浏览器，Chrome 内核 + Node.js、space 绑定 profile 并行跑任务）

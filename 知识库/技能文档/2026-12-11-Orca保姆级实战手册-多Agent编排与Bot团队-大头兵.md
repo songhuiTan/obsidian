@@ -316,6 +316,7 @@ git add . && git commit -m "init"
 - [[2026-12-10-从0到1构建企业级AI-Agent-AI-Coding-Ontology-Harness-FDE全链路实战]] —— Harness 工程化视角
 - [[技能文档/2026-12-21-从Orca看多智能体协作办公模式设计-五层架构与通信记忆机制-FloraCat]] —— ⭐ **同对象的架构层拆解（FloraCat / 诗与沅方）**：五层架构、四种通信机制、四类记忆、四个工程设计；本篇是操作手册（怎么用），那篇讲「为什么这么设计」。
 - [[2026-12-25-21分钟搭一支数字员工团队-OrcaBots全程实测-老丁888]] —— **同对象的第三方全程录屏实测（老丁888 / 钉子之家）**：Lyubomir Stoykov 的 21 分钟录屏解析，从零建 bot、接 Slack、接 GitHub、两个安全 agent 一攻一守；本篇是中文搭建手册（四步法 + 提示词模板），那篇是照着走一遍的实况，并给出两道权限防线。
+- [[技能文档/2026-12-29-4人团队怎么管上千个bot-Orca创始人内部工作法-dtsola]] —— ⭐ **同对象的创始人内部工作法（梁津晶 12-22 直播整理 / dtsola）**：4 人团队怎么管上千个 bot — bot 当同事（chief of staff / Team Triage Bot）、三层 review、worktree/模型/机器并行、社区案例（木渡川 Personal Agent OS / Ego Lite / Super黄 内容工厂）；本篇是中文搭建手册（怎么配），那篇讲创始人自己怎么组织。
 
 ## 归档说明
 

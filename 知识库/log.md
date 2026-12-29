@@ -1083,3 +1083,12 @@
 - **实测（2026-12-29）**：14 个定位到唯一 repo 星数合计 873,041（约 87.3 万；原文口径 20 个约 80 万），如 graphify 166,047 / ui-ux-pro-max 174,916 / agent-reach 128,799 / understand-anything 98,112 / last30days 88,507 / humanizer 85,439；⚠️ Understand-Anything 原文命令 Egonex-AI 实测 repo 在 KnowifyLab 名下；claude-seo `coreyhaines31/marketingskills` 69,122 待核；未定位唯一 repo 的 6 个（deep-research / user-research / qmd-search / claude-seo / visual-explainer / ponytail）未编号不计入。
 - **图片**：10 张落盘 `assets/2026-12-29-20个AgentSkills五层技术栈/img-01.png`~`img-10.png`，正文按 @@IMG0@@~@@IMG9@@ 原位引用。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `519 → 520`；`README.md` 技能文档行与快速入口行 `519 → 520`，顶部「最后更新」2026-12-29、快速导航末尾日期 2026-12-29；库根未新建文件；全文无占位符。
+
+## 2026-12-29 归档（+1 → 521）
+
+- **新增**：`技能文档/2026-12-29-4人团队怎么管上千个bot-Orca创始人内部工作法-dtsola.md`（公众号「dtsola」·dtsola，publish_time 2026-12-22 06:00，appmsg_type 9，原文 6,206 字符 / 3,501 汉字 / 12 图；`https://mp.weixin.qq.com/s/rU84WT-SPHj3C5BCvLL3Mw`）。
+- **内容**：两小时直播整理 — **Orca 创始人梁津晶首次讲内部工作法**（4 人团队怎么管上千个 bot：bot 当同事 / chief of staff / Team Triage Bot、worktree + 模型/订阅切换 + 多台机器的真并行、三层 review「AI 互审 → 人点 Take/Skip/Needs work → 团队共享接手」、删掉很多测试、token 自由与安全边界）+ 三类社区案例（木渡川 Personal Agent OS / Ego Lite 周坤 / Super黄 内容工厂与 3 bot 3D 游戏）；文末 4 条可抄组织方式 + `> 归档按：` 3 行。
+- **查重**：`梁津晶` 0 / `WayToBot` 0 / `木渡川` 0 / `Super黄` 0 / `Personal Agent OS` 0 / `黄书精读` 0 / `Micro factories` 0 / `Fleet Monitor` 0 / `bot 主理人移交` 0 / `杨文` 0 / `dtsola` 0 → 与库内 4 篇 Orca 旧篇（10-22 / 12-11 / 12-21 / 12-25）与 Ego Lite 专篇（10-20）**对象相同、内容纯增量** → **新增 1 篇 + 5 篇双向互链**（旧文只补 `## 相关归档` 一行回链 / 10-20 补 `归档日志` 一行，正文一字未动）。
+- **实测/核验**：B 站参考视频 `BV1oPUHzfEhH`（UP 主 Orca_build）为原文所给、未能独立抓取验证；原文未给 Orca 仓库地址 → frontmatter 不写 repo/stars；原文数字（1,306 插件 / 已安装 53 / 500 多个 → 30 多个 / 6 万 UV / 90% / 10% / 4 人 / 两小时 / 好几百 VM）照原文口径标「原文称」，未独立核实。
+- **图片**：12 张落盘 `assets/2026-12-29-Orca团队内部工作法/img-01.jpg`~`img-12.jpg`（4 张 mmbiz_png 为 png，其余 jpg），按 @@IMG0@@~@@IMG11@@ 原位引用，**实际 12/12**。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行，header `520 → 521`；`README.md` 技能文档行与快速入口行 `520 → 521`，顶部「最后更新」2026-12-29、快速导航末尾日期 2026-12-29；库根未新建文件；全文无占位符。

@@ -405,6 +405,7 @@ Orca 将 **Task 和 Dispatch 分开管理，一个任务可以对应多次执行
 ---
 - [[技能文档/2026-12-23-dsh-web-DSH插件聚合生态-梁神模式与手机遥控-zhu1090093659|2026-12-23 · dsh-web：DSH 插件聚合生态]] —— **多智能体编排对照**：dsh-web 看板「1–3 层树状子任务由父会话自治派发」可对照 Orca 的 Coordinator / DAG 编排。
 - [[技能文档/2026-12-25-21分钟搭一支数字员工团队-OrcaBots全程实测-老丁888]] —— **同对象的第三方全程录屏实测（老丁888 / 钉子之家）**：Lyubomir Stoykov 的 21 分钟录屏解析，从零建 bot、接 Slack、接 GitHub、两个安全 agent 一攻一守；本篇拆架构（五层 / 四通信 / 四记忆），那篇是界面实况——SOUL / MEMORY / memory upkeep / schedule 都能亲眼看到，另有 who can ask 与 permissions 两道权限防线。
+- [[技能文档/2026-12-29-4人团队怎么管上千个bot-Orca创始人内部工作法-dtsola]] —— ⭐ **同对象的创始人内部工作法（梁津晶 12-22 直播整理 / dtsola）**：4 人团队怎么管上千个 bot — 三层 review、chief of staff、worktree/模型/机器并行、token 自由与安全边界；本篇拆五层架构理论，那篇是创始人亲口讲的组织流程与社区用户案例。
 
 ## 归档日志
 
