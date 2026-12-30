@@ -1120,3 +1120,16 @@
 - **实测/核验**：`volcengine/OpenViking` **44,262⭐ / 3,814 fork / 2,138 open issues / AGPL-3.0 / Python / 建库 2026-01-05 / 最后推送 2026-12-29 13:42**；releases：v0.6.0（2026-12-24）/ python-sdk@0.1.26 / openviking-superagent@0.6.0 / cli@0.5.8 / openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1；⚠️ 原文「Star 数已超过 44.3K+」略高于实测 44,262（两数都写、不改原文）；原文「今年 1 月开源」✅ 与建库 2026-01-05 一致。
 - **图片**：原文 0 图，未建 assets。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行、header `522 → 523`、末尾日期 2026-12-30；`README.md` 技能文档行与快速入口行 `522 → 523`、顶部「最后更新」2026-12-30；库根未新建文件；全文无占位符。
+
+## 2026-12-30 归档（+1 → 524）
+
+- **新增**：`技能文档/2026-12-30-GenericAgent-3000行代码自我进化-九个原子工具与五层记忆-芋道源码.md`（公众号「芋道源码」· author 字段原文为 `X`，publish_time 2026-12-30 09:35，appmsg_type 9，原文 5,403 字符 / 2,594 汉字 / 20 图 / 0 表 0 fence；`https://mp.weixin.qq.com/s/EIocM7eMH0rMkEKuOLcxxg`）。
+- **内容**：芋道源码对 GenericAgent 的复述 + 增量 — 百行循环（`agent_loop.py` 133 行）+ 九个原子工具（五组逐条：`code_run` / `file_read`·`file_write`·`file_patch` / `web_scan`·`web_execute_js` / `ask_user` / `update_working_checkpoint`·`start_long_term_update`）+ L0–L4 五层记忆 + 技能固化；**本篇独有**：`Morphling` 模式（吸收外部仓库能力）与 `Goal` 模式（定时间预算持续攻坚）、`TMWebdriver` 自研本地桥接 + 扩展、`mykey_template.py` → `mykey.py`、`uv venv && uv pip install -e ".[ui]"`、`python frontends/tui_v3.py` / `python launch.pyw`（Streamlit）、`python -c "import agent_loop; print('OK')"` 校验、官网 `https://gaagent.ai`、Datawhale 中文教程 `https://datawhalechina.github.io/hello-generic-agent/`、「给我点杯奶茶」「请查看你的代码并梳理我本地用得上却缺少的 Python 依赖」原文提示词。
+- **广告处理**：原文含芋道源码自有社群推广（1–3 行）、ruoyi-vue-pro（43–44 行）/ yudao-cloud（52–53 行）、知识星球推广（101–112 行 + 6 张二维码/星球图，img-15~img-20）；**不删正文、原样照录**，仅用 `> 归档按：` 标注为广告；img-16~img-20 无 caption，按行文标「原文配图（星球推广）」，未编内容。
+- **原文粘连**：`···bashgit clone https://github.com/lsdefine/GenericAgent.git` 粘连段已拆成 `bash` 围栏三行（git clone / cd / uv venv），并加 `> 归档按：`；行内命令与文件名用反引号。
+- **查重**：同对象已有 1 篇 `2026-12-02-GenericAgent-三千行核心代码的自我进化Agent.md`（冰河技术，7,114 字符）→ 判「**新增 + 双向互链**」；新篇开头 + `## 与旧篇的分工` + `## 相关归档` 链旧篇，旧篇 `## 关联阅读` 追加一行互链（正文一字未动，旧篇不删）。
+- **实测/核验**：`lsdefine/GenericAgent`（gh api，2026-12-30）**14,628⭐ / 1,697 fork / 217 open issues / MIT / Python / 建库 2026-01-16 15:45 / 最后推送 2026-12-30 01:38**；desc「Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption」；较 12-02 旧篇 14,499⭐ / 1,677 fork 一月 +129 星。⚠️ 原文「一千五百多次提交」（commits 未核）、「五万多行 Python」（LOC 未核）、「arXiv 2604.17091」（编号未开验证）、「OpenClaw 五十多万行」均标「原文称/未核」。
+- **口径差异**：本篇九个工具（五组）vs 旧篇架构图 7 个原子工具（旧篇注图中缺 L1）；本篇 L0–L4 五层 vs 旧篇 L0/L2/L3 — 两篇各按原文保留，以官方 README 为准。
+- **图片**：20 张全部落盘 `assets/2026-12-30-GenericAgent九工具五层记忆/`（img-01.gif、img-04.jpeg、img-05.gif，其余 png；`file` 校验全部有效），按 `@@IMG0@@`~`@@IMG19@@` 原位引用。
+- **关联分析**：`## 这篇对你的价值` 4 组对照（技能固化 ↔ 12-29 建 kb-delegate-qoder / wx_extract.py；插件市场 ↔ 12-29 20 个 Skills；ask_user ↔ qoder 沙箱 + Hermes 核实；作者自测打折 ↔ 12-28 FinePDFs）。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行、header `523 → 524`、末尾日期 2026-12-30；`README.md` 技能文档行与快速入口行 `523 → 524`、顶部「最后更新」2026-12-30（磁盘重算 `find 技能文档 -name "*.md"` = 523 → +1 = 524）；库根未新建文件；全文无占位符。
