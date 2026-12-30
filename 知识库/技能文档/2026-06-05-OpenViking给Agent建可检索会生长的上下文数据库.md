@@ -283,3 +283,4 @@ README\_CN：https://github.com/volcengine/OpenViking/blob/main/README\_CN.md
 ## 相关归档
 
 - [[技能文档/2026-12-13-EvoOntology-Data-Agent自进化语义层-人大ruc-datalab]] — 同属"会生长的上下文/语义资产"路线：OpenViking 把上下文做成可读写、可检索、可演化的文件系统；EvoOntology 把领域语义做成可版本化、可门控进化的本体层，一个偏上下文数据库、一个偏领域本体
+- [[技能文档/2026-12-30-字节开源OpenViking-Agent记忆系统-L0L1L2三层摘要-viking协议-冰河]] — 后续上手篇（冰河）：上手路径 + 三篇论文（TrieHI / VikingRAG / VikingMem）+ 官方 LoCoMo/tau2-bench 数据；架构与机制细节以本篇为准

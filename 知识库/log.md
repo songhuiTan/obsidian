@@ -1101,3 +1101,22 @@
 - **实测/核验**：`himovo/movo` **924⭐ / 191 fork / 85 open issues / Python / 建库 2026-09-01 / 最后推送 2026-12-29 03:20 / homepage himovo.com**；⚠️ **license 实测 `other`（NOASSERTION）→ 正文按「源码开放 + 自定义社区许可，非 OSI 标准开源」表述**（原文两处说「开源」但未给 OSI 许可）；tag v0.3.0 文件树 3,668 blob、仓库 ~13 MB、topics 含仓库自己拼错的 `brower-automation`；release notes 增量（默认部署加 **Neo4j**、文档版本生命周期、Embedding 维度自动识别、耗时/Token 诊断、分页发现 MCP 工具、升级备份 MongoDB+Neo4j+文件卷+部署配置、`./movo update` / `--mirror cn`、桌面安装包单独更新）单独成节标明「非原文内容」。
 - **图片**：7 张落盘 `assets/2026-12-29-MOVO-v0.3.0/img-01.png`~`img-07.png`（实测均 PNG 1080×~610），按 @@IMG0@@~@@IMG6@@ 原位引用、图注照抄原文图下说明文字，**实际 7/7**；视频 `wxv_4835441584513220610` 播放器页无 mp4/m3u8 直链（抓回 26,937 字节仅 vid 变量）→ **未本地化**，只落 `data-cover` 封面 `video-01-cover.jpg`（1060×597 JPEG）并保留原文播放页链接。
 - **导航与计数**：磁盘重算 `技能文档/**/*.md` **521 → 522**；`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行、header `521 → 522`；`README.md` 技能文档行与快速入口行 `521 → 522`，顶部「最后更新」与快速导航末尾日期均为 2026-12-29；库根未新建文件；全文无占位符。
+
+## 2026-12-30 补音频（非新建）
+
+- **修补对象**：`技能文档/2026-12-29-一句话让Codex拥有永久记忆-Obsidian知识库-军哥在干活.md`（原 2026-12-29 归档的半成品，本次非新建、**计数不变，仍 522**）。
+- **音频落地**：`assets/2026-12-29-Codex永久记忆obsidian/audio.mp3` — 源 `audio.wav`（16kHz 单声道 33.8s / 1,079,804 字节）经 `/opt/homebrew/bin/ffmpeg -y -i audio.wav -b:a 128k -metadata title="一句话让 Codex 拥有永久记忆 — 配一个 Obsidian 知识库（抖音·军哥在干活）" audio.mp3` 转码，实测 **542,228 字节** / ffprobe 33.74s / 128kbps；`video.mp4` 未入库（沿用库内先例只放 audio.mp3）。
+- **transcript.txt**：`assets/2026-12-29-Codex永久记忆obsidian/transcript.txt` — `asr.txt` 原样字节拷贝（588 字节，`cmp` 一致，4 段带时间戳，未改字/未校正/未加头）。
+- **正文**：在 `## 音频转写（faster-whisper small，原样）` 之前插入 `## 原始音频与转录文件`（代码块写 audio.mp3 / transcript.txt 路径 + 实测一行 + 转码命令），沿用 `2026-06-16-Agent面试拷打全链路模拟面试.md` 先例格式。
+- **frontmatter 补 3 字段**：`audio` / `transcript` / `transcript_model: 'faster-whisper small'`（未动其他字段与 date/archived/publish_time）。
+- **f30 归位**：核查原文 f30 图与图注**已在**「口播节奏与画面」时间序列内（f02→f08→f15→f22→f30，位于 22s 之后、「音频转写」之前），图注一字未改，**未搬动**。
+- **索引与计数**：`快速导航.md` / `README.md` **未改**（该篇已有导航行，计数 522/522 保持，全文无占位符）。
+
+## 2026-12-30 归档（+1 → 523）
+
+- **新增**：`技能文档/2026-12-30-字节开源OpenViking-Agent记忆系统-L0L1L2三层摘要-viking协议-冰河.md`（公众号「冰河技术」·冰河，publish_time 2026-12-30 07:45，appmsg_type 9，原文 3,294 字符 / 1,712 汉字 / 0 图，0 表 0 围栏，命令与目录树补代码围栏、行内命令用反引号；`https://mp.weixin.qq.com/s/i5ujC4S8vm0Wif2n_OsyPQ`）。
+- **内容**：冰河的 OpenViking 上手文 — 目录结构保留 + `/add-resource`、L0/L1/L2 三层摘要 + `/find --scope` 检索轨迹、三篇论文（ICDE TrieHI / VikingRAG / VLDB 2026 VikingMem）、官方 LoCoMo（24%–57%→80% 上下，OpenClaw 24.2%→82.1%，Token 省 34%–91%，延迟降约六成）与 tau2-bench（+7pt / +12pt，原文自注「作者自己跑的数」）、在线 Studio / Helper / 本地三条命令（Python 3.10+、1933 端口、ov.conf）、VikingBot / Agent Hub / 多租户 + 资源 ACL / AGPLv3（ov 命令行与示例 Apache 2.0）。
+- **查重**：库内 OpenViking 专篇仅 1 篇（2026-06-05，10,911 字符，作者「如果 AI 可以重来」）；`TrieHI` / `VikingRAG` / `VikingMem` 全库 0 命中 → 旧篇已覆盖架构与机制（viking:// 目录模型、L0/L1/L2 表格、Parser→TreeBuilder→SemanticQueue→向量库、find() vs search()、tree-sitter AST），本篇增量＝上手路径 + 论文依据 + 官方 benchmark 数字 → **新增不合并**；新篇写 `## 与旧篇的分工` 3 行 + `## 相关归档`，旧篇 `## 相关归档` 追加一行互链（正文一字未动）。
+- **实测/核验**：`volcengine/OpenViking` **44,262⭐ / 3,814 fork / 2,138 open issues / AGPL-3.0 / Python / 建库 2026-01-05 / 最后推送 2026-12-29 13:42**；releases：v0.6.0（2026-12-24）/ python-sdk@0.1.26 / openviking-superagent@0.6.0 / cli@0.5.8 / openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1；⚠️ 原文「Star 数已超过 44.3K+」略高于实测 44,262（两数都写、不改原文）；原文「今年 1 月开源」✅ 与建库 2026-01-05 一致。
+- **图片**：原文 0 图，未建 assets。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」置顶加一行、header `522 → 523`、末尾日期 2026-12-30；`README.md` 技能文档行与快速入口行 `522 → 523`、顶部「最后更新」2026-12-30；库根未新建文件；全文无占位符。

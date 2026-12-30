@@ -8,6 +8,9 @@ source_url: 'https://v.douyin.com/tWGQrN1qPh4/'
 publish_time: '2026-12-28 21:01'
 archived: '2026-12-29'
 tags: [Codex, Obsidian, 记忆, 知识库, 抖音, 提示词, 视频笔记]
+audio: 'assets/2026-12-29-Codex永久记忆obsidian/audio.mp3'
+transcript: 'assets/2026-12-29-Codex永久记忆obsidian/transcript.txt'
+transcript_model: 'faster-whisper small'
 ---
 
 # 一句话让 Codex 拥有永久记忆 — 配一个 Obsidian 知识库（抖音·军哥在干活）
@@ -60,6 +63,23 @@ tags: [Codex, Obsidian, 记忆, 知识库, 抖音, 提示词, 视频笔记]
 
 ![[assets/2026-12-29-Codex永久记忆obsidian/f30.png]]
 *30s（f30.png）：字幕「你的 Codex 拥有了」*
+
+## 原始音频与转录文件
+
+音频文件（16kHz 单声道 WAV 33.8s → 128kbps MP3）：
+
+```
+assets/2026-12-29-Codex永久记忆obsidian/audio.mp3
+```
+
+完整转录（faster-whisper small，4 段带时间戳，原样）：
+
+```
+assets/2026-12-29-Codex永久记忆obsidian/transcript.txt
+```
+
+- **实测**：音频时长 33.8s（ffprobe 33.74s）/ 16kHz 单声道 WAV → 128kbps MP3 / `ls -l` 实测 **542,228 字节**（源 WAV 1,079,804 字节）/ 转录模型 faster-whisper small / 4 段
+- **转码命令（实际执行）**：`/opt/homebrew/bin/ffmpeg -y -i audio.wav -b:a 128k -metadata title="一句话让 Codex 拥有永久记忆 — 配一个 Obsidian 知识库（抖音·军哥在干活）" audio.mp3`
 
 ## 音频转写（faster-whisper small，原样）
 
