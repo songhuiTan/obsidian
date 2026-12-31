@@ -1168,3 +1168,14 @@
 - **图片**：12 张抽帧落盘 `assets/2026-12-30-一个人管理几百个AI/`（f05 f30 f50 f70 f95 f115 f140 f165 f190 f215 f240 f255），正文按时间点内嵌（f95 在「三层」、f165/f190/f215 在「系统图」）。
 - **关联分析**：`## 这篇对你的价值` 5 组对照（三层 ↔ Hermes 体系 / 对话可丢文件夹不可丢 ↔ Obsidian 527 篇库 / 合格标准只有你能改 ↔ FinePDFs+边界篇 / 改两次不过就停下 ↔ qoder bridge 轮数上限 / 领班不干活 ↔ 幕僚长角色）；互链必链 12-30 GrokBot 双循环、12-30 Harness2、12-29 Orca 4 人管千 bot，另链 12-29 军哥在干活、12-25 Mira、12-28 FinePDFs、12-25 边界 RPSU。
 - **导航与计数**：`快速导航.md`「🎬 视频归档」置顶加一行、header `526 → 527`、末尾日期 2026-12-30；`README.md` 技能文档行与快速入口行 `526 → 527`、顶部「最后更新」2026-12-30（磁盘重算 `find 技能文档 -name "*.md"` = **527** ✅）；库根未新建文件；全文无占位符。
+
+## 2026-12-31 归档（+1 → 528）
+
+- **新增**：`技能文档/2026-12-31-OfferBuddy-用自己简历练技术面的AI面试教练-MultiAgent-GraphRAG三张图-手撕判题-复盘-nickhuuu.md`（GitHub 开源项目 `nickhuuu/OfferBuddy`，README 全文 11,663 字符 + git tree 实测 302 文件；作者 nickhuuu，学生开发者）。
+- **仓库实测（归档日 gh api）**：⭐301 / fork 53 / open issues 1 / MIT / Python / 建库 2026-12-04 / 最后推送 2026-12-24 / homepage https://nickhuuu.github.io/OfferBuddy/ 。
+- **内容**：六大功能（工作台与每日一题 / 四步定制开练 / 多阶段仿真面试与项目深挖 / 在线手撕算法 / 真实面试复盘闪记 MCP / 五维能力报告与成长档案）、五个 Agent 角色（Router·Planner / Interviewer / Follow-up / Evaluator / Reporter）、GraphRAG 三张图（MG 元数据 / SG 场景 / TG 追踪，`intent/problem/when` + `OBSERVED_NEXT`、`TESTS`/`REQUIRES`/`HAS_QUESTION`）、六大技术亮点（均带代码路径）、技术栈、快速开始 / 本地开发 / 生产部署 / 校验命令。
+- **数字口径**：快照基于 45,033 条源记录 → 23,013 道可用题目 / 263 知识点 / 56 业务场景 / 29,208 条关系（README 自述）；本地快照加载 990–1,068 ms、中位数 1,038 ms、5 进程全通过（README 自述，Windows / Ryzen 7 7840HS / Python 3.12，未独立复现）；内置 6 道可判题；四语言 Python/Java/C++/Go。
+- **查重**：全库搜 `OfferBuddy|nickhuuu` 0 命中；`面试|求职|简历|GraphRAG|job|career|拷打` 命中 9 篇均为不同对象（06-16 真人面试拷打实录、12-15 / 10-30 career-ops、07-09 ai-job-search、06-07 简历修改工具汇总、12-13 Cognee、12-21 cn-math-taxonomy 等）→ **全新对象，新增 1 篇、无合并**，按「对象不同」互链 7 篇。
+- **图片**：14 张落盘 `assets/2026-12-31-OfferBuddy-AI面试教练/`（banner.jpg 置标题下；01–06.png 按 README 位置对应 三图总览/简历到题单/三图生命周期/系统架构/协同链路/TG 设计；7 张产品截图放「最新产品界面全景」）。
+- **关联分析**：`## 这篇对你的价值` 5 组（三张图 ↔ Obsidian 索引/对象/互链——你已在人工维护 TG / 有界 BFS + 企业优先级 + 语义重排 ↔ 选互链对象 / 快照 SHA-256 校验 ↔ 待办 verify.json 绑 sha256 / 并行评分 + `expected_version` + `submission_id` ↔ 派活桥轮次幂等 / 星数现实：⭐301 学生项目是教材、README 比代码值钱）；末附「一句判断」（值得抄三张图分层，不值得抄 FastAPI + Redis + Docker 重栈）。
+- **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」表首加一行、header `527 → 528`、末尾日期 2026-12-31；`README.md` 技能文档行与快速入口行 `527 → 528`、顶部「最后更新」2026-12-31（`find 技能文档 -name "*.md"` = **528** ✅）；库根未新建文件；全文无占位符。
