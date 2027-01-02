@@ -1210,3 +1210,4 @@
 - **关联分析**：`## 这篇对你的价值` 4 组（全平台 IM 适配器 ↔ 现在只有微信 DM 入口，`pkg/platform/` 可抄扩飞书/钉钉/群聊 / ⭐仓库内 `skills/` + AGENTS.md ↔ `~/.hermes/skills/`·`~/.qoder/skills/`，它跟仓库版本走 / ⭐MCP Server `/mcp` + `lbctl` + `llms.txt` ↔ dispatch.py 只有 CLI 没 MCP / 插件独立进程 5401 + Box 沙箱 ↔ qoder 沙箱）；末附「一句判断」（最值得直接抄零件，②③现在就能加）。
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」表首加一行、header `530 → 531`、末尾日期 2027-01-01；`README.md` 技能文档行与快速入口行 `530 → 531`、顶部「最后更新」2027-01-01；库根未新建文件；全文无占位符。
 
+- 2027-01-02 归档微信公众号「开源github甄选」《会自我改进的 AI Agent 框架，omega 开源了》→ `技能文档/2027-01-02-omega-会自我改进的AI-Agent框架-长时运行主动推进-futureagi开源.md`；8 图落 `assets/2027-01-02-omega长时运行自我改进Agent框架/`；查重（omega|future-agi|自我改进|自我进化|长时运行）无重复；README 与快速导航计数 531→532（磁盘 find 重算 532）
