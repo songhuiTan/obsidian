@@ -1211,3 +1211,5 @@
 - **导航与计数**：`快速导航.md`「🧠 AI Agent 框架与工程化」表首加一行、header `530 → 531`、末尾日期 2027-01-01；`README.md` 技能文档行与快速入口行 `530 → 531`、顶部「最后更新」2027-01-01；库根未新建文件；全文无占位符。
 
 - 2027-01-02 归档微信公众号「开源github甄选」《会自我改进的 AI Agent 框架，omega 开源了》→ `技能文档/2027-01-02-omega-会自我改进的AI-Agent框架-长时运行主动推进-futureagi开源.md`；8 图落 `assets/2027-01-02-omega长时运行自我改进Agent框架/`；查重（omega|future-agi|自我改进|自我进化|长时运行）无重复；README 与快速导航计数 531→532（磁盘 find 重算 532）
+
+- 2027-01-02 归档微信公众号「智能体AI」《一文讲透全双工 Agent：从 Skydive、GPT-Live 到 MiniCPM-o 5.5，拆解下一代 AI Agent 的核心架构》→ `技能文档/2027-01-02-一文讲透全双工Agent-从Skydive-GPT-Live到MiniCPM-o-5.5-下一代Agent核心架构.md`；5 图落 `assets/2027-01-02-全双工Agent核心架构/`；原文 4 处粘连代码块（1 python + 3 json）补围栏、10 表照录；查重（全双工|Skydive|GPT-Live|MiniCPM|Moshi|双循环|TaskState）命中旧篇 5 篇，均同主题不同对象/角度 → 新增 1 篇 + 互链 11 篇（必链 6：12-17 ComputerUse三方案、12-16 Skydive实测汇总、12-20 AmphionLive、12-21 AgentHarness拆解、12-15 同公众号五框架横评、12-30 GrokBot双循环）；README 与快速导航计数 532→533（磁盘 find 重算 533）
